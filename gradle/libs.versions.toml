@@ -8,6 +8,8 @@ accompanist = "0.37.3"
 androidGradlePlugin = "9.5.1"
 androidMaterial = "1.14.0"
 androidxActivity = "1.13.0"
+androidxBaselineProfile = "1.5.0"
+androidxBenchmark = "1.5.0"
 androidxAppCompat = "1.8.0"
 androidxBiometric = "1.1.0"
 androidxComposeBom = "2026.09.00"
@@ -21,10 +23,12 @@ androidxEspresso = "3.7.0"
 androidxLifecycle = "2.11.0"
 androidxMedia3 = "1.12.0-beta01"
 androidxNavigation3 = "1.2.1"
+androidxProfileInstaller = "1.4.1"
 androidxLifecycleViewmodelNav3 = "2.11.0"
 androidxTestExt = "1.3.0"
 androidxTestRules = "1.7.0"
 androidxTestOrchestrator = "1.6.1"
+androidxTestUiAutomator = "2.4.1"
 coil = "3.6.3"
 junit4 = "4.13.2"
 koin = "4.2.2"
@@ -64,6 +68,7 @@ accompanist-permissions = { group = "com.google.accompanist", name = "accompanis
 androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "androidxActivity" }
 androidx-activity-ktx = { group = "androidx.activity", name = "activity-ktx", version.ref = "androidxActivity" }
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "androidxAppCompat" }
+androidx-benchmark-macro-junit4 = { group = "androidx.benchmark", name = "benchmark-macro-junit4", version.ref = "androidxBenchmark" }
 androidx-biometric = { group = "androidx.biometric", name = "biometric", version.ref = "androidxBiometric" }
 androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "androidxComposeBom" }
 androidx-compose-icons = { module = "androidx.compose.material:material-icons-extended" }
@@ -94,12 +99,14 @@ androidx-media3-ui-compose = { group = "androidx.media3", name = "media3-ui-comp
 androidx-navigation3-runtime = { group = "androidx.navigation3", name = "navigation3-runtime", version.ref = "androidxNavigation3" }
 androidx-navigation3-ui = { group = "androidx.navigation3", name = "navigation3-ui", version.ref = "androidxNavigation3" }
 androidx-lifecycle-viewmodel-navigation3 = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-navigation3", version.ref = "androidxLifecycleViewmodelNav3" }
+androidx-profileinstaller = { group = "androidx.profileinstaller", name = "profileinstaller", version.ref = "androidxProfileInstaller" }
 androidx-room-compiler = { group = "androidx.room", name = "room-compiler", version.ref = "room" }
 androidx-room-ktx = { group = "androidx.room", name = "room-ktx", version.ref = "room" }
 androidx-room-runtime = { group = "androidx.room", name = "room-runtime", version.ref = "room" }
 androidx-room-testing = { group = "androidx.room", name = "room-testing", version.ref = "room" }
 androidx-test-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "androidxEspresso" }
 androidx-test-ext = { group = "androidx.test.ext", name = "junit-ktx", version.ref = "androidxTestExt" }
+androidx-test-uiautomator = { group = "androidx.test.uiautomator", name = "uiautomator", version.ref = "androidxTestUiAutomator" }
 androidx-test-rules = { group = "androidx.test", name = "rules", version.ref = "androidxTestRules" }
 androidx-test-orchestrator = { group = "androidx.test", name = "orchestrator", version.ref = "androidxTestOrchestrator" }
 coil-compose = { module = "io.coil-kt.coil3:coil-compose", version.ref = "coil" }
@@ -127,6 +134,8 @@ sardine-android = { group = "com.github.thegrizzlylabs", name = "sardine-android
 [plugins]
 koin-compiler = { id = "io.insert-koin.compiler.plugin", version.ref = "koinCompiler" }
 aboutLibraries = { id = "com.mikepenz.aboutlibraries.plugin.android", version.ref = "aboutlibraries" }
+androidTest = { id = "com.android.test", version.ref = "androidGradlePlugin" }
+androidxBaselineProfile = { id = "androidx.baselineprofile", version.ref = "androidxBaselineProfile" }
 androidApplication = { id = "com.android.application", version.ref = "androidGradlePlugin" }
 androidLibrary = { id = "com.android.library", version.ref = "androidGradlePlugin" }
 composeCompiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
