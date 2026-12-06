@@ -35,7 +35,7 @@ import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.collectLatest
 
-val PlayerButtonBlackAlpha = Color.Black.copy(alpha = 0.3f)
+val PlayerButtonBlackAlpha = Color.Black.copy(alpha = 0.4f)
 
 @OptIn(ExperimentalMaterial3ExpressiveApi::class)
 @Composable
@@ -45,6 +45,7 @@ fun PlayerButton(
     onClick: () -> Unit,
     onLongClick: (() -> Unit)? = null,
     containerColor: Color = Color.Transparent,
+    contentColor: Color = Color.White,
     contentPadding: PaddingValues = PaddingValues(8.dp),
     content: @Composable BoxScope.() -> Unit,
 ) {
@@ -81,7 +82,7 @@ fun PlayerButton(
         IconButtonDefaults.filledTonalIconButtonColors()
     } else {
         IconButtonDefaults.iconButtonColors(
-            contentColor = Color.White,
+            contentColor = contentColor,
             containerColor = containerColor,
         )
     }

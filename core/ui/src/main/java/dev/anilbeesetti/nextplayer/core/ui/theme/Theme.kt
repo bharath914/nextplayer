@@ -3,14 +3,26 @@ package dev.anilbeesetti.nextplayer.core.ui.theme
 import android.os.Build
 import androidx.annotation.ChecksSdkIntAtLeast
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.MotionScheme
+import androidx.compose.material3.Shapes
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.dynamicDarkColorScheme
 import androidx.compose.material3.dynamicLightColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
+
+// Controls 8, cards 12 to 16, panels 20. Not everything is a pill.
+private val NextShapes = Shapes(
+    extraSmall = RoundedCornerShape(size = 4.dp),
+    small = RoundedCornerShape(size = 8.dp),
+    medium = RoundedCornerShape(size = 12.dp),
+    large = RoundedCornerShape(size = 16.dp),
+    extraLarge = RoundedCornerShape(size = 20.dp),
+)
 
 private val lightScheme = lightColorScheme(
     primary = primaryLight,
@@ -291,7 +303,8 @@ fun NextPlayerTheme(
     MaterialTheme(
         colorScheme = colorScheme,
         typography = Typography,
-        motionScheme = MotionScheme.expressive(),
+        shapes = NextShapes,
+        motionScheme = MotionScheme.standard(),
         content = content,
     )
 }

@@ -18,6 +18,7 @@ import androidx.compose.material3.Slider
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -47,6 +48,11 @@ import androidx.media3.common.util.UnstableApi
 import androidx.media3.extractor.metadata.Chapter
 import dev.anilbeesetti.nextplayer.feature.player.LocalUseMaterialYouControls
 import dev.anilbeesetti.nextplayer.feature.player.state.currentChapterIndex
+import kotlin.math.abs
+import kotlinx.coroutines.delay
+
+private const val SCRUB_CATCH_UP_TOLERANCE_MS = 1_000f
+private const val SCRUB_HOLD_TIMEOUT_MS = 1_500L
 
 @OptIn(
     ExperimentalMaterial3Api::class,
@@ -64,9 +70,24 @@ internal fun PlayerSeekbar(
     val hapticFeedback = LocalHapticFeedback.current
     val currentOnSeekFinished by rememberUpdatedState(newValue = onSeekFinished)
     var isScrubbing by remember { mutableStateOf(value = false) }
+    // The thumb follows the finger while scrubbing instead of waiting for the player to report
+    // back, which on huge files can take long. It is held after release until the player catches up.
+    var scrubPosition by remember { mutableStateOf<Float?>(value = null) }
+    LaunchedEffect(
+        key1 = isScrubbing,
+        key2 = scrubPosition,
+        key3 = position,
+    ) {
+        val held = scrubPosition ?: return@LaunchedEffect
+        if (isScrubbing) return@LaunchedEffect
+        if (abs(position - held) > SCRUB_CATCH_UP_TOLERANCE_MS) delay(SCRUB_HOLD_TIMEOUT_MS)
+        scrubPosition = null
+    }
+    val displayedPosition = scrubPosition ?: position
     var lastSeekChapterIndex by remember(chapters) { mutableStateOf<Int?>(value = null) }
     val onValueChange: (Float) -> Unit = { value ->
         isScrubbing = true
+        scrubPosition = value
         val chapterIndex = chapters.currentChapterIndex(value.toLong())
         val previousChapterIndex =
             lastSeekChapterIndex ?: chapters.currentChapterIndex(position.toLong())
@@ -101,7 +122,7 @@ internal fun PlayerSeekbar(
                 modifier = focusModifier,
                 isFocused = isFocused,
                 chapters = chapters,
-                value = position,
+                value = displayedPosition,
                 valueRange = 0f..(duration.takeIf { it > 0 } ?: 0f),
                 onValueChange = onValueChange,
                 onValueChangeFinished = onValueChangeFinished,
@@ -111,7 +132,7 @@ internal fun PlayerSeekbar(
                 modifier = focusModifier,
                 isFocused = isFocused,
                 chapters = chapters,
-                value = position,
+                value = displayedPosition,
                 valueRange = 0f..(duration.takeIf { it > 0 } ?: 0f),
                 onValueChange = onValueChange,
                 onValueChangeFinished = onValueChangeFinished,

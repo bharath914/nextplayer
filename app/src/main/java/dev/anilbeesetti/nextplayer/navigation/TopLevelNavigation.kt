@@ -22,6 +22,7 @@ import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
@@ -67,7 +68,6 @@ import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusProperties
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.geometry.Rect
-import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.Shape
@@ -423,16 +423,6 @@ fun NextNavigationBar(
     Box(
         modifier = Modifier
             .fillMaxWidth()
-            .thenIf(condition = !showFabOnly) {
-                background(
-                    brush = Brush.verticalGradient(
-                        colors = listOf(
-                            Color.Transparent,
-                            MaterialTheme.colorScheme.background,
-                        ),
-                    ),
-                )
-            }
             .navigationBarsPadding()
             .windowInsetsPadding(WindowInsets.displayCutout.only(WindowInsetsSides.Horizontal))
             .padding(bottom = 12.dp)
@@ -526,11 +516,16 @@ fun NavigationView(
     Box(
         modifier = modifier
             .graphicsLayer(
-                shadowElevation = with(LocalDensity.current) { 6.dp.toPx() },
+                shadowElevation = with(LocalDensity.current) { 4.dp.toPx() },
                 shape = CircleShape,
             )
             .clip(shape = CircleShape)
-            .background(MaterialTheme.colorScheme.surfaceContainer)
+            .background(MaterialTheme.colorScheme.surfaceContainerLow)
+            .border(
+                width = 1.dp,
+                color = MaterialTheme.colorScheme.outlineVariant,
+                shape = CircleShape,
+            )
             .padding(4.dp),
     ) {
         LookaheadScope {
@@ -545,7 +540,7 @@ fun NavigationView(
                                     boundsTransform = boundsTransform,
                                 )
                                 .clip(shape = CircleShape)
-                                .background(MaterialTheme.colorScheme.secondaryContainer),
+                                .background(MaterialTheme.colorScheme.surfaceContainerHighest),
                         )
                     }
                 }
@@ -584,7 +579,7 @@ fun NavigationView(
                         ) {
                             CompositionLocalProvider(
                                 value = LocalContentColor provides if (isSelected) {
-                                    MaterialTheme.colorScheme.onSecondaryContainer
+                                    MaterialTheme.colorScheme.primary
                                 } else {
                                     MaterialTheme.colorScheme.onSurfaceVariant
                                 },
@@ -607,7 +602,7 @@ fun NavigationView(
 fun NextNavigationRail(state: TopLevelNavState, modifier: Modifier = Modifier) {
     NavigationRail(
         modifier = modifier.fillMaxHeight(),
-        containerColor = MaterialTheme.colorScheme.surfaceContainer,
+        containerColor = MaterialTheme.colorScheme.surface,
     ) {
         Column(
             modifier = Modifier.fillMaxHeight(),

@@ -413,7 +413,7 @@ private fun SearchHistoryItem(query: String, onClick: () -> Unit, onRemove: () -
                 Icon(
                     imageVector = NextIcons.Close,
                     contentDescription = stringResource(R.string.delete),
-                    modifier = Modifier.size(18.dp),
+                    modifier = Modifier.size(20.dp),
                     tint = MaterialTheme.colorScheme.onSurfaceVariant,
                 )
             }

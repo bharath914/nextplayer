@@ -348,7 +348,7 @@ private fun TransferProgressDialog(
                         TransferMode.MOVE -> stringResource(R.string.moving_videos_in_progress)
                     },
                     style = MaterialTheme.typography.titleLarge,
-                    fontWeight = FontWeight.Bold,
+                    fontWeight = FontWeight.Medium,
                 )
 
                 ProgressSection(
@@ -386,7 +386,7 @@ private fun ProgressSection(label: String, fraction: Float?) {
         label = "progress",
     )
 
-    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Row(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(8.dp),
@@ -701,7 +701,7 @@ private fun SetupPinHeader(
                 stringResource(R.string.set_vault_pin)
             },
             style = MaterialTheme.typography.headlineSmall,
-            fontWeight = FontWeight.Bold,
+            fontWeight = FontWeight.Medium,
             textAlign = TextAlign.Center,
         )
         Spacer(modifier = Modifier.height(8.dp))

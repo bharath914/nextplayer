@@ -4,8 +4,6 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.aspectRatio
@@ -15,14 +13,12 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.Icon
 import androidx.compose.material3.ListItemDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
-import androidx.compose.material3.surfaceColorAtElevation
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.produceState
@@ -97,7 +93,6 @@ fun VideoItem(
 }
 
 @OptIn(
-    ExperimentalLayoutApi::class,
     ExperimentalMaterial3ExpressiveApi::class,
 )
 @Composable
@@ -128,12 +123,8 @@ fun VideoListItem(
             } else {
                 ListItemDefaults.segmentedColors().contentColor
             },
-            supportingContentColor = if (isRecentlyPlayedVideo && preferences.markLastPlayedMedia) {
-                MaterialTheme.colorScheme.primary
-            } else {
-                ListItemDefaults.colors().supportingContentColor
-            },
-            selectedContainerColor = MaterialTheme.colorScheme.tertiary.copy(alpha = 0.3f),
+            supportingContentColor = ListItemDefaults.colors().supportingContentColor,
+            selectedContainerColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.16f),
         ),
         isFirstItem = isFirstItem,
         isLastItem = isLastItem,
@@ -178,20 +169,12 @@ fun VideoListItem(
                             overflow = TextOverflow.Ellipsis,
                         )
                     }
-                    if (showSize || showResolution) {
-                        FlowRow(
-                            modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.spacedBy(5.dp),
-                            verticalArrangement = Arrangement.spacedBy(5.dp),
-                        ) {
-                            if (showSize) {
-                                InfoChip(text = video.formattedFileSize)
-                            }
-                            if (showResolution) {
-                                InfoChip(text = "${video.height}p")
-                            }
-                        }
-                    }
+                    MetaText(
+                        parts = listOfNotNull(
+                            video.formattedFileSize.takeIf { showSize },
+                            "${video.height}p".takeIf { showResolution },
+                        ),
+                    )
                 }
             }
         } else {
@@ -224,12 +207,8 @@ fun VideoGridItem(
             } else {
                 ListItemDefaults.segmentedColors().contentColor
             },
-            supportingContentColor = if (isRecentlyPlayedVideo && preferences.markLastPlayedMedia) {
-                MaterialTheme.colorScheme.primary
-            } else {
-                ListItemDefaults.colors().supportingContentColor
-            },
-            selectedContainerColor = MaterialTheme.colorScheme.tertiary.copy(alpha = 0.3f),
+            supportingContentColor = ListItemDefaults.colors().supportingContentColor,
+            selectedContainerColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.16f),
         ),
         isFirstItem = isFirstItem,
         isLastItem = isLastItem,
@@ -300,23 +279,27 @@ private fun ThumbnailView(
     Box(
         modifier = modifier
             .clip(MaterialTheme.shapes.small)
-            .background(MaterialTheme.colorScheme.surfaceColorAtElevation(1.dp))
+            .background(MaterialTheme.colorScheme.surfaceContainerHigh)
             .aspectRatio(ratio = 16f / 10f),
     ) {
         Icon(
             imageVector = NextIcons.Video,
             contentDescription = null,
-            tint = MaterialTheme.colorScheme.surfaceColorAtElevation(100.dp),
+            tint = MaterialTheme.colorScheme.surfaceContainerHighest,
             modifier = Modifier
                 .align(Alignment.Center)
                 .fillMaxSize(fraction = 0.5f),
         )
         if (preferences.showThumbnailField && isLocalVideo) {
-            AsyncImage(
-                model = ImageRequest.Builder(context = context)
+            // Built once per video, not on every recomposition of the row.
+            val thumbnailRequest = remember(video.uriString) {
+                ImageRequest.Builder(context = context)
                     .data(video.uriString)
                     .crossfade(enable = true)
-                    .build(),
+                    .build()
+            }
+            AsyncImage(
+                model = thumbnailRequest,
                 contentDescription = null,
                 alignment = Alignment.Center,
                 contentScale = ContentScale.Crop,
@@ -329,7 +312,7 @@ private fun ThumbnailView(
             InfoChip(
                 text = video.formattedDuration,
                 modifier = Modifier
-                    .padding(5.dp)
+                    .padding(4.dp)
                     .align(Alignment.BottomEnd),
                 backgroundColor = Color.Black.copy(alpha = 0.6f),
                 contentColor = Color.White,
@@ -341,7 +324,7 @@ private fun ThumbnailView(
             InfoChip(
                 text = stringResource(R.string.new_label),
                 modifier = Modifier
-                    .padding(5.dp)
+                    .padding(4.dp)
                     .align(Alignment.TopStart),
                 backgroundColor = MaterialTheme.colorScheme.primary,
                 contentColor = MaterialTheme.colorScheme.onPrimary,
@@ -350,22 +333,18 @@ private fun ThumbnailView(
         }
 
         if (preferences.showPlayedProgress && video.playedPercentage != null) {
+            // Signature detail: a thin resume line along the bottom edge of the thumbnail.
             Box(
                 modifier = Modifier
-                    .height(4.dp)
+                    .height(3.dp)
                     .fillMaxWidth()
-                    .align(Alignment.BottomCenter),
+                    .align(Alignment.BottomCenter)
+                    .background(Color.White.copy(alpha = 0.24f)),
             ) {
-                Box(
-                    modifier = Modifier
-                        .fillMaxSize()
-                        .background(MaterialTheme.colorScheme.secondaryContainer),
-                )
                 Box(
                     modifier = Modifier
                         .fillMaxWidth(fraction = video.playedPercentage!!)
                         .fillMaxHeight()
-                        .clip(shape = CircleShape)
                         .background(MaterialTheme.colorScheme.primary),
                 )
             }

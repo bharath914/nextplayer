@@ -228,7 +228,7 @@ private fun TrashEmptyState() {
         Text(
             text = stringResource(R.string.trash_empty_title),
             style = MaterialTheme.typography.titleLarge,
-            fontWeight = FontWeight.Bold,
+            fontWeight = FontWeight.Medium,
         )
         Spacer(modifier = Modifier.size(8.dp))
         Text(

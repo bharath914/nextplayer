@@ -70,7 +70,7 @@ fun MediaInfoContent(mediaInfo: MediaInfo, modifier: Modifier = Modifier) {
     }
 
     Column(
-        verticalArrangement = Arrangement.spacedBy(5.dp),
+        verticalArrangement = Arrangement.spacedBy(4.dp),
         modifier = modifier
             .verticalScroll(state = scrollState)
             .thenIf(condition = isTv) {

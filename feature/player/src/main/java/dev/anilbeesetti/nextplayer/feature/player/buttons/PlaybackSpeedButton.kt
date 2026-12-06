@@ -23,6 +23,7 @@ import androidx.media3.common.util.UnstableApi
 import androidx.media3.ui.compose.state.rememberPlaybackSpeedState
 import dev.anilbeesetti.nextplayer.core.common.extensions.round
 import dev.anilbeesetti.nextplayer.core.ui.R
+import dev.anilbeesetti.nextplayer.core.ui.theme.meta
 
 @OptIn(UnstableApi::class)
 @Composable
@@ -47,7 +48,8 @@ fun PlaybackSpeedButton(
         ) {
             BasicText(
                 text = state.playbackSpeed.round(decimalPlaces = 2).toString(),
-                style = MaterialTheme.typography.labelLarge.copy(
+                style = MaterialTheme.typography.meta.copy(
+                    fontSize = MaterialTheme.typography.labelLarge.fontSize,
                     color = LocalContentColor.current,
                     textAlign = TextAlign.Center,
                 ),

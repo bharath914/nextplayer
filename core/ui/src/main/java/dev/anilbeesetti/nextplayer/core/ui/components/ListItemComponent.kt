@@ -1,6 +1,5 @@
 package dev.anilbeesetti.nextplayer.core.ui.components
 
-import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.foundation.border
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsFocusedAsState
@@ -19,7 +18,6 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.scale
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.zIndex
@@ -48,15 +46,9 @@ fun NextSegmentedListItem(
 
     val focusInteractionSource = interactionSource ?: remember { MutableInteractionSource() }
     val isFocused by focusInteractionSource.collectIsFocusedAsState()
-    val focusScale by animateFloatAsState(
-        targetValue = if (isFocused) 1.01f else 1f,
-        label = "focusScale",
-    )
-
     SegmentedListItem(
         modifier = modifier
             .zIndex(zIndex = if (isFocused) 1f else 0f)
-            .scale(scale = focusScale)
             .then(
                 other = if (isFocused) {
                     Modifier.border(
@@ -115,16 +107,16 @@ fun ListSectionTitle(
     modifier: Modifier = Modifier,
     text: String,
     contentPadding: PaddingValues = PaddingValues(
-        start = 12.dp,
-        top = 20.dp,
-        bottom = 10.dp,
+        start = 16.dp,
+        top = 24.dp,
+        bottom = 8.dp,
     ),
-    color: Color = MaterialTheme.colorScheme.primary,
+    color: Color = MaterialTheme.colorScheme.onSurfaceVariant,
 ) {
     Text(
         text = text,
         modifier = modifier.padding(paddingValues = contentPadding),
         color = color,
-        style = MaterialTheme.typography.labelLarge,
+        style = MaterialTheme.typography.titleSmall,
     )
 }

@@ -182,7 +182,7 @@ internal fun PlaylistDetailScreenContent(
                             text = playlist?.name.orEmpty(),
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
-                            fontWeight = FontWeight.Bold,
+                            fontWeight = FontWeight.Medium,
                         )
                     }
                 },
@@ -720,7 +720,7 @@ private fun PlaylistEmptyState(modifier: Modifier = Modifier) {
         Text(
             text = stringResource(R.string.empty_playlist_title),
             style = MaterialTheme.typography.titleLarge,
-            fontWeight = FontWeight.Bold,
+            fontWeight = FontWeight.Medium,
             textAlign = TextAlign.Center,
         )
         Spacer(Modifier.size(8.dp))
@@ -750,7 +750,7 @@ private fun PlaylistSearchEmptyState(modifier: Modifier = Modifier) {
         Text(
             text = stringResource(R.string.no_matching_videos),
             style = MaterialTheme.typography.titleLarge,
-            fontWeight = FontWeight.Bold,
+            fontWeight = FontWeight.Medium,
             textAlign = TextAlign.Center,
         )
     }
