@@ -5,6 +5,7 @@ plugins {
     alias(libs.plugins.composeCompiler)
     alias(libs.plugins.kotlinSerialization)
     alias(libs.plugins.koin.compiler)
+    alias(libs.plugins.androidxBaselineProfile)
 }
 
 android {
@@ -103,6 +104,14 @@ android {
     }
 }
 
+baselineProfile {
+    // The generated profile is committed under src/main/generated/baselineProfiles, so regular
+    // and F-Droid builds never need a device. Regenerate with ./gradlew :app:generateBaselineProfile
+    automaticGenerationDuringBuild = false
+    saveInSrc = true
+    mergeIntoMain = true
+}
+
 kotlin {
     compilerOptions {
         jvmTarget.set(JvmTarget.fromTarget(libs.versions.android.jvm.get()))
@@ -140,6 +149,7 @@ dependencies {
 
     implementation(libs.google.android.material)
     implementation(libs.androidx.core.splashscreen)
+    implementation(libs.androidx.profileinstaller)
 
     implementation(libs.coil.compose)
     implementation(libs.coil.network.okhttp)
@@ -152,6 +162,8 @@ dependencies {
     implementation(libs.accompanist.permissions)
 
     implementation(libs.github.anilbeesetti.nextlib.mediainfo)
+
+    baselineProfile(project(":baselineprofile"))
 
     testImplementation(libs.junit4)
     testImplementation(libs.kotlinx.coroutines.test)
