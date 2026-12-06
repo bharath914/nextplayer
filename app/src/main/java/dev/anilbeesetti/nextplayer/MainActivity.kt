@@ -41,6 +41,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.snapshots.SnapshotStateMap
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusDirection
 import androidx.compose.ui.focus.FocusRequester
@@ -50,6 +51,8 @@ import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.testTagsAsResourceId
 import androidx.compose.ui.unit.dp
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.core.view.WindowCompat
@@ -104,7 +107,10 @@ class MainActivity : FragmentActivity() {
         pendingPlaylistId = PlaylistShortcut.playlistId(intent = intent)
     }
 
-    @OptIn(ExperimentalPermissionsApi::class)
+    @OptIn(
+        ExperimentalPermissionsApi::class,
+        ExperimentalComposeUiApi::class,
+    )
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         if (savedInstanceState == null) {
@@ -153,7 +159,8 @@ class MainActivity : FragmentActivity() {
                 dynamicColor = shouldUseDynamicTheming(state = state),
             ) {
                 Surface(
-                    modifier = Modifier.fillMaxSize(),
+                    // Exposes testTags as resource ids so baseline profile journeys can find them.
+                    modifier = Modifier.fillMaxSize().semantics { testTagsAsResourceId = true },
                     color = MaterialTheme.colorScheme.surfaceContainer,
                 ) {
                     val navState = rememberTopLevelNavState()

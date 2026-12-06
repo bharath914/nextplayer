@@ -30,6 +30,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.focus.focusProperties
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -285,6 +286,7 @@ internal fun MediaPickerScreenContent(
                             NoVideosFound(contentPadding = updatedScaffoldPadding)
                         } else {
                             MediaView(
+                                modifier = Modifier.testTag("media_list"),
                                 recentlyPlayedVideo = state.recentlyPlayedVideo,
                                 recentlyPlayedFolder = state.recentlyPlayedFolder,
                                 mediaHolder = mediaHolder,
