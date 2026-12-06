@@ -97,7 +97,7 @@ internal fun PlaylistListScreenContent(
         topBar = {
             NextTopAppBar(
                 title = stringResource(R.string.playlists),
-                fontWeight = FontWeight.Bold,
+                fontWeight = FontWeight.Medium,
                 actions = {
                     IconButton(
                         onClick = { onAction(PlaylistUiAction.OnSettingsClick) },
@@ -602,7 +602,7 @@ private fun PlaylistListEmptyState(modifier: Modifier = Modifier) {
         Text(
             text = stringResource(R.string.no_playlists_title),
             style = MaterialTheme.typography.titleLarge,
-            fontWeight = FontWeight.Bold,
+            fontWeight = FontWeight.Medium,
         )
         Spacer(Modifier.size(8.dp))
         Text(

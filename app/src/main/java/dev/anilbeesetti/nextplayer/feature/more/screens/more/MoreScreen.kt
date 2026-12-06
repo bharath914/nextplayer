@@ -88,7 +88,7 @@ internal fun MoreScreenContent(state: MoreUiState, onAction: (MoreAction) -> Uni
         topBar = {
             NextTopAppBar(
                 title = stringResource(R.string.more),
-                fontWeight = FontWeight.Bold,
+                fontWeight = FontWeight.Medium,
             )
         },
         containerColor = MaterialTheme.colorScheme.surfaceContainer,

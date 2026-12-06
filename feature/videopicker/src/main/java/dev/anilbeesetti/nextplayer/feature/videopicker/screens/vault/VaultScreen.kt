@@ -357,7 +357,7 @@ private fun PinEntryHeader(
         Text(
             text = title,
             style = MaterialTheme.typography.headlineSmall,
-            fontWeight = FontWeight.Bold,
+            fontWeight = FontWeight.Medium,
             textAlign = TextAlign.Center,
         )
         Spacer(modifier = Modifier.size(8.dp))
@@ -419,7 +419,7 @@ private fun VaultGalleryContent(state: VaultUiState, onAction: (VaultAction) -> 
                         text = titleText,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
-                        fontWeight = FontWeight.Bold,
+                        fontWeight = FontWeight.Medium,
                     )
                 },
                 navigationIcon = {
@@ -741,7 +741,7 @@ private fun VaultEmptyState(contentPadding: PaddingValues) {
         Text(
             text = stringResource(R.string.vault_empty_title),
             style = MaterialTheme.typography.titleLarge,
-            fontWeight = FontWeight.Bold,
+            fontWeight = FontWeight.Medium,
         )
         Spacer(modifier = Modifier.size(8.dp))
         Text(

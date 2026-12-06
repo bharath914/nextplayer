@@ -274,8 +274,8 @@ private fun ThumbnailView(modifier: Modifier = Modifier, mediaItem: MediaItem) {
                         .clip(MaterialTheme.shapes.extraSmall)
                         .background(Color.Black.copy(alpha = 0.6f))
                         .padding(
-                            vertical = 1.dp,
-                            horizontal = 3.dp,
+                            vertical = 2.dp,
+                            horizontal = 4.dp,
                         ),
                 )
             }

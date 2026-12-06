@@ -3,6 +3,7 @@ package dev.anilbeesetti.nextplayer.feature.player.buttons
 import androidx.annotation.OptIn
 import androidx.compose.foundation.layout.size
 import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
@@ -27,14 +28,16 @@ fun PlayPauseButton(modifier: Modifier = Modifier, player: Player?) {
     }
 
     PlayerButton(
-        modifier = modifier.size(64.dp),
+        modifier = modifier.size(72.dp),
         enabled = state.isEnabled,
         onClick = state::onClick,
+        containerColor = MaterialTheme.colorScheme.primary,
+        contentColor = MaterialTheme.colorScheme.onPrimary,
     ) {
         Icon(
             painter = icon,
             contentDescription = contentDescription,
-            modifier = Modifier.size(48.dp),
+            modifier = Modifier.size(36.dp),
         )
     }
 }

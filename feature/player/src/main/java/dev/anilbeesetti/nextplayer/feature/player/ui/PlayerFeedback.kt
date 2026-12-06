@@ -35,6 +35,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import dev.anilbeesetti.nextplayer.core.ui.R as coreUiR
 import dev.anilbeesetti.nextplayer.core.ui.extensions.copy
+import dev.anilbeesetti.nextplayer.core.ui.theme.meta
 import dev.anilbeesetti.nextplayer.feature.player.extensions.formatted
 import dev.anilbeesetti.nextplayer.feature.player.state.TapGestureState
 import dev.anilbeesetti.nextplayer.feature.player.state.VerticalGesture
@@ -46,7 +47,7 @@ internal fun InfoView(
     modifier: Modifier = Modifier,
     info: String,
     textStyle: TextStyle = MaterialTheme.typography.headlineMedium.copy(
-        fontWeight = FontWeight.Bold,
+        fontWeight = FontWeight.Medium,
     ),
 ) {
     Column(
@@ -101,12 +102,12 @@ internal fun BoxScope.DpadSeekIndicator(visible: Boolean, offsetMs: Long, positi
                             n = offsetMs,
                         ).milliseconds.inWholeSeconds}s",
                         style = MaterialTheme.typography.titleLarge,
-                        fontWeight = FontWeight.Bold,
+                        fontWeight = FontWeight.Medium,
                         color = Color.White,
                     )
                     Text(
                         text = positionMs.milliseconds.formatted(),
-                        style = MaterialTheme.typography.bodyMedium,
+                        style = MaterialTheme.typography.meta,
                         color = Color.White.copy(alpha = 0.8f),
                     )
                 }

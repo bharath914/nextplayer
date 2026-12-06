@@ -4,8 +4,6 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.aspectRatio
@@ -33,13 +31,11 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.tooling.preview.PreviewLightDark
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.min
-import androidx.compose.ui.unit.sp
 import dev.anilbeesetti.nextplayer.core.common.Utils
 import dev.anilbeesetti.nextplayer.core.model.ApplicationPreferences
 import dev.anilbeesetti.nextplayer.core.model.Folder
@@ -47,6 +43,7 @@ import dev.anilbeesetti.nextplayer.core.model.MediaLayoutMode
 import dev.anilbeesetti.nextplayer.core.ui.R
 import dev.anilbeesetti.nextplayer.core.ui.components.NextSegmentedListItem
 import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
+import dev.anilbeesetti.nextplayer.core.ui.theme.meta
 
 @Composable
 fun FolderItem(
@@ -88,7 +85,6 @@ fun FolderItem(
 }
 
 @OptIn(
-    ExperimentalLayoutApi::class,
     ExperimentalMaterial3ExpressiveApi::class,
 )
 @Composable
@@ -113,14 +109,8 @@ private fun FolderListItem(
             } else {
                 ListItemDefaults.colors().contentColor
             },
-            supportingContentColor = if (isRecentlyPlayedFolder &&
-                preferences.markLastPlayedMedia
-            ) {
-                MaterialTheme.colorScheme.primary
-            } else {
-                ListItemDefaults.colors().supportingContentColor
-            },
-            selectedContainerColor = MaterialTheme.colorScheme.tertiary.copy(alpha = 0.3f),
+            supportingContentColor = ListItemDefaults.colors().supportingContentColor,
+            selectedContainerColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.16f),
         ),
         isFirstItem = isFirstItem,
         isLastItem = isLastItem,
@@ -147,8 +137,8 @@ private fun FolderListItem(
                     InfoChip(
                         text = Utils.formatDurationMillis(folder.totalDuration),
                         modifier = Modifier
-                            .padding(5.dp)
-                            .padding(bottom = 3.dp)
+                            .padding(4.dp)
+                            .padding(bottom = 4.dp)
                             .align(Alignment.BottomEnd),
                         backgroundColor = Color.Black.copy(alpha = 0.6f),
                         contentColor = Color.White,
@@ -184,35 +174,19 @@ private fun FolderListItem(
                         overflow = TextOverflow.Ellipsis,
                     )
                 }
-                FlowRow(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(5.dp),
-                    verticalArrangement = Arrangement.spacedBy(5.dp),
-                ) {
-                    if (folder.videosCount > 0) {
-                        InfoChip(
-                            text = "${folder.videosCount} " +
-                                stringResource(
-                                    id =
-                                        R.string.video.takeIf { folder.videosCount == 1 }
-                                            ?: R.string.videos,
-                                ),
-                        )
-                    }
-                    if (folder.foldersCount > 0) {
-                        InfoChip(
-                            text = "${folder.foldersCount} " +
-                                stringResource(
-                                    id =
-                                        R.string.folder.takeIf { folder.foldersCount == 1 }
-                                            ?: R.string.folders,
-                                ),
-                        )
-                    }
-                    if (preferences.showSizeField) {
-                        InfoChip(text = Utils.formatFileSize(folder.totalSize))
-                    }
-                }
+                val videosLabel = stringResource(
+                    id = R.string.video.takeIf { folder.videosCount == 1 } ?: R.string.videos,
+                )
+                val foldersLabel = stringResource(
+                    id = R.string.folder.takeIf { folder.foldersCount == 1 } ?: R.string.folders,
+                )
+                MetaText(
+                    parts = listOfNotNull(
+                        "${folder.videosCount} $videosLabel".takeIf { folder.videosCount > 0 },
+                        "${folder.foldersCount} $foldersLabel".takeIf { folder.foldersCount > 0 },
+                        Utils.formatFileSize(folder.totalSize).takeIf { preferences.showSizeField },
+                    ),
+                )
             }
         },
     )
@@ -241,14 +215,8 @@ private fun FolderGridItem(
             } else {
                 ListItemDefaults.segmentedColors().contentColor
             },
-            supportingContentColor = if (isRecentlyPlayedFolder &&
-                preferences.markLastPlayedMedia
-            ) {
-                MaterialTheme.colorScheme.primary
-            } else {
-                ListItemDefaults.colors().supportingContentColor
-            },
-            selectedContainerColor = MaterialTheme.colorScheme.tertiary.copy(alpha = 0.3f),
+            supportingContentColor = ListItemDefaults.colors().supportingContentColor,
+            selectedContainerColor = MaterialTheme.colorScheme.primary.copy(alpha = 0.16f),
         ),
         isFirstItem = isFirstItem,
         isLastItem = isLastItem,
@@ -280,8 +248,8 @@ private fun FolderGridItem(
                         InfoChip(
                             text = Utils.formatDurationMillis(folder.totalDuration),
                             modifier = Modifier
-                                .padding(5.dp)
-                                .padding(bottom = 3.dp)
+                                .padding(4.dp)
+                                .padding(bottom = 4.dp)
                                 .align(Alignment.BottomEnd),
                             backgroundColor = Color.Black.copy(alpha = 0.6f),
                             contentColor = Color.White,
@@ -349,9 +317,8 @@ private fun FolderGridItem(
                             folderCount?.let { append(it) }
                         },
                         maxLines = 2,
-                        style = MaterialTheme.typography.labelSmall.copy(
-                            fontWeight = FontWeight.Normal,
-                        ),
+                        style = MaterialTheme.typography.meta,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
                         textAlign = TextAlign.Center,
                     )
                 }
@@ -380,15 +347,12 @@ private fun NewVideosCountBadge(count: Int, modifier: Modifier = Modifier) {
             .clip(shape = CircleShape)
             .background(MaterialTheme.colorScheme.primary)
             .semantics { contentDescription = description }
-            .padding(horizontal = 6.dp),
+            .padding(horizontal = 8.dp),
         contentAlignment = Alignment.Center,
     ) {
         Text(
             text = count.toString(),
-            style = MaterialTheme.typography.labelSmall.copy(
-                fontWeight = FontWeight.Bold,
-                fontSize = 10.sp,
-            ),
+            style = MaterialTheme.typography.labelSmall,
             color = MaterialTheme.colorScheme.onPrimary,
             maxLines = 1,
             softWrap = false,

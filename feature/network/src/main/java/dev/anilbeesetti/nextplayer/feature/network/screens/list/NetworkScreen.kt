@@ -91,7 +91,7 @@ internal fun NetworkScreenContent(state: NetworkUiState, onAction: (NetworkActio
         topBar = {
             NextTopAppBar(
                 title = stringResource(R.string.network),
-                fontWeight = FontWeight.Bold,
+                fontWeight = FontWeight.Medium,
                 actions = {
                     IconButton(
                         onClick = {
@@ -210,7 +210,7 @@ private fun NetworkStreamCard(
         Text(
             text = stringResource(R.string.network_stream),
             style = MaterialTheme.typography.titleLarge,
-            fontWeight = FontWeight.Bold,
+            fontWeight = FontWeight.Medium,
         )
         Text(
             text = stringResource(R.string.enter_a_network_url),
@@ -355,7 +355,7 @@ private fun NetworkEmptyState(modifier: Modifier = Modifier) {
         Text(
             text = stringResource(R.string.no_connections_title),
             style = MaterialTheme.typography.titleLarge,
-            fontWeight = FontWeight.Bold,
+            fontWeight = FontWeight.Medium,
         )
         Spacer(Modifier.size(8.dp))
         Text(

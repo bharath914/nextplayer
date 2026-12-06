@@ -178,7 +178,7 @@ internal fun MediaPickerScreenContent(
                         text = state.folderName ?: stringResource(R.string.app_name),
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
-                        fontWeight = FontWeight.Bold.takeIf { state.folderName == null },
+                        fontWeight = FontWeight.Medium.takeIf { state.folderName == null },
                     )
                 },
                 navigationIcon = {

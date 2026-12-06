@@ -72,7 +72,7 @@ fun PinDotsIndicator(filledCount: Int, error: Boolean, modifier: Modifier = Modi
             val filled = index < filledCount
             Spacer(
                 modifier = Modifier
-                    .size(14.dp)
+                    .size(16.dp)
                     .clip(shape = CircleShape)
                     .background(
                         color = if (error) {
