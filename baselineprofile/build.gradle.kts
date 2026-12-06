@@ -13,6 +13,8 @@ android {
         minSdk = libs.versions.android.minSdk.get().toInt()
         targetSdk = libs.versions.android.targetSdk.get().toInt()
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        // The tests need the app's id to launch and grant permissions to it.
+        testInstrumentationRunnerArguments["targetAppId"] = "dev.anilbeesetti.nextplayer"
     }
 
     compileOptions {
@@ -37,12 +39,15 @@ kotlin {
     }
 }
 
+// Generates on the Gradle Managed Device by default. Pass -PbaselineProfile.useConnectedDevices=true
+// to use attached devices instead; set ANDROID_SERIAL to pick one when several are attached.
+val useConnectedDevices = providers.gradleProperty("baselineProfile.useConnectedDevices")
+    .map(String::toBoolean)
+    .getOrElse(false)
+
 baselineProfile {
-    managedDevices += "pixel6Api34"
-    // Pass -PbaselineProfile.useConnectedDevices=true to generate on an attached device instead.
-    useConnectedDevices = providers.gradleProperty("baselineProfile.useConnectedDevices")
-        .map(String::toBoolean)
-        .getOrElse(false)
+    if (!useConnectedDevices) managedDevices += "pixel6Api34"
+    this.useConnectedDevices = useConnectedDevices
 }
 
 dependencies {

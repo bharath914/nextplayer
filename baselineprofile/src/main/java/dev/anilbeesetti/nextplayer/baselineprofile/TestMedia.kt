@@ -13,7 +13,11 @@ import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.uiautomator.UiDevice
 import java.io.File
 
-const val TARGET_PACKAGE = "dev.anilbeesetti.nextplayer"
+/** Application id of the app under test, passed in by baselineprofile/build.gradle.kts. */
+val TARGET_PACKAGE: String
+    get() = checkNotNull(InstrumentationRegistry.getArguments().getString("targetAppId")) {
+        "targetAppId instrumentation argument is missing"
+    }
 
 /**
  * Prepares the device for the journeys and benchmarks: grants the storage permission and makes
