@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.data.repository
+package com.bharath.fastplayer.core.data.repository
 
 /**
  * Manages the vault PIN and biometric unlock preference.

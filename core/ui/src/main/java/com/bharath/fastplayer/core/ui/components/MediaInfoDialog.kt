@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.ui.components
+package com.bharath.fastplayer.core.ui.components
 
 import androidx.compose.foundation.focusable
 import androidx.compose.foundation.gestures.animateScrollBy
@@ -28,10 +28,10 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import dev.anilbeesetti.nextplayer.core.common.Utils
-import dev.anilbeesetti.nextplayer.core.common.extensions.isTelevision
-import dev.anilbeesetti.nextplayer.core.model.MediaInfo
-import dev.anilbeesetti.nextplayer.core.ui.R
+import com.bharath.fastplayer.core.common.Utils
+import com.bharath.fastplayer.core.common.extensions.isTelevision
+import com.bharath.fastplayer.core.model.MediaInfo
+import com.bharath.fastplayer.core.ui.R
 import kotlinx.coroutines.launch
 
 @Composable

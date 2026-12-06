@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.videopicker.composables.vault
+package com.bharath.fastplayer.feature.videopicker.composables.vault
 
 import android.widget.Toast
 import androidx.activity.compose.LocalActivity
@@ -24,8 +24,8 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.fragment.app.FragmentActivity
 import androidx.lifecycle.compose.LifecycleResumeEffect
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.designsystem.NextIcons
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.designsystem.NextIcons
 
 @Composable
 internal fun VaultBiometricButton(onAuthenticated: () -> Unit, modifier: Modifier = Modifier) {

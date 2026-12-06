@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player
+package com.bharath.fastplayer.feature.player
 
 import android.app.Activity
 import android.content.Intent

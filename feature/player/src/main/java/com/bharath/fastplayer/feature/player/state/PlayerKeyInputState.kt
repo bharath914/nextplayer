@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.state
+package com.bharath.fastplayer.feature.player.state
 
 import android.media.AudioManager
 import androidx.annotation.OptIn

@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.videopicker.screens.mediapicker
+package com.bharath.fastplayer.feature.videopicker.screens.mediapicker
 
 import android.Manifest
 import android.app.Application
@@ -25,18 +25,18 @@ import androidx.core.net.toUri
 import androidx.lifecycle.Lifecycle
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import dev.anilbeesetti.nextplayer.core.domain.MediaHolder
-import dev.anilbeesetti.nextplayer.core.model.ApplicationPreferences
-import dev.anilbeesetti.nextplayer.core.model.Folder
-import dev.anilbeesetti.nextplayer.core.model.MediaViewMode
-import dev.anilbeesetti.nextplayer.core.model.PlaylistSummary
-import dev.anilbeesetti.nextplayer.core.model.PlaylistType
-import dev.anilbeesetti.nextplayer.core.model.Video
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.base.DataState
-import dev.anilbeesetti.nextplayer.core.ui.components.LocalTopLevelFabSetter
-import dev.anilbeesetti.nextplayer.core.ui.components.TopLevelFabState
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.core.domain.MediaHolder
+import com.bharath.fastplayer.core.model.ApplicationPreferences
+import com.bharath.fastplayer.core.model.Folder
+import com.bharath.fastplayer.core.model.MediaViewMode
+import com.bharath.fastplayer.core.model.PlaylistSummary
+import com.bharath.fastplayer.core.model.PlaylistType
+import com.bharath.fastplayer.core.model.Video
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.base.DataState
+import com.bharath.fastplayer.core.ui.components.LocalTopLevelFabSetter
+import com.bharath.fastplayer.core.ui.components.TopLevelFabState
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Rule

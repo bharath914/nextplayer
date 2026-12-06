@@ -1,11 +1,11 @@
-package dev.anilbeesetti.nextplayer.settings.navigation
+package com.bharath.fastplayer.settings.navigation
 
 import androidx.navigation3.runtime.EntryProviderScope
 import androidx.navigation3.runtime.NavBackStack
 import androidx.navigation3.runtime.NavKey
-import dev.anilbeesetti.nextplayer.settings.Setting
-import dev.anilbeesetti.nextplayer.settings.SettingsOutput
-import dev.anilbeesetti.nextplayer.settings.SettingsScreen
+import com.bharath.fastplayer.settings.Setting
+import com.bharath.fastplayer.settings.SettingsOutput
+import com.bharath.fastplayer.settings.SettingsScreen
 import kotlinx.serialization.Serializable
 
 @Serializable

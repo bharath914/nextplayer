@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.utils
+package com.bharath.fastplayer.feature.player.utils
 
 import android.content.Intent
 import android.net.Uri
@@ -6,11 +6,11 @@ import android.os.Bundle
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MediaMetadata
 import androidx.media3.common.Player
-import dev.anilbeesetti.nextplayer.core.model.VideoContentScale
-import dev.anilbeesetti.nextplayer.feature.player.extensions.getParcelableUriArray
-import dev.anilbeesetti.nextplayer.feature.player.extensions.setExtras
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderMode
-import dev.anilbeesetti.nextplayer.feature.player.model.Subtitle
+import com.bharath.fastplayer.core.model.VideoContentScale
+import com.bharath.fastplayer.feature.player.extensions.getParcelableUriArray
+import com.bharath.fastplayer.feature.player.extensions.setExtras
+import com.bharath.fastplayer.feature.player.model.DecoderMode
+import com.bharath.fastplayer.feature.player.model.Subtitle
 
 /** The VIEW intent contract shared by MX Player Free, Pro, and Next Player. */
 class PlayerApi(private val intent: Intent) {
@@ -280,8 +280,8 @@ class PlayerApi(private val intent: Intent) {
     }
 }
 
-private const val API_HEADERS_KEY = "dev.anilbeesetti.nextplayer.api.HEADERS"
-private const val API_POSITION_KEY = "dev.anilbeesetti.nextplayer.api.POSITION"
+private const val API_HEADERS_KEY = "com.bharath.fastplayer.api.HEADERS"
+private const val API_POSITION_KEY = "com.bharath.fastplayer.api.POSITION"
 
 internal val MediaItem.apiHeaders: Map<String, String>
     get() = requestMetadata.extras?.getBundle(API_HEADERS_KEY)?.let { headers ->

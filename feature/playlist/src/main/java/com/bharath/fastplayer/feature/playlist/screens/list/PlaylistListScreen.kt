@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.playlist.screens.list
+package com.bharath.fastplayer.feature.playlist.screens.list
 
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -43,21 +43,21 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import dev.anilbeesetti.nextplayer.core.model.PlaylistSummary
-import dev.anilbeesetti.nextplayer.core.model.PlaylistType
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.base.DataState
-import dev.anilbeesetti.nextplayer.core.ui.components.BindTopLevelFab
-import dev.anilbeesetti.nextplayer.core.ui.components.LocalNavigationBottomPadding
-import dev.anilbeesetti.nextplayer.core.ui.components.NextDialog
-import dev.anilbeesetti.nextplayer.core.ui.components.NextOutlinedTextField
-import dev.anilbeesetti.nextplayer.core.ui.components.NextSegmentedListItem
-import dev.anilbeesetti.nextplayer.core.ui.components.NextTopAppBar
-import dev.anilbeesetti.nextplayer.core.ui.components.TopLevelFabKey
-import dev.anilbeesetti.nextplayer.core.ui.components.tvFocusRing
-import dev.anilbeesetti.nextplayer.core.ui.components.tvListFocus
-import dev.anilbeesetti.nextplayer.core.ui.designsystem.NextIcons
-import dev.anilbeesetti.nextplayer.core.ui.extensions.copy
+import com.bharath.fastplayer.core.model.PlaylistSummary
+import com.bharath.fastplayer.core.model.PlaylistType
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.base.DataState
+import com.bharath.fastplayer.core.ui.components.BindTopLevelFab
+import com.bharath.fastplayer.core.ui.components.LocalNavigationBottomPadding
+import com.bharath.fastplayer.core.ui.components.NextDialog
+import com.bharath.fastplayer.core.ui.components.NextOutlinedTextField
+import com.bharath.fastplayer.core.ui.components.NextSegmentedListItem
+import com.bharath.fastplayer.core.ui.components.NextTopAppBar
+import com.bharath.fastplayer.core.ui.components.TopLevelFabKey
+import com.bharath.fastplayer.core.ui.components.tvFocusRing
+import com.bharath.fastplayer.core.ui.components.tvListFocus
+import com.bharath.fastplayer.core.ui.designsystem.NextIcons
+import com.bharath.fastplayer.core.ui.extensions.copy
 
 @Composable
 fun PlaylistListScreen(

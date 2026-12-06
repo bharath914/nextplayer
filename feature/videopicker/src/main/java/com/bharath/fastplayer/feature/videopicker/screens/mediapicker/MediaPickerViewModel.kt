@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.videopicker.screens.mediapicker
+package com.bharath.fastplayer.feature.videopicker.screens.mediapicker
 
 import android.content.Context
 import android.content.pm.PackageManager
@@ -8,35 +8,35 @@ import androidx.compose.runtime.Stable
 import androidx.core.content.ContextCompat
 import androidx.core.net.toUri
 import androidx.lifecycle.viewModelScope
-import dev.anilbeesetti.nextplayer.core.common.extensions.prettyName
-import dev.anilbeesetti.nextplayer.core.common.service.system.SystemService
-import dev.anilbeesetti.nextplayer.core.common.storagePermission
-import dev.anilbeesetti.nextplayer.core.data.repository.MediaRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.PlaylistRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.PreferencesRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.VaultPinRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.VaultRepository
-import dev.anilbeesetti.nextplayer.core.domain.GetRecentlyPlayedVideoUseCase
-import dev.anilbeesetti.nextplayer.core.domain.GetSortedMediaUseCase
-import dev.anilbeesetti.nextplayer.core.domain.GetSortedVideosUseCase
-import dev.anilbeesetti.nextplayer.core.domain.MediaHolder
-import dev.anilbeesetti.nextplayer.core.media.services.MediaOperationsService
-import dev.anilbeesetti.nextplayer.core.media.services.TransferEvent
-import dev.anilbeesetti.nextplayer.core.media.services.TransferMode
-import dev.anilbeesetti.nextplayer.core.media.services.TransferProgress
-import dev.anilbeesetti.nextplayer.core.media.services.TransferResult
-import dev.anilbeesetti.nextplayer.core.media.sync.MediaSynchronizer
-import dev.anilbeesetti.nextplayer.core.model.ApplicationPreferences
-import dev.anilbeesetti.nextplayer.core.model.Folder
-import dev.anilbeesetti.nextplayer.core.model.MediaViewMode
-import dev.anilbeesetti.nextplayer.core.model.PlaylistSummary
-import dev.anilbeesetti.nextplayer.core.model.PlaylistType
-import dev.anilbeesetti.nextplayer.core.model.Video
-import dev.anilbeesetti.nextplayer.core.model.findClosestFolder
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.base.DataState
-import dev.anilbeesetti.nextplayer.core.ui.base.MviViewModel
-import dev.anilbeesetti.nextplayer.feature.videopicker.state.SelectionItem
+import com.bharath.fastplayer.core.common.extensions.prettyName
+import com.bharath.fastplayer.core.common.service.system.SystemService
+import com.bharath.fastplayer.core.common.storagePermission
+import com.bharath.fastplayer.core.data.repository.MediaRepository
+import com.bharath.fastplayer.core.data.repository.PlaylistRepository
+import com.bharath.fastplayer.core.data.repository.PreferencesRepository
+import com.bharath.fastplayer.core.data.repository.VaultPinRepository
+import com.bharath.fastplayer.core.data.repository.VaultRepository
+import com.bharath.fastplayer.core.domain.GetRecentlyPlayedVideoUseCase
+import com.bharath.fastplayer.core.domain.GetSortedMediaUseCase
+import com.bharath.fastplayer.core.domain.GetSortedVideosUseCase
+import com.bharath.fastplayer.core.domain.MediaHolder
+import com.bharath.fastplayer.core.media.services.MediaOperationsService
+import com.bharath.fastplayer.core.media.services.TransferEvent
+import com.bharath.fastplayer.core.media.services.TransferMode
+import com.bharath.fastplayer.core.media.services.TransferProgress
+import com.bharath.fastplayer.core.media.services.TransferResult
+import com.bharath.fastplayer.core.media.sync.MediaSynchronizer
+import com.bharath.fastplayer.core.model.ApplicationPreferences
+import com.bharath.fastplayer.core.model.Folder
+import com.bharath.fastplayer.core.model.MediaViewMode
+import com.bharath.fastplayer.core.model.PlaylistSummary
+import com.bharath.fastplayer.core.model.PlaylistType
+import com.bharath.fastplayer.core.model.Video
+import com.bharath.fastplayer.core.model.findClosestFolder
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.base.DataState
+import com.bharath.fastplayer.core.ui.base.MviViewModel
+import com.bharath.fastplayer.feature.videopicker.state.SelectionItem
 import java.io.File
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
@@ -597,7 +597,7 @@ data class MediaPickerUiState(
     val recentlyPlayedVideo: Video? = null,
     val mediaDataState: DataState<MediaHolder?> = DataState.Loading,
     val preferences: ApplicationPreferences = ApplicationPreferences(),
-    val mediaInfo: dev.anilbeesetti.nextplayer.core.model.MediaInfo? = null,
+    val mediaInfo: com.bharath.fastplayer.core.model.MediaInfo? = null,
     val hideFlow: HideFlowState = HideFlowState.Idle,
     val transferFlow: TransferFlowState = TransferFlowState.Idle,
     val playlists: List<PlaylistSummary> = emptyList(),

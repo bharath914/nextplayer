@@ -1,11 +1,11 @@
-package dev.anilbeesetti.nextplayer.core.media.services
+package com.bharath.fastplayer.core.media.services
 
 import android.content.ContentProvider
 import android.content.ContentValues
 import android.database.Cursor
 import android.database.MatrixCursor
 import android.net.Uri
-import dev.anilbeesetti.nextplayer.core.common.extensions.VIDEO_COLLECTION_URI
+import com.bharath.fastplayer.core.common.extensions.VIDEO_COLLECTION_URI
 import java.io.File
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers

@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.ui.components
+package com.bharath.fastplayer.core.ui.components
 
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.material3.Text
@@ -13,8 +13,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.res.stringResource
-import dev.anilbeesetti.nextplayer.core.common.extensions.isValidFileName
-import dev.anilbeesetti.nextplayer.core.ui.R
+import com.bharath.fastplayer.core.common.extensions.isValidFileName
+import com.bharath.fastplayer.core.ui.R
 import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.delay
 

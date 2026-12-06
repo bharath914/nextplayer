@@ -1,9 +1,9 @@
-package dev.anilbeesetti.nextplayer
+package com.bharath.fastplayer
 
-import dev.anilbeesetti.nextplayer.core.data.repository.NetworkConnectionRepository
-import dev.anilbeesetti.nextplayer.core.media.network.keys.SshKeyStore
-import dev.anilbeesetti.nextplayer.core.model.NetworkAuthentication
-import dev.anilbeesetti.nextplayer.core.model.NetworkProtocol
+import com.bharath.fastplayer.core.data.repository.NetworkConnectionRepository
+import com.bharath.fastplayer.core.media.network.keys.SshKeyStore
+import com.bharath.fastplayer.core.model.NetworkAuthentication
+import com.bharath.fastplayer.core.model.NetworkProtocol
 import kotlinx.coroutines.flow.first
 
 internal suspend fun initializeSshKeyStore(

@@ -1,14 +1,14 @@
-package dev.anilbeesetti.nextplayer.settings.screens.general
+package com.bharath.fastplayer.settings.screens.general
 
 import android.net.Uri
 import androidx.lifecycle.viewModelScope
 import coil3.ImageLoader
-import dev.anilbeesetti.nextplayer.core.common.Logger
-import dev.anilbeesetti.nextplayer.core.data.repository.PreferencesRepository
-import dev.anilbeesetti.nextplayer.core.media.extensions.clearAllCache
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.base.MviViewModel
-import dev.anilbeesetti.nextplayer.settings.backup.SettingsBackupService
+import com.bharath.fastplayer.core.common.Logger
+import com.bharath.fastplayer.core.data.repository.PreferencesRepository
+import com.bharath.fastplayer.core.media.extensions.clearAllCache
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.base.MviViewModel
+import com.bharath.fastplayer.settings.backup.SettingsBackupService
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

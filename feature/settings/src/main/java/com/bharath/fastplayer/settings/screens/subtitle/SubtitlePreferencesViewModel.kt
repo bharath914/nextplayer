@@ -1,11 +1,11 @@
-package dev.anilbeesetti.nextplayer.settings.screens.subtitle
+package com.bharath.fastplayer.settings.screens.subtitle
 
 import androidx.compose.runtime.Stable
 import androidx.lifecycle.viewModelScope
-import dev.anilbeesetti.nextplayer.core.data.repository.PreferencesRepository
-import dev.anilbeesetti.nextplayer.core.model.Font
-import dev.anilbeesetti.nextplayer.core.model.PlayerPreferences
-import dev.anilbeesetti.nextplayer.core.ui.base.MviViewModel
+import com.bharath.fastplayer.core.data.repository.PreferencesRepository
+import com.bharath.fastplayer.core.model.Font
+import com.bharath.fastplayer.core.model.PlayerPreferences
+import com.bharath.fastplayer.core.ui.base.MviViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow

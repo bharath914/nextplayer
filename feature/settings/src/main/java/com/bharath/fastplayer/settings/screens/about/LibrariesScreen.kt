@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.settings.screens.about
+package com.bharath.fastplayer.settings.screens.about
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -28,11 +28,11 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.components.NextSegmentedListItem
-import dev.anilbeesetti.nextplayer.core.ui.components.NextTopAppBar
-import dev.anilbeesetti.nextplayer.core.ui.designsystem.NextIcons
-import dev.anilbeesetti.nextplayer.core.ui.extensions.plus
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.components.NextSegmentedListItem
+import com.bharath.fastplayer.core.ui.components.NextTopAppBar
+import com.bharath.fastplayer.core.ui.designsystem.NextIcons
+import com.bharath.fastplayer.core.ui.extensions.plus
 
 @Composable
 fun LibrariesScreen(viewModel: LibrariesViewModel) {

@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui.controls
+package com.bharath.fastplayer.feature.player.ui.controls
 
 import androidx.annotation.OptIn
 import androidx.compose.animation.core.animateDpAsState
@@ -46,8 +46,8 @@ import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.extractor.metadata.Chapter
-import dev.anilbeesetti.nextplayer.feature.player.LocalUseMaterialYouControls
-import dev.anilbeesetti.nextplayer.feature.player.state.currentChapterIndex
+import com.bharath.fastplayer.feature.player.LocalUseMaterialYouControls
+import com.bharath.fastplayer.feature.player.state.currentChapterIndex
 import kotlin.math.abs
 import kotlinx.coroutines.delay
 

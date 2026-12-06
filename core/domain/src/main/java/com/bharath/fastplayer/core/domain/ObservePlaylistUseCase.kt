@@ -1,10 +1,10 @@
-package dev.anilbeesetti.nextplayer.core.domain
+package com.bharath.fastplayer.core.domain
 
-import dev.anilbeesetti.nextplayer.core.data.repository.MediaRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.PlaylistRepository
-import dev.anilbeesetti.nextplayer.core.model.Playlist
-import dev.anilbeesetti.nextplayer.core.model.PlaylistItem
-import dev.anilbeesetti.nextplayer.core.model.PlaylistType
+import com.bharath.fastplayer.core.data.repository.MediaRepository
+import com.bharath.fastplayer.core.data.repository.PlaylistRepository
+import com.bharath.fastplayer.core.model.Playlist
+import com.bharath.fastplayer.core.model.PlaylistItem
+import com.bharath.fastplayer.core.model.PlaylistType
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged

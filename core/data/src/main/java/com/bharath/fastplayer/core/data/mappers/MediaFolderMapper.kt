@@ -1,7 +1,7 @@
-package dev.anilbeesetti.nextplayer.core.data.mappers
+package com.bharath.fastplayer.core.data.mappers
 
-import dev.anilbeesetti.nextplayer.core.media.services.MediaFolder
-import dev.anilbeesetti.nextplayer.core.model.Folder
+import com.bharath.fastplayer.core.media.services.MediaFolder
+import com.bharath.fastplayer.core.model.Folder
 
 internal fun MediaFolder.toFolder() = Folder(
     name = name,

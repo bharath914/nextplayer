@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui.controls
+package com.bharath.fastplayer.feature.player.ui.controls
 
 import androidx.activity.ComponentActivity
 import androidx.compose.foundation.layout.Column
@@ -23,9 +23,9 @@ import androidx.compose.ui.test.performKeyInput
 import androidx.compose.ui.test.performTouchInput
 import androidx.media3.common.Player
 import androidx.media3.exoplayer.ExoPlayer
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
-import dev.anilbeesetti.nextplayer.feature.player.LocalUseMaterialYouControls
-import dev.anilbeesetti.nextplayer.feature.player.extensions.setIsScrubbingModeEnabled
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.feature.player.LocalUseMaterialYouControls
+import com.bharath.fastplayer.feature.player.extensions.setIsScrubbingModeEnabled
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

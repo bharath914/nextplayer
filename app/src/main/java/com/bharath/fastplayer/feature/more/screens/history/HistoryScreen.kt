@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.more.screens.history
+package com.bharath.fastplayer.feature.more.screens.history
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
@@ -32,18 +32,18 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.base.DataState
-import dev.anilbeesetti.nextplayer.core.ui.components.NextDialog
-import dev.anilbeesetti.nextplayer.core.ui.components.NextTopAppBar
-import dev.anilbeesetti.nextplayer.core.ui.components.WatchHistoryConfirmationDialog
-import dev.anilbeesetti.nextplayer.core.ui.components.tvFocusRing
-import dev.anilbeesetti.nextplayer.core.ui.designsystem.NextIcons
-import dev.anilbeesetti.nextplayer.core.ui.extensions.copy
-import dev.anilbeesetti.nextplayer.feature.more.components.HistoryEmptyState
-import dev.anilbeesetti.nextplayer.feature.videopicker.composables.CenterCircularProgressBar
-import dev.anilbeesetti.nextplayer.feature.videopicker.composables.VideoListItem
-import dev.anilbeesetti.nextplayer.feature.videopicker.state.rememberSelectionManager
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.base.DataState
+import com.bharath.fastplayer.core.ui.components.NextDialog
+import com.bharath.fastplayer.core.ui.components.NextTopAppBar
+import com.bharath.fastplayer.core.ui.components.WatchHistoryConfirmationDialog
+import com.bharath.fastplayer.core.ui.components.tvFocusRing
+import com.bharath.fastplayer.core.ui.designsystem.NextIcons
+import com.bharath.fastplayer.core.ui.extensions.copy
+import com.bharath.fastplayer.feature.more.components.HistoryEmptyState
+import com.bharath.fastplayer.feature.videopicker.composables.CenterCircularProgressBar
+import com.bharath.fastplayer.feature.videopicker.composables.VideoListItem
+import com.bharath.fastplayer.feature.videopicker.state.rememberSelectionManager
 
 @Composable
 fun HistoryScreen(viewModel: HistoryViewModel) {

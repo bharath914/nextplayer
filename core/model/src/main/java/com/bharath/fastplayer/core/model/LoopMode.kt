@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.model
+package com.bharath.fastplayer.core.model
 
 import kotlinx.serialization.Serializable
 

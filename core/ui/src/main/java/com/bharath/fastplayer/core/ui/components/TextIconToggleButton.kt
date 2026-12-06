@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.ui.components
+package com.bharath.fastplayer.core.ui.components
 
 import androidx.compose.foundation.Indication
 import androidx.compose.foundation.clickable
@@ -20,7 +20,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
 
 @Composable
 fun TextIconToggleButton(

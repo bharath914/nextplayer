@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.media.services
+package com.bharath.fastplayer.core.media.services
 
 internal const val MAX_MEDIA_REQUEST_URIS = 2_000
 

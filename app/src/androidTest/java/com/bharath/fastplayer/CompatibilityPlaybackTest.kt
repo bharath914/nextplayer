@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer
+package com.bharath.fastplayer
 
 import android.graphics.SurfaceTexture
 import android.net.Uri

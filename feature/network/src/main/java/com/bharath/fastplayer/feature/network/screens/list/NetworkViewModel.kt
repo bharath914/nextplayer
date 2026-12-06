@@ -1,12 +1,12 @@
-package dev.anilbeesetti.nextplayer.feature.network.screens.list
+package com.bharath.fastplayer.feature.network.screens.list
 
 import android.net.Uri
 import androidx.lifecycle.viewModelScope
-import dev.anilbeesetti.nextplayer.core.data.repository.NetworkConnectionRepository
-import dev.anilbeesetti.nextplayer.core.media.network.keys.SshKeyStore
-import dev.anilbeesetti.nextplayer.core.model.NetworkAuthentication
-import dev.anilbeesetti.nextplayer.core.model.NetworkConnection
-import dev.anilbeesetti.nextplayer.core.ui.base.MviViewModel
+import com.bharath.fastplayer.core.data.repository.NetworkConnectionRepository
+import com.bharath.fastplayer.core.media.network.keys.SshKeyStore
+import com.bharath.fastplayer.core.model.NetworkAuthentication
+import com.bharath.fastplayer.core.model.NetworkConnection
+import com.bharath.fastplayer.core.ui.base.MviViewModel
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.flow.MutableStateFlow

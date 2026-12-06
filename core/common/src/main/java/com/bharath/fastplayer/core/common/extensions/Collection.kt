@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.common.extensions
+package com.bharath.fastplayer.core.common.extensions
 
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll

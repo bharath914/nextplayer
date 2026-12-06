@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.state
+package com.bharath.fastplayer.feature.player.state
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -12,7 +12,7 @@ import androidx.media3.common.Tracks
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.ui.compose.state.PlayerStateObserver
 import androidx.media3.ui.compose.state.observeState
-import dev.anilbeesetti.nextplayer.feature.player.extensions.switchTrack
+import com.bharath.fastplayer.feature.player.extensions.switchTrack
 
 @UnstableApi
 @Composable

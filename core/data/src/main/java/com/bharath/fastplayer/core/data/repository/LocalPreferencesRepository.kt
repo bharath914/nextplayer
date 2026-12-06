@@ -1,10 +1,10 @@
-package dev.anilbeesetti.nextplayer.core.data.repository
+package com.bharath.fastplayer.core.data.repository
 
-import dev.anilbeesetti.nextplayer.core.common.di.DiQualifiers
-import dev.anilbeesetti.nextplayer.core.datastore.datasource.AppPreferencesDataSource
-import dev.anilbeesetti.nextplayer.core.datastore.datasource.PlayerPreferencesDataSource
-import dev.anilbeesetti.nextplayer.core.model.ApplicationPreferences
-import dev.anilbeesetti.nextplayer.core.model.PlayerPreferences
+import com.bharath.fastplayer.core.common.di.DiQualifiers
+import com.bharath.fastplayer.core.datastore.datasource.AppPreferencesDataSource
+import com.bharath.fastplayer.core.datastore.datasource.PlayerPreferencesDataSource
+import com.bharath.fastplayer.core.model.ApplicationPreferences
+import com.bharath.fastplayer.core.model.PlayerPreferences
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow

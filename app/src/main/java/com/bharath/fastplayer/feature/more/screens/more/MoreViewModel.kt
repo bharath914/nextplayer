@@ -1,12 +1,12 @@
-package dev.anilbeesetti.nextplayer.feature.more.screens.more
+package com.bharath.fastplayer.feature.more.screens.more
 
 import androidx.lifecycle.viewModelScope
-import dev.anilbeesetti.nextplayer.core.data.repository.MediaRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.PreferencesRepository
-import dev.anilbeesetti.nextplayer.core.model.ApplicationPreferences
-import dev.anilbeesetti.nextplayer.core.model.Video
-import dev.anilbeesetti.nextplayer.core.ui.base.DataState
-import dev.anilbeesetti.nextplayer.core.ui.base.MviViewModel
+import com.bharath.fastplayer.core.data.repository.MediaRepository
+import com.bharath.fastplayer.core.data.repository.PreferencesRepository
+import com.bharath.fastplayer.core.model.ApplicationPreferences
+import com.bharath.fastplayer.core.model.Video
+import com.bharath.fastplayer.core.ui.base.DataState
+import com.bharath.fastplayer.core.ui.base.MviViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow

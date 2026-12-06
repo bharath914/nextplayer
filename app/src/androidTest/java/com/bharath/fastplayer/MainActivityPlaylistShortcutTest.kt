@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer
+package com.bharath.fastplayer
 
 import android.content.Context
 import androidx.compose.ui.test.assertIsDisplayed
@@ -11,10 +11,10 @@ import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.rule.GrantPermissionRule
-import dev.anilbeesetti.nextplayer.core.common.storagePermission
-import dev.anilbeesetti.nextplayer.core.data.repository.PlaylistRepository
-import dev.anilbeesetti.nextplayer.core.model.PlaylistSummary
-import dev.anilbeesetti.nextplayer.core.model.PlaylistType
+import com.bharath.fastplayer.core.common.storagePermission
+import com.bharath.fastplayer.core.data.repository.PlaylistRepository
+import com.bharath.fastplayer.core.model.PlaylistSummary
+import com.bharath.fastplayer.core.model.PlaylistType
 import kotlinx.coroutines.runBlocking
 import org.junit.Rule
 import org.junit.Test

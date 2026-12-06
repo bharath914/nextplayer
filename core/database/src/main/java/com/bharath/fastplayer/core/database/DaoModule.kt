@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.database
+package com.bharath.fastplayer.core.database
 
 import org.koin.core.annotation.Factory
 import org.koin.core.annotation.Module

@@ -1,6 +1,6 @@
-package dev.anilbeesetti.nextplayer.core.media.network
+package com.bharath.fastplayer.core.media.network
 
-import dev.anilbeesetti.nextplayer.core.model.NetworkConnection
+import com.bharath.fastplayer.core.model.NetworkConnection
 
 /**
  * Looks up a saved connection by id.

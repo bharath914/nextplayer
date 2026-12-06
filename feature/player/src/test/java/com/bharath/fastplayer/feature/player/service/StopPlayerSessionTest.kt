@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.service
+package com.bharath.fastplayer.feature.player.service
 
 import android.content.Intent
 import android.os.Bundle
@@ -7,8 +7,8 @@ import androidx.media3.common.MediaItem
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.session.MediaSession
 import androidx.media3.session.SessionResult
-import dev.anilbeesetti.nextplayer.core.data.repository.MediaRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.fake.FakeMediaRepository
+import com.bharath.fastplayer.core.data.repository.MediaRepository
+import com.bharath.fastplayer.core.data.repository.fake.FakeMediaRepository
 import kotlinx.coroutines.CompletableDeferred
 import org.junit.After
 import org.junit.Assert.assertEquals

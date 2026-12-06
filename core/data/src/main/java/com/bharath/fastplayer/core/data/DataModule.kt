@@ -1,10 +1,10 @@
-package dev.anilbeesetti.nextplayer.core.data
+package com.bharath.fastplayer.core.data
 
-import dev.anilbeesetti.nextplayer.core.data.repository.NetworkConnectionRepository
-import dev.anilbeesetti.nextplayer.core.database.DatabaseModule
-import dev.anilbeesetti.nextplayer.core.datastore.di.DataStoreModule
-import dev.anilbeesetti.nextplayer.core.media.MediaModule
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkConnectionResolver
+import com.bharath.fastplayer.core.data.repository.NetworkConnectionRepository
+import com.bharath.fastplayer.core.database.DatabaseModule
+import com.bharath.fastplayer.core.datastore.di.DataStoreModule
+import com.bharath.fastplayer.core.media.MediaModule
+import com.bharath.fastplayer.core.media.network.NetworkConnectionResolver
 import org.koin.core.annotation.ComponentScan
 import org.koin.core.annotation.Module
 import org.koin.core.annotation.Single

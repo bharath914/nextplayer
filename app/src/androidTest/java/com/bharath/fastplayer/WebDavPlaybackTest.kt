@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer
+package com.bharath.fastplayer
 
 import android.content.ComponentName
 import android.content.Intent
@@ -11,13 +11,13 @@ import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.rule.GrantPermissionRule
 import androidx.test.runner.lifecycle.ActivityLifecycleMonitorRegistry
 import androidx.test.runner.lifecycle.Stage
+import com.bharath.fastplayer.core.common.storagePermission
+import com.bharath.fastplayer.core.data.repository.PreferencesRepository
+import com.bharath.fastplayer.core.model.LoopMode
+import com.bharath.fastplayer.core.model.Resume
+import com.bharath.fastplayer.feature.player.PlayerActivity
+import com.bharath.fastplayer.feature.player.service.PlayerService
 import com.google.common.util.concurrent.ListenableFuture
-import dev.anilbeesetti.nextplayer.core.common.storagePermission
-import dev.anilbeesetti.nextplayer.core.data.repository.PreferencesRepository
-import dev.anilbeesetti.nextplayer.core.model.LoopMode
-import dev.anilbeesetti.nextplayer.core.model.Resume
-import dev.anilbeesetti.nextplayer.feature.player.PlayerActivity
-import dev.anilbeesetti.nextplayer.feature.player.service.PlayerService
 import java.util.concurrent.CopyOnWriteArrayList
 import java.util.concurrent.TimeUnit
 import kotlinx.coroutines.runBlocking

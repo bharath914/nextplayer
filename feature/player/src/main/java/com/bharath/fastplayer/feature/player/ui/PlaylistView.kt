@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui
+package com.bharath.fastplayer.feature.player.ui
 
 import android.net.Uri
 import androidx.annotation.OptIn
@@ -50,12 +50,12 @@ import androidx.media3.common.util.UnstableApi
 import coil3.compose.AsyncImage
 import coil3.request.ImageRequest
 import coil3.request.crossfade
-import dev.anilbeesetti.nextplayer.core.common.Utils
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.components.NextSegmentedListItem
-import dev.anilbeesetti.nextplayer.core.ui.designsystem.NextIcons
-import dev.anilbeesetti.nextplayer.feature.player.state.rememberPlaylistState
-import dev.anilbeesetti.nextplayer.feature.player.utils.playlistQueueKey
+import com.bharath.fastplayer.core.common.Utils
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.components.NextSegmentedListItem
+import com.bharath.fastplayer.core.ui.designsystem.NextIcons
+import com.bharath.fastplayer.feature.player.state.rememberPlaylistState
+import com.bharath.fastplayer.feature.player.utils.playlistQueueKey
 import sh.calvin.reorderable.DragGestureDetector
 import sh.calvin.reorderable.ReorderableCollectionItemScope
 import sh.calvin.reorderable.ReorderableItem

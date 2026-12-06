@@ -1,15 +1,15 @@
-package dev.anilbeesetti.nextplayer.feature.playlist.navigation
+package com.bharath.fastplayer.feature.playlist.navigation
 
 import android.net.Uri
 import androidx.compose.runtime.SideEffect
 import androidx.navigation3.runtime.EntryProviderScope
 import androidx.navigation3.runtime.NavBackStack
 import androidx.navigation3.runtime.NavKey
-import dev.anilbeesetti.nextplayer.core.model.PlaylistSummary
-import dev.anilbeesetti.nextplayer.feature.playlist.screens.detail.PlaylistDetailScreen
-import dev.anilbeesetti.nextplayer.feature.playlist.screens.detail.PlaylistDetailViewModel
-import dev.anilbeesetti.nextplayer.feature.playlist.screens.list.PlaylistListScreen
-import dev.anilbeesetti.nextplayer.feature.playlist.screens.list.PlaylistListViewModel
+import com.bharath.fastplayer.core.model.PlaylistSummary
+import com.bharath.fastplayer.feature.playlist.screens.detail.PlaylistDetailScreen
+import com.bharath.fastplayer.feature.playlist.screens.detail.PlaylistDetailViewModel
+import com.bharath.fastplayer.feature.playlist.screens.list.PlaylistListScreen
+import com.bharath.fastplayer.feature.playlist.screens.list.PlaylistListViewModel
 import kotlinx.serialization.Serializable
 import org.koin.compose.viewmodel.koinViewModel
 import org.koin.core.parameter.parametersOf

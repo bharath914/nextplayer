@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.playlist.screens.detail
+package com.bharath.fastplayer.feature.playlist.screens.detail
 
 import android.content.Context
 import android.net.Uri
@@ -18,14 +18,14 @@ import androidx.compose.ui.test.pressKey
 import androidx.compose.ui.test.requestFocus
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.platform.app.InstrumentationRegistry
-import dev.anilbeesetti.nextplayer.core.common.extensions.isTelevision
-import dev.anilbeesetti.nextplayer.core.model.Playlist
-import dev.anilbeesetti.nextplayer.core.model.PlaylistItem
-import dev.anilbeesetti.nextplayer.core.model.PlaylistType
-import dev.anilbeesetti.nextplayer.core.model.Video
-import dev.anilbeesetti.nextplayer.core.ui.base.ActionState
-import dev.anilbeesetti.nextplayer.core.ui.base.DataState
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.core.common.extensions.isTelevision
+import com.bharath.fastplayer.core.model.Playlist
+import com.bharath.fastplayer.core.model.PlaylistItem
+import com.bharath.fastplayer.core.model.PlaylistType
+import com.bharath.fastplayer.core.model.Video
+import com.bharath.fastplayer.core.ui.base.ActionState
+import com.bharath.fastplayer.core.ui.base.DataState
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
 import org.junit.Assert.assertEquals
 import org.junit.Assume.assumeTrue
 import org.junit.Rule

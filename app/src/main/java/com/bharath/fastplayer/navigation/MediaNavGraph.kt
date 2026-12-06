@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.navigation
+package com.bharath.fastplayer.navigation
 
 import android.content.Context
 import android.content.Intent
@@ -6,14 +6,14 @@ import android.net.Uri
 import androidx.navigation3.runtime.EntryProviderScope
 import androidx.navigation3.runtime.NavBackStack
 import androidx.navigation3.runtime.NavKey
-import dev.anilbeesetti.nextplayer.feature.player.PlayerActivity
-import dev.anilbeesetti.nextplayer.feature.player.utils.PlayerApi
-import dev.anilbeesetti.nextplayer.feature.videopicker.navigation.mediaPickerEntry
-import dev.anilbeesetti.nextplayer.feature.videopicker.navigation.navigateToMediaPickerScreen
-import dev.anilbeesetti.nextplayer.feature.videopicker.navigation.navigateToSearch
-import dev.anilbeesetti.nextplayer.feature.videopicker.navigation.navigateToVault
-import dev.anilbeesetti.nextplayer.feature.videopicker.navigation.searchEntry
-import dev.anilbeesetti.nextplayer.settings.navigation.navigateToSettings
+import com.bharath.fastplayer.feature.player.PlayerActivity
+import com.bharath.fastplayer.feature.player.utils.PlayerApi
+import com.bharath.fastplayer.feature.videopicker.navigation.mediaPickerEntry
+import com.bharath.fastplayer.feature.videopicker.navigation.navigateToMediaPickerScreen
+import com.bharath.fastplayer.feature.videopicker.navigation.navigateToSearch
+import com.bharath.fastplayer.feature.videopicker.navigation.navigateToVault
+import com.bharath.fastplayer.feature.videopicker.navigation.searchEntry
+import com.bharath.fastplayer.settings.navigation.navigateToSettings
 
 fun EntryProviderScope<NavKey>.mediaNavGraph(context: Context, backStack: NavBackStack<NavKey>) {
     mediaPickerEntry(

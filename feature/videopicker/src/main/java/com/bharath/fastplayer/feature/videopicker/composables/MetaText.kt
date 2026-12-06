@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.videopicker.composables
+package com.bharath.fastplayer.feature.videopicker.composables
 
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.material3.MaterialTheme
@@ -6,7 +6,7 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextOverflow
-import dev.anilbeesetti.nextplayer.core.ui.theme.meta
+import com.bharath.fastplayer.core.ui.theme.meta
 
 /** One quiet line of figures such as size and resolution, joined with a middle dot. */
 @Composable

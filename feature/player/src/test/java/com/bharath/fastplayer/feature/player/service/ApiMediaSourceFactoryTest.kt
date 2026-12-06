@@ -1,11 +1,11 @@
-package dev.anilbeesetti.nextplayer.feature.player.service
+package com.bharath.fastplayer.feature.player.service
 
 import android.net.Uri
 import androidx.media3.common.C
 import androidx.media3.common.MediaItem
 import androidx.media3.exoplayer.source.UnrecognizedInputFormatException
-import dev.anilbeesetti.nextplayer.feature.player.extensions.copy
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderMode
+import com.bharath.fastplayer.feature.player.extensions.copy
+import com.bharath.fastplayer.feature.player.model.DecoderMode
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

@@ -1,8 +1,8 @@
-package dev.anilbeesetti.nextplayer.core.data.mappers
+package com.bharath.fastplayer.core.data.mappers
 
-import dev.anilbeesetti.nextplayer.core.model.AudioStreamInfo
-import dev.anilbeesetti.nextplayer.core.model.SubtitleStreamInfo
-import dev.anilbeesetti.nextplayer.core.model.VideoStreamInfo
+import com.bharath.fastplayer.core.model.AudioStreamInfo
+import com.bharath.fastplayer.core.model.SubtitleStreamInfo
+import com.bharath.fastplayer.core.model.VideoStreamInfo
 import io.github.anilbeesetti.nextlib.mediainfo.AudioStream
 import io.github.anilbeesetti.nextlib.mediainfo.SubtitleStream
 import io.github.anilbeesetti.nextlib.mediainfo.VideoStream

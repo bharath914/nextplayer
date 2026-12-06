@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui.controls
+package com.bharath.fastplayer.feature.player.ui.controls
 
 import android.os.Looper
 import androidx.activity.ComponentActivity
@@ -39,12 +39,12 @@ import androidx.media3.common.TrackGroup
 import androidx.media3.common.Tracks
 import androidx.media3.extractor.metadata.Chapter
 import androidx.media3.ui.compose.state.rememberProgressStateWithTickInterval
+import com.bharath.fastplayer.core.model.VideoContentScale
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.feature.player.state.rememberChaptersState
 import com.google.common.util.concurrent.Futures
 import com.google.common.util.concurrent.ListenableFuture
-import dev.anilbeesetti.nextplayer.core.model.VideoContentScale
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
-import dev.anilbeesetti.nextplayer.feature.player.state.rememberChaptersState
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.service
+package com.bharath.fastplayer.feature.player.service
 
 import android.media.MediaCodecInfo.CodecProfileLevel
 import android.media.MediaFormat
@@ -8,8 +8,8 @@ import android.os.Looper
 import androidx.media3.common.MimeTypes
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.exoplayer.mediacodec.MediaCodecAdapter
-import dev.anilbeesetti.nextplayer.feature.player.model.VideoDynamicRange
-import dev.anilbeesetti.nextplayer.feature.player.model.videoDynamicRange
+import com.bharath.fastplayer.feature.player.model.VideoDynamicRange
+import com.bharath.fastplayer.feature.player.model.videoDynamicRange
 
 @UnstableApi
 internal class HdrToneMapping(private val onOutputChanged: () -> Unit) {

@@ -1,13 +1,13 @@
-package dev.anilbeesetti.nextplayer.feature.videopicker.navigation
+package com.bharath.fastplayer.feature.videopicker.navigation
 
 import android.net.Uri
 import androidx.compose.runtime.SideEffect
 import androidx.navigation3.runtime.EntryProviderScope
 import androidx.navigation3.runtime.NavBackStack
 import androidx.navigation3.runtime.NavKey
-import dev.anilbeesetti.nextplayer.feature.videopicker.screens.mediapicker.MediaPickerViewModel
-import dev.anilbeesetti.nextplayer.feature.videopicker.screens.search.SearchScreen
-import dev.anilbeesetti.nextplayer.feature.videopicker.screens.search.SearchViewModel
+import com.bharath.fastplayer.feature.videopicker.screens.mediapicker.MediaPickerViewModel
+import com.bharath.fastplayer.feature.videopicker.screens.search.SearchScreen
+import com.bharath.fastplayer.feature.videopicker.screens.search.SearchViewModel
 import kotlinx.serialization.Serializable
 import org.koin.compose.viewmodel.koinViewModel
 import org.koin.core.parameter.parametersOf

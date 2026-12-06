@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.buttons
+package com.bharath.fastplayer.feature.player.buttons
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -28,9 +28,9 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.LocalViewConfiguration
 import androidx.compose.ui.unit.dp
-import dev.anilbeesetti.nextplayer.core.common.extensions.isTelevision
-import dev.anilbeesetti.nextplayer.core.ui.components.tvFocusRing
-import dev.anilbeesetti.nextplayer.feature.player.LocalUseMaterialYouControls
+import com.bharath.fastplayer.core.common.extensions.isTelevision
+import com.bharath.fastplayer.core.ui.components.tvFocusRing
+import com.bharath.fastplayer.feature.player.LocalUseMaterialYouControls
 import kotlin.time.Duration.Companion.milliseconds
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.collectLatest

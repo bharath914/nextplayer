@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.media.network.sftp
+package com.bharath.fastplayer.core.media.network.sftp
 
 import java.security.Provider
 import java.security.Security

@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.ui.composables
+package com.bharath.fastplayer.core.ui.composables
 
 import android.Manifest
 import androidx.compose.material3.AlertDialog
@@ -8,9 +8,9 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.preview.DayNightPreview
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.preview.DayNightPreview
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
 
 @Composable
 fun PermissionRationaleDialog(

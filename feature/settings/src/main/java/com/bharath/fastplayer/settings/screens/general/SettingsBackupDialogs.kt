@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.settings.screens.general
+package com.bharath.fastplayer.settings.screens.general
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -15,10 +15,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.components.CancelButton
-import dev.anilbeesetti.nextplayer.core.ui.components.NextDialog
-import dev.anilbeesetti.nextplayer.core.ui.components.tvFocusRing
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.components.CancelButton
+import com.bharath.fastplayer.core.ui.components.NextDialog
+import com.bharath.fastplayer.core.ui.components.tvFocusRing
 
 @Composable
 internal fun ExportSettingsDialog(

@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.model
+package com.bharath.fastplayer.feature.player.model
 
 import io.github.anilbeesetti.nextlib.media3ext.ffdecoder.DecoderMode as NextDecoderMode
 

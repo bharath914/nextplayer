@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.crash
+package com.bharath.fastplayer.crash
 
 import android.content.ClipData
 import android.content.Intent
@@ -51,16 +51,16 @@ import androidx.core.content.FileProvider
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.lifecycleScope
-import dev.anilbeesetti.nextplayer.BuildConfig
-import dev.anilbeesetti.nextplayer.MainActivity
-import dev.anilbeesetti.nextplayer.MainActivityUiState
-import dev.anilbeesetti.nextplayer.MainViewModel
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.designsystem.NextIcons
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
-import dev.anilbeesetti.nextplayer.shouldUseDarkTheme
-import dev.anilbeesetti.nextplayer.shouldUseDynamicTheming
-import dev.anilbeesetti.nextplayer.shouldUseHighContrastDarkTheme
+import com.bharath.fastplayer.BuildConfig
+import com.bharath.fastplayer.MainActivity
+import com.bharath.fastplayer.MainActivityUiState
+import com.bharath.fastplayer.MainViewModel
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.designsystem.NextIcons
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.shouldUseDarkTheme
+import com.bharath.fastplayer.shouldUseDynamicTheming
+import com.bharath.fastplayer.shouldUseHighContrastDarkTheme
 import java.io.BufferedReader
 import java.io.File
 import java.io.InputStreamReader

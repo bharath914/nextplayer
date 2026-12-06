@@ -1,10 +1,10 @@
-package dev.anilbeesetti.nextplayer.settings.screens.audio
+package com.bharath.fastplayer.settings.screens.audio
 
 import androidx.compose.runtime.Stable
 import androidx.lifecycle.viewModelScope
-import dev.anilbeesetti.nextplayer.core.data.repository.PreferencesRepository
-import dev.anilbeesetti.nextplayer.core.model.PlayerPreferences
-import dev.anilbeesetti.nextplayer.core.ui.base.MviViewModel
+import com.bharath.fastplayer.core.data.repository.PreferencesRepository
+import com.bharath.fastplayer.core.model.PlayerPreferences
+import com.bharath.fastplayer.core.ui.base.MviViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow

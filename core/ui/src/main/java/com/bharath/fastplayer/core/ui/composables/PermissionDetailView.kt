@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.ui.composables
+package com.bharath.fastplayer.core.ui.composables
 
 import android.Manifest
 import android.content.Intent
@@ -23,9 +23,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.core.net.toUri
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.preview.DayNightPreview
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.preview.DayNightPreview
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
 
 @Composable
 fun PermissionDetailView(text: String) {

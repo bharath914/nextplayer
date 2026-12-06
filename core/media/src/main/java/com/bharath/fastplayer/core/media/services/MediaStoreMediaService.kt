@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.media.services
+package com.bharath.fastplayer.core.media.services
 
 import android.content.ContentUris
 import android.content.Context
@@ -10,9 +10,9 @@ import android.os.Bundle
 import android.provider.MediaStore
 import android.util.LruCache
 import androidx.annotation.RequiresApi
-import dev.anilbeesetti.nextplayer.core.common.di.DiQualifiers
-import dev.anilbeesetti.nextplayer.core.common.extensions.VIDEO_COLLECTION_URI
-import dev.anilbeesetti.nextplayer.core.common.extensions.prettyName
+import com.bharath.fastplayer.core.common.di.DiQualifiers
+import com.bharath.fastplayer.core.common.extensions.VIDEO_COLLECTION_URI
+import com.bharath.fastplayer.core.common.extensions.prettyName
 import io.github.anilbeesetti.nextlib.mediainfo.MediaInfoBuilder
 import java.io.File
 import kotlin.time.Duration.Companion.milliseconds

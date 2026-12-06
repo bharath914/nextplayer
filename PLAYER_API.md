@@ -28,8 +28,8 @@ Use these intent fields:
 | --- | --- |
 | Action | `Intent.ACTION_VIEW` (`android.intent.action.VIEW`) |
 | Data | The media `Uri` to start playing |
-| Package | `dev.anilbeesetti.nextplayer`; debug builds use `dev.anilbeesetti.nextplayer.debug` |
-| Activity | `dev.anilbeesetti.nextplayer.feature.player.PlayerActivity` |
+| Package | `com.bharath.fastplayer`; debug builds use `com.bharath.fastplayer.debug` |
+| Activity | `com.bharath.fastplayer.feature.player.PlayerActivity` |
 | MIME type | An appropriate type such as `video/mp4`, `video/*`, or `application/vnd.apple.mpegurl` |
 
 Set the package or component explicitly when you want Next Player. Intents addressed
@@ -65,8 +65,8 @@ Launch the request from that Activity or Fragment:
 ```kotlin
 val intent = Intent(Intent.ACTION_VIEW).apply {
     setClassName(
-        "dev.anilbeesetti.nextplayer",
-        "dev.anilbeesetti.nextplayer.feature.player.PlayerActivity",
+        "com.bharath.fastplayer",
+        "com.bharath.fastplayer.feature.player.PlayerActivity",
     )
     setDataAndType(videoUri, "video/mp4")
     putExtra("title", "Example video")
@@ -95,7 +95,7 @@ for Android's package visibility rules. Add this inside the caller's manifest:
 
 ```xml
 <queries>
-    <package android:name="dev.anilbeesetti.nextplayer" />
+    <package android:name="com.bharath.fastplayer" />
 </queries>
 ```
 

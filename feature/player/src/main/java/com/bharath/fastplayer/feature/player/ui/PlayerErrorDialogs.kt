@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui
+package com.bharath.fastplayer.feature.player.ui
 
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Text
@@ -6,11 +6,11 @@ import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.stringResource
 import androidx.media3.common.PlaybackException
-import dev.anilbeesetti.nextplayer.core.ui.R as coreUiR
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderRecoveryState
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderRecoveryStatus
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderTrackType
-import dev.anilbeesetti.nextplayer.feature.player.model.labelRes
+import com.bharath.fastplayer.core.ui.R as coreUiR
+import com.bharath.fastplayer.feature.player.model.DecoderRecoveryState
+import com.bharath.fastplayer.feature.player.model.DecoderRecoveryStatus
+import com.bharath.fastplayer.feature.player.model.DecoderTrackType
+import com.bharath.fastplayer.feature.player.model.labelRes
 
 @Composable
 internal fun PlayerErrorDialogs(

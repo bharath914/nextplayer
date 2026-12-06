@@ -1,16 +1,16 @@
-package dev.anilbeesetti.nextplayer.feature.playlist.screens.detail
+package com.bharath.fastplayer.feature.playlist.screens.detail
 
 import android.content.Context
 import android.net.Uri
-import dev.anilbeesetti.nextplayer.core.data.playlist.M3UParser
-import dev.anilbeesetti.nextplayer.core.data.repository.fake.FakeMediaRepository
-import dev.anilbeesetti.nextplayer.core.domain.ObservePlaylistUseCase
-import dev.anilbeesetti.nextplayer.core.model.PlaylistItemRecord
-import dev.anilbeesetti.nextplayer.core.model.PlaylistRecord
-import dev.anilbeesetti.nextplayer.core.model.PlaylistType
-import dev.anilbeesetti.nextplayer.core.ui.base.DataState
-import dev.anilbeesetti.nextplayer.feature.playlist.FakePlaylistRepository
-import dev.anilbeesetti.nextplayer.feature.playlist.FakeSystemService
+import com.bharath.fastplayer.core.data.playlist.M3UParser
+import com.bharath.fastplayer.core.data.repository.fake.FakeMediaRepository
+import com.bharath.fastplayer.core.domain.ObservePlaylistUseCase
+import com.bharath.fastplayer.core.model.PlaylistItemRecord
+import com.bharath.fastplayer.core.model.PlaylistRecord
+import com.bharath.fastplayer.core.model.PlaylistType
+import com.bharath.fastplayer.core.ui.base.DataState
+import com.bharath.fastplayer.feature.playlist.FakePlaylistRepository
+import com.bharath.fastplayer.feature.playlist.FakeSystemService
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.StandardTestDispatcher

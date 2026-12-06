@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.videopicker.screens.search
+package com.bharath.fastplayer.feature.videopicker.screens.search
 
 import androidx.activity.ComponentActivity
 import androidx.compose.runtime.getValue
@@ -14,12 +14,12 @@ import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performTouchInput
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import dev.anilbeesetti.nextplayer.core.domain.SearchResults
-import dev.anilbeesetti.nextplayer.core.model.Video
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
-import dev.anilbeesetti.nextplayer.feature.videopicker.screens.mediapicker.MediaPickerAction
-import dev.anilbeesetti.nextplayer.feature.videopicker.state.toSelectedVideo
+import com.bharath.fastplayer.core.domain.SearchResults
+import com.bharath.fastplayer.core.model.Video
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.feature.videopicker.screens.mediapicker.MediaPickerAction
+import com.bharath.fastplayer.feature.videopicker.state.toSelectedVideo
 import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test

@@ -1,18 +1,18 @@
-package dev.anilbeesetti.nextplayer.core.database
+package com.bharath.fastplayer.core.database
 
 import androidx.room.Database
 import androidx.room.RoomDatabase
 import androidx.room.migration.Migration
 import androidx.sqlite.db.SupportSQLiteDatabase
-import dev.anilbeesetti.nextplayer.core.database.dao.HiddenVideoDao
-import dev.anilbeesetti.nextplayer.core.database.dao.MediumStateDao
-import dev.anilbeesetti.nextplayer.core.database.dao.NetworkConnectionDao
-import dev.anilbeesetti.nextplayer.core.database.dao.PlaylistDao
-import dev.anilbeesetti.nextplayer.core.database.entities.HiddenVideoEntity
-import dev.anilbeesetti.nextplayer.core.database.entities.MediumStateEntity
-import dev.anilbeesetti.nextplayer.core.database.entities.NetworkConnectionEntity
-import dev.anilbeesetti.nextplayer.core.database.entities.PlaylistEntity
-import dev.anilbeesetti.nextplayer.core.database.entities.PlaylistItemEntity
+import com.bharath.fastplayer.core.database.dao.HiddenVideoDao
+import com.bharath.fastplayer.core.database.dao.MediumStateDao
+import com.bharath.fastplayer.core.database.dao.NetworkConnectionDao
+import com.bharath.fastplayer.core.database.dao.PlaylistDao
+import com.bharath.fastplayer.core.database.entities.HiddenVideoEntity
+import com.bharath.fastplayer.core.database.entities.MediumStateEntity
+import com.bharath.fastplayer.core.database.entities.NetworkConnectionEntity
+import com.bharath.fastplayer.core.database.entities.PlaylistEntity
+import com.bharath.fastplayer.core.database.entities.PlaylistItemEntity
 
 @Database(
     entities = [

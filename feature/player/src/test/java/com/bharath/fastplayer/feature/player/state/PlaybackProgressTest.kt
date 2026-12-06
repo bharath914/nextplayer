@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.state
+package com.bharath.fastplayer.feature.player.state
 
 import android.os.Looper
 import androidx.activity.ComponentActivity

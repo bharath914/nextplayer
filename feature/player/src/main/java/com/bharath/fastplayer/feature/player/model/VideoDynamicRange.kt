@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.model
+package com.bharath.fastplayer.feature.player.model
 
 import android.view.Display.HdrCapabilities
 import androidx.media3.common.C
@@ -6,7 +6,7 @@ import androidx.media3.common.Format
 import androidx.media3.common.MimeTypes
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.exoplayer.mediacodec.MediaCodecUtil
-import dev.anilbeesetti.nextplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.R
 
 enum class VideoDynamicRange(private vararg val hdrTypes: Int) {
     SDR,

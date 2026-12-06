@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.playlist.screens.list
+package com.bharath.fastplayer.feature.playlist.screens.list
 
 import android.content.Context
 import androidx.compose.runtime.CompositionLocalProvider
@@ -14,14 +14,14 @@ import androidx.compose.ui.test.performKeyInput
 import androidx.compose.ui.test.performTextInput
 import androidx.compose.ui.test.pressKey
 import androidx.test.core.app.ApplicationProvider
-import dev.anilbeesetti.nextplayer.core.common.extensions.isTelevision
-import dev.anilbeesetti.nextplayer.core.model.PlaylistSummary
-import dev.anilbeesetti.nextplayer.core.model.PlaylistType
-import dev.anilbeesetti.nextplayer.core.ui.base.DataState
-import dev.anilbeesetti.nextplayer.core.ui.components.LocalTopLevelFabSetter
-import dev.anilbeesetti.nextplayer.core.ui.components.TopLevelFabKey
-import dev.anilbeesetti.nextplayer.core.ui.components.TopLevelFabState
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.core.common.extensions.isTelevision
+import com.bharath.fastplayer.core.model.PlaylistSummary
+import com.bharath.fastplayer.core.model.PlaylistType
+import com.bharath.fastplayer.core.ui.base.DataState
+import com.bharath.fastplayer.core.ui.components.LocalTopLevelFabSetter
+import com.bharath.fastplayer.core.ui.components.TopLevelFabKey
+import com.bharath.fastplayer.core.ui.components.TopLevelFabState
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
 import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test

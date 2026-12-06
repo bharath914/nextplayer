@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.settings.backup
+package com.bharath.fastplayer.settings.backup
 
 import android.content.ContentProvider
 import android.content.ContentValues
@@ -6,11 +6,11 @@ import android.content.pm.ProviderInfo
 import android.database.Cursor
 import android.net.Uri
 import android.os.ParcelFileDescriptor
-import dev.anilbeesetti.nextplayer.core.data.repository.NetworkConnectionRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.fake.FakePreferencesRepository
-import dev.anilbeesetti.nextplayer.core.media.network.keys.SshKeyStore
-import dev.anilbeesetti.nextplayer.core.media.network.keys.StagedSshKey
-import dev.anilbeesetti.nextplayer.core.model.NetworkConnection
+import com.bharath.fastplayer.core.data.repository.NetworkConnectionRepository
+import com.bharath.fastplayer.core.data.repository.fake.FakePreferencesRepository
+import com.bharath.fastplayer.core.media.network.keys.SshKeyStore
+import com.bharath.fastplayer.core.media.network.keys.StagedSshKey
+import com.bharath.fastplayer.core.model.NetworkConnection
 import java.io.File
 import java.io.FileNotFoundException
 import kotlinx.coroutines.flow.Flow

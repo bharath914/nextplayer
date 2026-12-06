@@ -1,6 +1,6 @@
-package dev.anilbeesetti.nextplayer.settings.screens.player
+package com.bharath.fastplayer.settings.screens.player
 
-import dev.anilbeesetti.nextplayer.core.data.repository.fake.FakePreferencesRepository
+import com.bharath.fastplayer.core.data.repository.fake.FakePreferencesRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.test.StandardTestDispatcher

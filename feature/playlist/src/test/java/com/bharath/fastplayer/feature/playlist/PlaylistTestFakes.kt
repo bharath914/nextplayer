@@ -1,14 +1,14 @@
-package dev.anilbeesetti.nextplayer.feature.playlist
+package com.bharath.fastplayer.feature.playlist
 
 import android.net.Uri
 import androidx.activity.ComponentActivity
-import dev.anilbeesetti.nextplayer.core.common.service.system.SystemService
-import dev.anilbeesetti.nextplayer.core.data.repository.PlaylistRepository
-import dev.anilbeesetti.nextplayer.core.model.M3UPlaylist
-import dev.anilbeesetti.nextplayer.core.model.M3UPlaylistItem
-import dev.anilbeesetti.nextplayer.core.model.PlaylistRecord
-import dev.anilbeesetti.nextplayer.core.model.PlaylistSummary
-import dev.anilbeesetti.nextplayer.core.model.PlaylistType
+import com.bharath.fastplayer.core.common.service.system.SystemService
+import com.bharath.fastplayer.core.data.repository.PlaylistRepository
+import com.bharath.fastplayer.core.model.M3UPlaylist
+import com.bharath.fastplayer.core.model.M3UPlaylistItem
+import com.bharath.fastplayer.core.model.PlaylistRecord
+import com.bharath.fastplayer.core.model.PlaylistSummary
+import com.bharath.fastplayer.core.model.PlaylistType
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 

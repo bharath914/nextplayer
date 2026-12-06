@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.media.network.keys
+package com.bharath.fastplayer.core.media.network.keys
 
 import java.io.ByteArrayInputStream
 import java.io.File

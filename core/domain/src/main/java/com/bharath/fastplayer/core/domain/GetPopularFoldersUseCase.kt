@@ -1,7 +1,7 @@
-package dev.anilbeesetti.nextplayer.core.domain
+package com.bharath.fastplayer.core.domain
 
-import dev.anilbeesetti.nextplayer.core.common.di.DiQualifiers
-import dev.anilbeesetti.nextplayer.core.model.Folder
+import com.bharath.fastplayer.core.common.di.DiQualifiers
+import com.bharath.fastplayer.core.model.Folder
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine

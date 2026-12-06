@@ -1,12 +1,12 @@
-package dev.anilbeesetti.nextplayer.feature.player.extensions
+package com.bharath.fastplayer.feature.player.extensions
 
 import android.net.Uri
 import android.os.Bundle
 import androidx.core.net.toUri
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MediaMetadata
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderMode
-import dev.anilbeesetti.nextplayer.feature.player.service.decoderMode
+import com.bharath.fastplayer.feature.player.model.DecoderMode
+import com.bharath.fastplayer.feature.player.service.decoderMode
 
 private const val MEDIA_METADATA_EXTERNAL_AUDIO_KEY = "external_audio"
 

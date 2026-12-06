@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.state
+package com.bharath.fastplayer.feature.player.state
 
 import android.content.BroadcastReceiver
 import android.content.Context
@@ -26,9 +26,9 @@ import androidx.media3.common.Player
 import androidx.media3.common.listen
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.session.MediaController
-import dev.anilbeesetti.nextplayer.feature.player.service.getIsLoudnessGainSupported
-import dev.anilbeesetti.nextplayer.feature.player.service.getLoudnessGain
-import dev.anilbeesetti.nextplayer.feature.player.service.setLoudnessGain
+import com.bharath.fastplayer.feature.player.service.getIsLoudnessGainSupported
+import com.bharath.fastplayer.feature.player.service.getLoudnessGain
+import com.bharath.fastplayer.feature.player.service.setLoudnessGain
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
 

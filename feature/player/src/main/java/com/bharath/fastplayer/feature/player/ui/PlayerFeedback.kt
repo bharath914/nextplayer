@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui
+package com.bharath.fastplayer.feature.player.ui
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
@@ -33,12 +33,12 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
-import dev.anilbeesetti.nextplayer.core.ui.R as coreUiR
-import dev.anilbeesetti.nextplayer.core.ui.extensions.copy
-import dev.anilbeesetti.nextplayer.core.ui.theme.meta
-import dev.anilbeesetti.nextplayer.feature.player.extensions.formatted
-import dev.anilbeesetti.nextplayer.feature.player.state.TapGestureState
-import dev.anilbeesetti.nextplayer.feature.player.state.VerticalGesture
+import com.bharath.fastplayer.core.ui.R as coreUiR
+import com.bharath.fastplayer.core.ui.extensions.copy
+import com.bharath.fastplayer.core.ui.theme.meta
+import com.bharath.fastplayer.feature.player.extensions.formatted
+import com.bharath.fastplayer.feature.player.state.TapGestureState
+import com.bharath.fastplayer.feature.player.state.VerticalGesture
 import kotlin.math.abs
 import kotlin.time.Duration.Companion.milliseconds
 

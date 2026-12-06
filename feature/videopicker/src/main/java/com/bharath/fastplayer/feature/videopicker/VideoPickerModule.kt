@@ -1,6 +1,6 @@
-package dev.anilbeesetti.nextplayer.feature.videopicker
+package com.bharath.fastplayer.feature.videopicker
 
-import dev.anilbeesetti.nextplayer.core.domain.DomainModule
+import com.bharath.fastplayer.core.domain.DomainModule
 import org.koin.core.annotation.ComponentScan
 import org.koin.core.annotation.Module
 

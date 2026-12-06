@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.state
+package com.bharath.fastplayer.feature.player.state
 
 import android.app.Application
 import android.content.ComponentName
@@ -22,11 +22,11 @@ import androidx.media3.session.MediaSession
 import androidx.media3.session.MediaSessionService
 import androidx.media3.session.SessionCommand
 import androidx.media3.session.SessionResult
+import com.bharath.fastplayer.feature.player.extensions.setIsScrubbingModeEnabled
+import com.bharath.fastplayer.feature.player.service.CustomCommands
+import com.bharath.fastplayer.feature.player.service.PlayerService
 import com.google.common.util.concurrent.Futures
 import com.google.common.util.concurrent.ListenableFuture
-import dev.anilbeesetti.nextplayer.feature.player.extensions.setIsScrubbingModeEnabled
-import dev.anilbeesetti.nextplayer.feature.player.service.CustomCommands
-import dev.anilbeesetti.nextplayer.feature.player.service.PlayerService
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotSame

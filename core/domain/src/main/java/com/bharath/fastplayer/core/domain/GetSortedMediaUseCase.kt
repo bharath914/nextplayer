@@ -1,10 +1,10 @@
-package dev.anilbeesetti.nextplayer.core.domain
+package com.bharath.fastplayer.core.domain
 
-import dev.anilbeesetti.nextplayer.core.common.di.DiQualifiers
-import dev.anilbeesetti.nextplayer.core.data.repository.PreferencesRepository
-import dev.anilbeesetti.nextplayer.core.model.Folder
-import dev.anilbeesetti.nextplayer.core.model.MediaViewMode
-import dev.anilbeesetti.nextplayer.core.model.Video
+import com.bharath.fastplayer.core.common.di.DiQualifiers
+import com.bharath.fastplayer.core.data.repository.PreferencesRepository
+import com.bharath.fastplayer.core.model.Folder
+import com.bharath.fastplayer.core.model.MediaViewMode
+import com.bharath.fastplayer.core.model.Video
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow

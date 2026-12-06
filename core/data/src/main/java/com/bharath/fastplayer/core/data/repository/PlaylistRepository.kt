@@ -1,10 +1,10 @@
-package dev.anilbeesetti.nextplayer.core.data.repository
+package com.bharath.fastplayer.core.data.repository
 
-import dev.anilbeesetti.nextplayer.core.model.M3UPlaylist
-import dev.anilbeesetti.nextplayer.core.model.M3UPlaylistItem
-import dev.anilbeesetti.nextplayer.core.model.PlaylistRecord
-import dev.anilbeesetti.nextplayer.core.model.PlaylistSummary
-import dev.anilbeesetti.nextplayer.core.model.PlaylistType
+import com.bharath.fastplayer.core.model.M3UPlaylist
+import com.bharath.fastplayer.core.model.M3UPlaylistItem
+import com.bharath.fastplayer.core.model.PlaylistRecord
+import com.bharath.fastplayer.core.model.PlaylistSummary
+import com.bharath.fastplayer.core.model.PlaylistType
 import kotlinx.coroutines.flow.Flow
 
 interface PlaylistRepository {

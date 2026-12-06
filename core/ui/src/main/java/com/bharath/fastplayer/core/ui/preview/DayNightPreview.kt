@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.ui.preview
+package com.bharath.fastplayer.core.ui.preview
 
 import android.content.res.Configuration
 import androidx.compose.ui.tooling.preview.Preview

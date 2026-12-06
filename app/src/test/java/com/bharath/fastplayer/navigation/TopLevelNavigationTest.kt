@@ -1,10 +1,10 @@
-package dev.anilbeesetti.nextplayer.navigation
+package com.bharath.fastplayer.navigation
 
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.navigation3.runtime.NavBackStack
 import androidx.navigation3.runtime.NavKey
 import androidx.navigation3.runtime.entryProvider
-import dev.anilbeesetti.nextplayer.feature.playlist.navigation.PlaylistDetailRoute
+import com.bharath.fastplayer.feature.playlist.navigation.PlaylistDetailRoute
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test

@@ -1,10 +1,10 @@
-package dev.anilbeesetti.nextplayer.core.ui.components
+package com.bharath.fastplayer.core.ui.components
 
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.stringResource
-import dev.anilbeesetti.nextplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.R
 
 @Composable
 fun WatchHistoryConfirmationDialog(

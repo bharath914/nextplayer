@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.data.repository
+package com.bharath.fastplayer.core.data.repository
 
 import kotlinx.coroutines.flow.Flow
 

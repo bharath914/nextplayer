@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.ktlint
+package com.bharath.fastplayer.ktlint
 
 import com.pinterest.ktlint.rule.engine.api.Code
 import com.pinterest.ktlint.rule.engine.api.EditorConfigOverride

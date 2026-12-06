@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.extensions
+package com.bharath.fastplayer.feature.player.extensions
 
 import androidx.media3.common.C
 import androidx.media3.common.util.UnstableApi

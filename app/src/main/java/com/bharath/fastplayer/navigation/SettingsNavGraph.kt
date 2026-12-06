@@ -1,32 +1,32 @@
-package dev.anilbeesetti.nextplayer.navigation
+package com.bharath.fastplayer.navigation
 
 import androidx.navigation3.runtime.EntryProviderScope
 import androidx.navigation3.runtime.NavBackStack
 import androidx.navigation3.runtime.NavKey
-import dev.anilbeesetti.nextplayer.settings.Setting
-import dev.anilbeesetti.nextplayer.settings.navigation.aboutPreferencesEntry
-import dev.anilbeesetti.nextplayer.settings.navigation.appearancePreferencesEntry
-import dev.anilbeesetti.nextplayer.settings.navigation.audioPreferencesEntry
-import dev.anilbeesetti.nextplayer.settings.navigation.folderPreferencesEntry
-import dev.anilbeesetti.nextplayer.settings.navigation.generalPreferencesEntry
-import dev.anilbeesetti.nextplayer.settings.navigation.gesturePreferencesEntry
-import dev.anilbeesetti.nextplayer.settings.navigation.librariesEntry
-import dev.anilbeesetti.nextplayer.settings.navigation.mediaLibraryPreferencesEntry
-import dev.anilbeesetti.nextplayer.settings.navigation.navigateToAboutPreferences
-import dev.anilbeesetti.nextplayer.settings.navigation.navigateToAppearancePreferences
-import dev.anilbeesetti.nextplayer.settings.navigation.navigateToAudioPreferences
-import dev.anilbeesetti.nextplayer.settings.navigation.navigateToFolderPreferencesScreen
-import dev.anilbeesetti.nextplayer.settings.navigation.navigateToGeneralPreferences
-import dev.anilbeesetti.nextplayer.settings.navigation.navigateToGesturePreferences
-import dev.anilbeesetti.nextplayer.settings.navigation.navigateToLibraries
-import dev.anilbeesetti.nextplayer.settings.navigation.navigateToMediaLibraryPreferencesScreen
-import dev.anilbeesetti.nextplayer.settings.navigation.navigateToPlayerPreferences
-import dev.anilbeesetti.nextplayer.settings.navigation.navigateToSubtitlePreferences
-import dev.anilbeesetti.nextplayer.settings.navigation.navigateToThumbnailPreferencesScreen
-import dev.anilbeesetti.nextplayer.settings.navigation.playerPreferencesEntry
-import dev.anilbeesetti.nextplayer.settings.navigation.settingsEntry
-import dev.anilbeesetti.nextplayer.settings.navigation.subtitlePreferencesEntry
-import dev.anilbeesetti.nextplayer.settings.navigation.thumbnailPreferencesEntry
+import com.bharath.fastplayer.settings.Setting
+import com.bharath.fastplayer.settings.navigation.aboutPreferencesEntry
+import com.bharath.fastplayer.settings.navigation.appearancePreferencesEntry
+import com.bharath.fastplayer.settings.navigation.audioPreferencesEntry
+import com.bharath.fastplayer.settings.navigation.folderPreferencesEntry
+import com.bharath.fastplayer.settings.navigation.generalPreferencesEntry
+import com.bharath.fastplayer.settings.navigation.gesturePreferencesEntry
+import com.bharath.fastplayer.settings.navigation.librariesEntry
+import com.bharath.fastplayer.settings.navigation.mediaLibraryPreferencesEntry
+import com.bharath.fastplayer.settings.navigation.navigateToAboutPreferences
+import com.bharath.fastplayer.settings.navigation.navigateToAppearancePreferences
+import com.bharath.fastplayer.settings.navigation.navigateToAudioPreferences
+import com.bharath.fastplayer.settings.navigation.navigateToFolderPreferencesScreen
+import com.bharath.fastplayer.settings.navigation.navigateToGeneralPreferences
+import com.bharath.fastplayer.settings.navigation.navigateToGesturePreferences
+import com.bharath.fastplayer.settings.navigation.navigateToLibraries
+import com.bharath.fastplayer.settings.navigation.navigateToMediaLibraryPreferencesScreen
+import com.bharath.fastplayer.settings.navigation.navigateToPlayerPreferences
+import com.bharath.fastplayer.settings.navigation.navigateToSubtitlePreferences
+import com.bharath.fastplayer.settings.navigation.navigateToThumbnailPreferencesScreen
+import com.bharath.fastplayer.settings.navigation.playerPreferencesEntry
+import com.bharath.fastplayer.settings.navigation.settingsEntry
+import com.bharath.fastplayer.settings.navigation.subtitlePreferencesEntry
+import com.bharath.fastplayer.settings.navigation.thumbnailPreferencesEntry
 
 fun EntryProviderScope<NavKey>.settingsNavGraph(backStack: NavBackStack<NavKey>) {
     settingsEntry(

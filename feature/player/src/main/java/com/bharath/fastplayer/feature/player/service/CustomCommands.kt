@@ -1,16 +1,16 @@
-package dev.anilbeesetti.nextplayer.feature.player.service
+package com.bharath.fastplayer.feature.player.service
 
 import android.net.Uri
 import android.os.Bundle
 import androidx.media3.session.MediaController
 import androidx.media3.session.SessionCommand
 import androidx.media3.session.SessionResult
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderMode
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderRecoveryState
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderRecoveryStatus
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderServiceState
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderTrackType
-import dev.anilbeesetti.nextplayer.feature.player.model.VideoDynamicRange
+import com.bharath.fastplayer.feature.player.model.DecoderMode
+import com.bharath.fastplayer.feature.player.model.DecoderRecoveryState
+import com.bharath.fastplayer.feature.player.model.DecoderRecoveryStatus
+import com.bharath.fastplayer.feature.player.model.DecoderServiceState
+import com.bharath.fastplayer.feature.player.model.DecoderTrackType
+import com.bharath.fastplayer.feature.player.model.VideoDynamicRange
 import kotlinx.coroutines.guava.await
 
 enum class CustomCommands(val customAction: String) {

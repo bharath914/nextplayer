@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.model
+package com.bharath.fastplayer.core.model
 
 import java.util.Date
 import org.junit.Assert.assertEquals

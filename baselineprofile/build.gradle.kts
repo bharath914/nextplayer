@@ -6,7 +6,7 @@ plugins {
 }
 
 android {
-    namespace = "dev.anilbeesetti.nextplayer.baselineprofile"
+    namespace = "com.bharath.fastplayer.baselineprofile"
 
     compileSdk = libs.versions.android.compileSdk.get().toInt()
     defaultConfig {
@@ -14,7 +14,7 @@ android {
         targetSdk = libs.versions.android.targetSdk.get().toInt()
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         // The tests need the app's id to launch and grant permissions to it.
-        testInstrumentationRunnerArguments["targetAppId"] = "dev.anilbeesetti.nextplayer"
+        testInstrumentationRunnerArguments["targetAppId"] = "com.bharath.fastplayer"
     }
 
     compileOptions {

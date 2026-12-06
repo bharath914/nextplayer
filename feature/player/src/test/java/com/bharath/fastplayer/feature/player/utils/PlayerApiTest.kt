@@ -1,13 +1,13 @@
-package dev.anilbeesetti.nextplayer.feature.player.utils
+package com.bharath.fastplayer.feature.player.utils
 
 import android.content.Intent
 import android.net.Uri
 import androidx.media3.common.C
-import dev.anilbeesetti.nextplayer.core.model.VideoContentScale
-import dev.anilbeesetti.nextplayer.feature.player.extensions.positionMs
-import dev.anilbeesetti.nextplayer.feature.player.extensions.uriToSubtitleConfiguration
-import dev.anilbeesetti.nextplayer.feature.player.extensions.videoDecoderMode
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderMode
+import com.bharath.fastplayer.core.model.VideoContentScale
+import com.bharath.fastplayer.feature.player.extensions.positionMs
+import com.bharath.fastplayer.feature.player.extensions.uriToSubtitleConfiguration
+import com.bharath.fastplayer.feature.player.extensions.videoDecoderMode
+import com.bharath.fastplayer.feature.player.model.DecoderMode
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.service
+package com.bharath.fastplayer.feature.player.service
 
 import androidx.core.net.toUri
 import androidx.media3.common.C
@@ -9,8 +9,8 @@ import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.exoplayer.source.DefaultMediaSourceFactory
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import dev.anilbeesetti.nextplayer.feature.player.extensions.switchTrack
-import dev.anilbeesetti.nextplayer.feature.player.extensions.withExternalAudio
+import com.bharath.fastplayer.feature.player.extensions.switchTrack
+import com.bharath.fastplayer.feature.player.extensions.withExternalAudio
 import java.io.File
 import java.nio.ByteBuffer
 import java.nio.ByteOrder

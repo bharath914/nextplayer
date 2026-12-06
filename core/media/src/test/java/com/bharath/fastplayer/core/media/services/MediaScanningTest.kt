@@ -1,8 +1,8 @@
-package dev.anilbeesetti.nextplayer.core.media.services
+package com.bharath.fastplayer.core.media.services
 
 import android.content.Context
 import android.media.MediaScannerConnection
-import dev.anilbeesetti.nextplayer.core.common.extensions.scanPaths
+import com.bharath.fastplayer.core.common.extensions.scanPaths
 import kotlinx.coroutines.runBlocking
 import kotlinx.coroutines.withTimeout
 import org.junit.Assert.assertTrue

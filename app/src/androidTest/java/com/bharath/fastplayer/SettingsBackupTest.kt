@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer
+package com.bharath.fastplayer
 
 import android.app.Activity
 import android.app.Instrumentation
@@ -22,15 +22,15 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.filters.SdkSuppress
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.rule.GrantPermissionRule
-import dev.anilbeesetti.nextplayer.core.common.storagePermission
-import dev.anilbeesetti.nextplayer.core.data.repository.NetworkConnectionRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.PreferencesRepository
-import dev.anilbeesetti.nextplayer.core.media.network.keys.SshKeyStore
-import dev.anilbeesetti.nextplayer.core.model.NetworkAuthentication
-import dev.anilbeesetti.nextplayer.core.model.NetworkConnection
-import dev.anilbeesetti.nextplayer.core.model.NetworkProtocol
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.settings.backup.SettingsBackupService
+import com.bharath.fastplayer.core.common.storagePermission
+import com.bharath.fastplayer.core.data.repository.NetworkConnectionRepository
+import com.bharath.fastplayer.core.data.repository.PreferencesRepository
+import com.bharath.fastplayer.core.media.network.keys.SshKeyStore
+import com.bharath.fastplayer.core.model.NetworkAuthentication
+import com.bharath.fastplayer.core.model.NetworkConnection
+import com.bharath.fastplayer.core.model.NetworkProtocol
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.settings.backup.SettingsBackupService
 import java.io.File
 import java.security.KeyPairGenerator
 import java.util.UUID

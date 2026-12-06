@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui.controls
+package com.bharath.fastplayer.feature.player.ui.controls
 
 import androidx.annotation.OptIn
 import androidx.compose.foundation.focusGroup
@@ -45,23 +45,23 @@ import androidx.media3.common.util.UnstableApi
 import androidx.media3.common.util.Util.getStringForTime
 import androidx.media3.ui.compose.state.ProgressStateWithTickInterval
 import androidx.media3.ui.compose.state.rememberProgressStateWithTickInterval
-import dev.anilbeesetti.nextplayer.core.common.extensions.isTelevision
-import dev.anilbeesetti.nextplayer.core.model.VideoContentScale
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.extensions.copy
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
-import dev.anilbeesetti.nextplayer.core.ui.theme.meta
-import dev.anilbeesetti.nextplayer.feature.player.buttons.LoopButton
-import dev.anilbeesetti.nextplayer.feature.player.buttons.PlaybackSpeedButton
-import dev.anilbeesetti.nextplayer.feature.player.buttons.PlayerButton
-import dev.anilbeesetti.nextplayer.feature.player.buttons.PlayerButtonBlackAlpha
-import dev.anilbeesetti.nextplayer.feature.player.buttons.RotateButton
-import dev.anilbeesetti.nextplayer.feature.player.buttons.ShuffleButton
-import dev.anilbeesetti.nextplayer.feature.player.extensions.drawableRes
-import dev.anilbeesetti.nextplayer.feature.player.state.ChaptersState
-import dev.anilbeesetti.nextplayer.feature.player.state.rememberChaptersState
-import dev.anilbeesetti.nextplayer.feature.player.ui.preview.rememberPreviewPlayer
-import dev.anilbeesetti.nextplayer.feature.player.ui.titleOrDefault
+import com.bharath.fastplayer.core.common.extensions.isTelevision
+import com.bharath.fastplayer.core.model.VideoContentScale
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.extensions.copy
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.core.ui.theme.meta
+import com.bharath.fastplayer.feature.player.buttons.LoopButton
+import com.bharath.fastplayer.feature.player.buttons.PlaybackSpeedButton
+import com.bharath.fastplayer.feature.player.buttons.PlayerButton
+import com.bharath.fastplayer.feature.player.buttons.PlayerButtonBlackAlpha
+import com.bharath.fastplayer.feature.player.buttons.RotateButton
+import com.bharath.fastplayer.feature.player.buttons.ShuffleButton
+import com.bharath.fastplayer.feature.player.extensions.drawableRes
+import com.bharath.fastplayer.feature.player.state.ChaptersState
+import com.bharath.fastplayer.feature.player.state.rememberChaptersState
+import com.bharath.fastplayer.feature.player.ui.preview.rememberPreviewPlayer
+import com.bharath.fastplayer.feature.player.ui.titleOrDefault
 
 private const val MILLISECONDS_PER_SECOND = 1_000L
 

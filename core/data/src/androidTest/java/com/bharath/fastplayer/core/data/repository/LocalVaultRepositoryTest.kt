@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.data.repository
+package com.bharath.fastplayer.core.data.repository
 
 import android.content.Context
 import android.net.Uri
@@ -7,14 +7,14 @@ import androidx.core.net.toUri
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import dev.anilbeesetti.nextplayer.core.database.MediaDatabase
-import dev.anilbeesetti.nextplayer.core.database.dao.HiddenVideoDao
-import dev.anilbeesetti.nextplayer.core.database.entities.HiddenVideoEntity
-import dev.anilbeesetti.nextplayer.core.database.entities.MediumStateEntity
-import dev.anilbeesetti.nextplayer.core.media.services.MediaOperationsService
-import dev.anilbeesetti.nextplayer.core.media.services.TransferEvent
-import dev.anilbeesetti.nextplayer.core.media.services.TransferMode
-import dev.anilbeesetti.nextplayer.core.model.Video
+import com.bharath.fastplayer.core.database.MediaDatabase
+import com.bharath.fastplayer.core.database.dao.HiddenVideoDao
+import com.bharath.fastplayer.core.database.entities.HiddenVideoEntity
+import com.bharath.fastplayer.core.database.entities.MediumStateEntity
+import com.bharath.fastplayer.core.media.services.MediaOperationsService
+import com.bharath.fastplayer.core.media.services.TransferEvent
+import com.bharath.fastplayer.core.media.services.TransferMode
+import com.bharath.fastplayer.core.model.Video
 import java.io.File
 import java.util.UUID
 import kotlinx.coroutines.CancellationException

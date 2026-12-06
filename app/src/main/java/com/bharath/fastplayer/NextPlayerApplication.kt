@@ -1,13 +1,13 @@
-package dev.anilbeesetti.nextplayer
+package com.bharath.fastplayer
 
 import android.app.Application
 import coil3.ImageLoader
 import coil3.PlatformContext
 import coil3.SingletonImageLoader
-import dev.anilbeesetti.nextplayer.core.common.Logger
-import dev.anilbeesetti.nextplayer.core.common.di.DiQualifiers
-import dev.anilbeesetti.nextplayer.core.data.repository.NetworkConnectionRepository
-import dev.anilbeesetti.nextplayer.core.media.network.keys.SshKeyStore
+import com.bharath.fastplayer.core.common.Logger
+import com.bharath.fastplayer.core.common.di.DiQualifiers
+import com.bharath.fastplayer.core.data.repository.NetworkConnectionRepository
+import com.bharath.fastplayer.core.media.network.keys.SshKeyStore
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.launch
 import org.koin.android.ext.android.inject

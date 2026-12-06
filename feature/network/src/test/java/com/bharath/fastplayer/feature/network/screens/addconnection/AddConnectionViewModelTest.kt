@@ -1,22 +1,22 @@
-package dev.anilbeesetti.nextplayer.feature.network.screens.addconnection
+package com.bharath.fastplayer.feature.network.screens.addconnection
 
 import android.net.TestUri
 import android.net.Uri
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.ViewModelStore
-import dev.anilbeesetti.nextplayer.core.data.repository.NetworkConnectionRepository
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkClient
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkClientFactory
-import dev.anilbeesetti.nextplayer.core.media.network.keys.SshKeyStore
-import dev.anilbeesetti.nextplayer.core.media.network.keys.StagedSshKey
-import dev.anilbeesetti.nextplayer.core.media.network.sftp.HostKeyConfirmationRequired
-import dev.anilbeesetti.nextplayer.core.media.network.sftp.HostKeyMismatch
-import dev.anilbeesetti.nextplayer.core.model.NetworkAuthentication
-import dev.anilbeesetti.nextplayer.core.model.NetworkConnection
-import dev.anilbeesetti.nextplayer.core.model.NetworkFile
-import dev.anilbeesetti.nextplayer.core.model.NetworkProtocol
-import dev.anilbeesetti.nextplayer.feature.network.MainDispatcherRule
+import com.bharath.fastplayer.core.data.repository.NetworkConnectionRepository
+import com.bharath.fastplayer.core.media.network.NetworkClient
+import com.bharath.fastplayer.core.media.network.NetworkClientFactory
+import com.bharath.fastplayer.core.media.network.keys.SshKeyStore
+import com.bharath.fastplayer.core.media.network.keys.StagedSshKey
+import com.bharath.fastplayer.core.media.network.sftp.HostKeyConfirmationRequired
+import com.bharath.fastplayer.core.media.network.sftp.HostKeyMismatch
+import com.bharath.fastplayer.core.model.NetworkAuthentication
+import com.bharath.fastplayer.core.model.NetworkConnection
+import com.bharath.fastplayer.core.model.NetworkFile
+import com.bharath.fastplayer.core.model.NetworkProtocol
+import com.bharath.fastplayer.feature.network.MainDispatcherRule
 import java.io.File
 import java.io.FileNotFoundException
 import java.io.InputStream
@@ -437,7 +437,7 @@ class AddConnectionViewModelTest {
     @Test
     fun `connection screen never stores password fields with rememberSaveable`() {
         val source = File(
-            "src/main/java/dev/anilbeesetti/nextplayer/feature/network/screens/addconnection/AddConnectionScreen.kt",
+            "src/main/java/com/bharath/fastplayer/feature/network/screens/addconnection/AddConnectionScreen.kt",
         ).readText()
 
         assertFalse(source.contains(other = "var password by rememberSaveable"))

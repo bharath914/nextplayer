@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer
+package com.bharath.fastplayer
 
 import androidx.activity.ComponentActivity
 import androidx.compose.foundation.layout.requiredWidth
@@ -11,12 +11,12 @@ import androidx.compose.ui.test.performSemanticsAction
 import androidx.compose.ui.text.TextLayoutResult
 import androidx.compose.ui.unit.dp
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import dev.anilbeesetti.nextplayer.core.model.ApplicationPreferences
-import dev.anilbeesetti.nextplayer.core.model.Video
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
-import dev.anilbeesetti.nextplayer.feature.player.ui.controls.ControlsTopView
-import dev.anilbeesetti.nextplayer.feature.videopicker.composables.VideoGridItem
-import dev.anilbeesetti.nextplayer.feature.videopicker.composables.VideoListItem
+import com.bharath.fastplayer.core.model.ApplicationPreferences
+import com.bharath.fastplayer.core.model.Video
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.feature.player.ui.controls.ControlsTopView
+import com.bharath.fastplayer.feature.videopicker.composables.VideoGridItem
+import com.bharath.fastplayer.feature.videopicker.composables.VideoListItem
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Rule

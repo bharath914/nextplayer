@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.navigation
+package com.bharath.fastplayer.navigation
 
 import android.content.Context
 import android.content.Intent
@@ -7,16 +7,16 @@ import android.widget.Toast
 import androidx.navigation3.runtime.EntryProviderScope
 import androidx.navigation3.runtime.NavBackStack
 import androidx.navigation3.runtime.NavKey
-import dev.anilbeesetti.nextplayer.PlaylistShortcut
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.feature.player.PlayerActivity
-import dev.anilbeesetti.nextplayer.feature.player.utils.PlaylistPlaybackContract
-import dev.anilbeesetti.nextplayer.feature.playlist.navigation.PlaylistDetailRoute
-import dev.anilbeesetti.nextplayer.feature.playlist.navigation.PlaylistListRoute
-import dev.anilbeesetti.nextplayer.feature.playlist.navigation.navigateToPlaylistDetail
-import dev.anilbeesetti.nextplayer.feature.playlist.navigation.playlistDetailEntry
-import dev.anilbeesetti.nextplayer.feature.playlist.navigation.playlistListEntry
-import dev.anilbeesetti.nextplayer.settings.navigation.navigateToSettings
+import com.bharath.fastplayer.PlaylistShortcut
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.feature.player.PlayerActivity
+import com.bharath.fastplayer.feature.player.utils.PlaylistPlaybackContract
+import com.bharath.fastplayer.feature.playlist.navigation.PlaylistDetailRoute
+import com.bharath.fastplayer.feature.playlist.navigation.PlaylistListRoute
+import com.bharath.fastplayer.feature.playlist.navigation.navigateToPlaylistDetail
+import com.bharath.fastplayer.feature.playlist.navigation.playlistDetailEntry
+import com.bharath.fastplayer.feature.playlist.navigation.playlistListEntry
+import com.bharath.fastplayer.settings.navigation.navigateToSettings
 
 fun EntryProviderScope<NavKey>.playlistNavGraph(
     context: Context,

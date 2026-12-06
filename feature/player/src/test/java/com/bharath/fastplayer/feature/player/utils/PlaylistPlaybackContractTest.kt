@@ -1,8 +1,8 @@
-package dev.anilbeesetti.nextplayer.feature.player.utils
+package com.bharath.fastplayer.feature.player.utils
 
-import dev.anilbeesetti.nextplayer.core.model.PlaylistItemRecord
-import dev.anilbeesetti.nextplayer.core.model.PlaylistRecord
-import dev.anilbeesetti.nextplayer.core.model.PlaylistType
+import com.bharath.fastplayer.core.model.PlaylistItemRecord
+import com.bharath.fastplayer.core.model.PlaylistRecord
+import com.bharath.fastplayer.core.model.PlaylistType
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test

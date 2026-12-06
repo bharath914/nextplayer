@@ -1,9 +1,9 @@
-package dev.anilbeesetti.nextplayer.core.data.mappers
+package com.bharath.fastplayer.core.data.mappers
 
-import dev.anilbeesetti.nextplayer.core.common.Utils
-import dev.anilbeesetti.nextplayer.core.database.entities.MediumStateEntity
-import dev.anilbeesetti.nextplayer.core.media.services.MediaVideo
-import dev.anilbeesetti.nextplayer.core.model.Video
+import com.bharath.fastplayer.core.common.Utils
+import com.bharath.fastplayer.core.database.entities.MediumStateEntity
+import com.bharath.fastplayer.core.media.services.MediaVideo
+import com.bharath.fastplayer.core.model.Video
 import java.util.Date
 
 internal fun MediaVideo.toVideo(mediaState: MediumStateEntity? = null) = Video(

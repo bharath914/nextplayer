@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.media.extensions
+package com.bharath.fastplayer.core.media.extensions
 
 import coil3.ImageLoader
 import kotlinx.coroutines.Dispatchers

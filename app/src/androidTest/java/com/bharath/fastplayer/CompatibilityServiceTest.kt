@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer
+package com.bharath.fastplayer
 
 import android.content.ComponentName
 import android.content.Intent
@@ -12,14 +12,14 @@ import androidx.media3.session.SessionResult
 import androidx.media3.session.SessionToken
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
+import com.bharath.fastplayer.feature.player.extensions.copy
+import com.bharath.fastplayer.feature.player.extensions.ffmpegExtraction
+import com.bharath.fastplayer.feature.player.extensions.videoDecoderMode
+import com.bharath.fastplayer.feature.player.model.DecoderMode
+import com.bharath.fastplayer.feature.player.model.DecoderRecoveryStatus
+import com.bharath.fastplayer.feature.player.service.CustomCommands
+import com.bharath.fastplayer.feature.player.service.PlayerService
 import com.google.common.util.concurrent.ListenableFuture
-import dev.anilbeesetti.nextplayer.feature.player.extensions.copy
-import dev.anilbeesetti.nextplayer.feature.player.extensions.ffmpegExtraction
-import dev.anilbeesetti.nextplayer.feature.player.extensions.videoDecoderMode
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderMode
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderRecoveryStatus
-import dev.anilbeesetti.nextplayer.feature.player.service.CustomCommands
-import dev.anilbeesetti.nextplayer.feature.player.service.PlayerService
 import java.io.File
 import java.util.concurrent.TimeUnit
 import org.junit.Assert.assertEquals

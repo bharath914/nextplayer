@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui
+package com.bharath.fastplayer.feature.player.ui
 
 import androidx.annotation.OptIn
 import androidx.compose.material3.Text
@@ -8,10 +8,10 @@ import androidx.media3.common.C
 import androidx.media3.common.Format
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
-import dev.anilbeesetti.nextplayer.core.common.Utils
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.feature.player.service.PlaybackStats
-import dev.anilbeesetti.nextplayer.feature.player.state.rememberTracksState
+import com.bharath.fastplayer.core.common.Utils
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.feature.player.service.PlaybackStats
+import com.bharath.fastplayer.feature.player.state.rememberTracksState
 
 @Composable
 internal fun FrameStats(stats: PlaybackStats?) {

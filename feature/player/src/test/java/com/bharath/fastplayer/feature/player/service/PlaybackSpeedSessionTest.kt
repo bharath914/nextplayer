@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.service
+package com.bharath.fastplayer.feature.player.service
 
 import android.os.Bundle
 import android.os.Looper
@@ -10,18 +10,18 @@ import androidx.media3.session.MediaSession
 import androidx.media3.session.SessionCommand
 import androidx.media3.session.SessionResult
 import coil3.ImageLoader
+import com.bharath.fastplayer.core.common.di.DiQualifiers
+import com.bharath.fastplayer.core.data.models.VideoState
+import com.bharath.fastplayer.core.data.repository.MediaRepository
+import com.bharath.fastplayer.core.data.repository.PreferencesRepository
+import com.bharath.fastplayer.core.data.repository.fake.FakeMediaRepository
+import com.bharath.fastplayer.core.data.repository.fake.FakePreferencesRepository
+import com.bharath.fastplayer.core.media.network.NetworkClientFactory
+import com.bharath.fastplayer.core.media.network.NetworkConnectionResolver
+import com.bharath.fastplayer.core.media.network.datasource.NetworkSessions
+import com.bharath.fastplayer.core.media.network.datasource.NextDataSourceFactory
+import com.bharath.fastplayer.feature.player.utils.PlayerApi
 import com.google.common.util.concurrent.ListenableFuture
-import dev.anilbeesetti.nextplayer.core.common.di.DiQualifiers
-import dev.anilbeesetti.nextplayer.core.data.models.VideoState
-import dev.anilbeesetti.nextplayer.core.data.repository.MediaRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.PreferencesRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.fake.FakeMediaRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.fake.FakePreferencesRepository
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkClientFactory
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkConnectionResolver
-import dev.anilbeesetti.nextplayer.core.media.network.datasource.NetworkSessions
-import dev.anilbeesetti.nextplayer.core.media.network.datasource.NextDataSourceFactory
-import dev.anilbeesetti.nextplayer.feature.player.utils.PlayerApi
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers

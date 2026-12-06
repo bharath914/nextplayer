@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.videopicker.composables.vault
+package com.bharath.fastplayer.feature.videopicker.composables.vault
 
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -8,9 +8,9 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.res.stringResource
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.components.NextDialog
-import dev.anilbeesetti.nextplayer.core.ui.components.PreferenceSwitch
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.components.NextDialog
+import com.bharath.fastplayer.core.ui.components.PreferenceSwitch
 
 @Composable
 internal fun VaultSettingsDialog(

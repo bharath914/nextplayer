@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui
+package com.bharath.fastplayer.feature.player.ui
 
 import androidx.compose.foundation.layout.BoxScope
 import androidx.compose.foundation.layout.Column
@@ -10,9 +10,9 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import dev.anilbeesetti.nextplayer.core.model.VideoContentScale
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.feature.player.extensions.nameRes
+import com.bharath.fastplayer.core.model.VideoContentScale
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.feature.player.extensions.nameRes
 
 @Composable
 fun BoxScope.VideoContentScaleSelectorView(

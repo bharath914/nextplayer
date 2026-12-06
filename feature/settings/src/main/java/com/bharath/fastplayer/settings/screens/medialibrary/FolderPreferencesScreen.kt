@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.settings.screens.medialibrary
+package com.bharath.fastplayer.settings.screens.medialibrary
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -24,16 +24,16 @@ import androidx.compose.ui.tooling.preview.PreviewLightDark
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.base.DataState
-import dev.anilbeesetti.nextplayer.core.ui.components.NextTopAppBar
-import dev.anilbeesetti.nextplayer.core.ui.components.SelectablePreference
-import dev.anilbeesetti.nextplayer.core.ui.components.rememberTvListFocusRequester
-import dev.anilbeesetti.nextplayer.core.ui.components.tvFocusDown
-import dev.anilbeesetti.nextplayer.core.ui.components.tvListFocus
-import dev.anilbeesetti.nextplayer.core.ui.designsystem.NextIcons
-import dev.anilbeesetti.nextplayer.core.ui.extensions.plus
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.base.DataState
+import com.bharath.fastplayer.core.ui.components.NextTopAppBar
+import com.bharath.fastplayer.core.ui.components.SelectablePreference
+import com.bharath.fastplayer.core.ui.components.rememberTvListFocusRequester
+import com.bharath.fastplayer.core.ui.components.tvFocusDown
+import com.bharath.fastplayer.core.ui.components.tvListFocus
+import com.bharath.fastplayer.core.ui.designsystem.NextIcons
+import com.bharath.fastplayer.core.ui.extensions.plus
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
 
 @Composable
 fun FolderPreferencesScreen(viewModel: FolderPreferencesViewModel) {

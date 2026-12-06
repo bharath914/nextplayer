@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.database.entities
+package com.bharath.fastplayer.core.database.entities
 
 import androidx.room.ColumnInfo
 import androidx.room.Embedded

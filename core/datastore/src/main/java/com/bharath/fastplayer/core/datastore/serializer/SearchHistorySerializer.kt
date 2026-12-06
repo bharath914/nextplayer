@@ -1,8 +1,8 @@
-package dev.anilbeesetti.nextplayer.core.datastore.serializer
+package com.bharath.fastplayer.core.datastore.serializer
 
 import androidx.datastore.core.CorruptionException
 import androidx.datastore.core.Serializer
-import dev.anilbeesetti.nextplayer.core.model.SearchHistory
+import com.bharath.fastplayer.core.model.SearchHistory
 import java.io.InputStream
 import java.io.OutputStream
 import kotlinx.serialization.SerializationException

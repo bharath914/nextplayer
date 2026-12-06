@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer
+package com.bharath.fastplayer
 
 import android.Manifest
 import android.app.ActivityManager
@@ -10,7 +10,7 @@ import androidx.core.content.ContextCompat
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.filters.SdkSuppress
-import dev.anilbeesetti.nextplayer.core.common.storagePermission
+import com.bharath.fastplayer.core.common.storagePermission
 import org.junit.Assert.assertEquals
 import org.junit.Test
 import org.junit.runner.RunWith

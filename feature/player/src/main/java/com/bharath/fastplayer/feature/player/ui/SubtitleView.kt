@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui
+package com.bharath.fastplayer.feature.player.ui
 
 import android.content.Context
 import android.graphics.Bitmap
@@ -34,11 +34,11 @@ import androidx.media3.common.text.Cue
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.ui.CaptionStyleCompat
 import androidx.media3.ui.SubtitleView
-import dev.anilbeesetti.nextplayer.core.model.Font
-import dev.anilbeesetti.nextplayer.feature.player.buttons.PlayerButtonBlackAlpha
-import dev.anilbeesetti.nextplayer.feature.player.extensions.toTypeface
-import dev.anilbeesetti.nextplayer.feature.player.state.CuesState
-import dev.anilbeesetti.nextplayer.feature.player.state.SubtitlePositionState
+import com.bharath.fastplayer.core.model.Font
+import com.bharath.fastplayer.feature.player.buttons.PlayerButtonBlackAlpha
+import com.bharath.fastplayer.feature.player.extensions.toTypeface
+import com.bharath.fastplayer.feature.player.state.CuesState
+import com.bharath.fastplayer.feature.player.state.SubtitlePositionState
 import java.nio.ByteBuffer
 
 @OptIn(

@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.settings
+package com.bharath.fastplayer.settings
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -20,14 +20,14 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.components.ClickablePreferenceItem
-import dev.anilbeesetti.nextplayer.core.ui.components.NextTopAppBar
-import dev.anilbeesetti.nextplayer.core.ui.components.rememberRestorableFocusState
-import dev.anilbeesetti.nextplayer.core.ui.components.restorableFocusGroup
-import dev.anilbeesetti.nextplayer.core.ui.components.restorableFocusItem
-import dev.anilbeesetti.nextplayer.core.ui.components.tvFocusDown
-import dev.anilbeesetti.nextplayer.core.ui.designsystem.NextIcons
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.components.ClickablePreferenceItem
+import com.bharath.fastplayer.core.ui.components.NextTopAppBar
+import com.bharath.fastplayer.core.ui.components.rememberRestorableFocusState
+import com.bharath.fastplayer.core.ui.components.restorableFocusGroup
+import com.bharath.fastplayer.core.ui.components.restorableFocusItem
+import com.bharath.fastplayer.core.ui.components.tvFocusDown
+import com.bharath.fastplayer.core.ui.designsystem.NextIcons
 
 data class SettingsOutput(val navigateUp: () -> Unit, val openSetting: (Setting) -> Unit)
 

@@ -1,14 +1,14 @@
-package dev.anilbeesetti.nextplayer.core.media.network
+package com.bharath.fastplayer.core.media.network
 
 import android.net.Uri
-import dev.anilbeesetti.nextplayer.core.media.network.clients.FtpClient
-import dev.anilbeesetti.nextplayer.core.media.network.clients.SftpClient
-import dev.anilbeesetti.nextplayer.core.media.network.clients.SmbClient
-import dev.anilbeesetti.nextplayer.core.media.network.clients.WebDavClient
-import dev.anilbeesetti.nextplayer.core.media.network.keys.SshKeyStore
-import dev.anilbeesetti.nextplayer.core.media.network.keys.StagedSshKey
-import dev.anilbeesetti.nextplayer.core.model.NetworkConnection
-import dev.anilbeesetti.nextplayer.core.model.NetworkProtocol
+import com.bharath.fastplayer.core.media.network.clients.FtpClient
+import com.bharath.fastplayer.core.media.network.clients.SftpClient
+import com.bharath.fastplayer.core.media.network.clients.SmbClient
+import com.bharath.fastplayer.core.media.network.clients.WebDavClient
+import com.bharath.fastplayer.core.media.network.keys.SshKeyStore
+import com.bharath.fastplayer.core.media.network.keys.StagedSshKey
+import com.bharath.fastplayer.core.model.NetworkConnection
+import com.bharath.fastplayer.core.model.NetworkProtocol
 import java.io.File
 import org.junit.Assert.assertTrue
 import org.junit.Test

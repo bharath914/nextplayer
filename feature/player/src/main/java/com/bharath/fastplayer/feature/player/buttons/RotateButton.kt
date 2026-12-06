@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.buttons
+package com.bharath.fastplayer.feature.player.buttons
 
 import androidx.compose.foundation.layout.size
 import androidx.compose.material3.Icon
@@ -8,8 +8,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.feature.player.state.rememberRotationState
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.feature.player.state.rememberRotationState
 
 @Composable
 fun RotateButton(modifier: Modifier = Modifier, useBottomRowStyle: Boolean = false) {

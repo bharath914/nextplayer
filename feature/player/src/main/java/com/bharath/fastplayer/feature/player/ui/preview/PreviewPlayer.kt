@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui.preview
+package com.bharath.fastplayer.feature.player.ui.preview
 
 import android.os.Looper
 import androidx.annotation.OptIn

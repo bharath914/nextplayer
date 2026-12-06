@@ -1,14 +1,14 @@
-package dev.anilbeesetti.nextplayer.core.domain
+package com.bharath.fastplayer.core.domain
 
-import dev.anilbeesetti.nextplayer.core.data.repository.PlaylistRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.fake.FakeMediaRepository
-import dev.anilbeesetti.nextplayer.core.model.M3UPlaylist
-import dev.anilbeesetti.nextplayer.core.model.M3UPlaylistItem
-import dev.anilbeesetti.nextplayer.core.model.PlaylistItemRecord
-import dev.anilbeesetti.nextplayer.core.model.PlaylistRecord
-import dev.anilbeesetti.nextplayer.core.model.PlaylistSummary
-import dev.anilbeesetti.nextplayer.core.model.PlaylistType
-import dev.anilbeesetti.nextplayer.core.model.Video
+import com.bharath.fastplayer.core.data.repository.PlaylistRepository
+import com.bharath.fastplayer.core.data.repository.fake.FakeMediaRepository
+import com.bharath.fastplayer.core.model.M3UPlaylist
+import com.bharath.fastplayer.core.model.M3UPlaylistItem
+import com.bharath.fastplayer.core.model.PlaylistItemRecord
+import com.bharath.fastplayer.core.model.PlaylistRecord
+import com.bharath.fastplayer.core.model.PlaylistSummary
+import com.bharath.fastplayer.core.model.PlaylistType
+import com.bharath.fastplayer.core.model.Video
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow

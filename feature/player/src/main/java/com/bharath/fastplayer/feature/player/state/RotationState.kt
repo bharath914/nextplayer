@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.state
+package com.bharath.fastplayer.feature.player.state
 
 import android.app.Activity
 import android.content.pm.ActivityInfo
@@ -11,8 +11,8 @@ import androidx.compose.runtime.remember
 import androidx.media3.common.Player
 import androidx.media3.common.listen
 import androidx.media3.common.util.UnstableApi
-import dev.anilbeesetti.nextplayer.core.model.ScreenOrientation
-import dev.anilbeesetti.nextplayer.feature.player.extensions.isPortrait
+import com.bharath.fastplayer.core.model.ScreenOrientation
+import com.bharath.fastplayer.feature.player.extensions.isPortrait
 
 @Composable
 fun rememberRotationState(): RotationState? {

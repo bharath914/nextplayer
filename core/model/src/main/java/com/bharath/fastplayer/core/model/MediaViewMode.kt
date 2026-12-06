@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.model
+package com.bharath.fastplayer.core.model
 
 enum class MediaViewMode {
     FOLDER_TREE,

@@ -1,8 +1,8 @@
-package dev.anilbeesetti.nextplayer.feature.player.extensions
+package com.bharath.fastplayer.feature.player.extensions
 
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MediaMetadata
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderMode
+import com.bharath.fastplayer.feature.player.model.DecoderMode
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull

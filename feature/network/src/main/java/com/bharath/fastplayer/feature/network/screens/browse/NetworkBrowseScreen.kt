@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.network.screens.browse
+package com.bharath.fastplayer.feature.network.screens.browse
 
 import android.text.format.DateFormat
 import androidx.compose.foundation.background
@@ -56,20 +56,20 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.min
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import dev.anilbeesetti.nextplayer.core.common.Utils
-import dev.anilbeesetti.nextplayer.core.common.extensions.isTelevision
-import dev.anilbeesetti.nextplayer.core.model.MediaLayoutMode
-import dev.anilbeesetti.nextplayer.core.model.NetworkFile
-import dev.anilbeesetti.nextplayer.core.model.Sort
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.components.ListSectionTitle
-import dev.anilbeesetti.nextplayer.core.ui.components.MediaQuickSettingsDialog
-import dev.anilbeesetti.nextplayer.core.ui.components.NextSegmentedListItem
-import dev.anilbeesetti.nextplayer.core.ui.components.NextTopAppBar
-import dev.anilbeesetti.nextplayer.core.ui.components.tvFocusRing
-import dev.anilbeesetti.nextplayer.core.ui.components.tvListFocus
-import dev.anilbeesetti.nextplayer.core.ui.designsystem.NextIcons
-import dev.anilbeesetti.nextplayer.core.ui.extensions.copy
+import com.bharath.fastplayer.core.common.Utils
+import com.bharath.fastplayer.core.common.extensions.isTelevision
+import com.bharath.fastplayer.core.model.MediaLayoutMode
+import com.bharath.fastplayer.core.model.NetworkFile
+import com.bharath.fastplayer.core.model.Sort
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.components.ListSectionTitle
+import com.bharath.fastplayer.core.ui.components.MediaQuickSettingsDialog
+import com.bharath.fastplayer.core.ui.components.NextSegmentedListItem
+import com.bharath.fastplayer.core.ui.components.NextTopAppBar
+import com.bharath.fastplayer.core.ui.components.tvFocusRing
+import com.bharath.fastplayer.core.ui.components.tvListFocus
+import com.bharath.fastplayer.core.ui.designsystem.NextIcons
+import com.bharath.fastplayer.core.ui.extensions.copy
 import java.util.Date
 
 @Composable

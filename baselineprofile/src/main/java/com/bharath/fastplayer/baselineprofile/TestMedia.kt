@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.baselineprofile
+package com.bharath.fastplayer.baselineprofile
 
 import android.content.ContentValues
 import android.content.Context

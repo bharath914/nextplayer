@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui.controls
+package com.bharath.fastplayer.feature.player.ui.controls
 
 import androidx.activity.ComponentActivity
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -19,10 +19,10 @@ import androidx.compose.ui.test.performKeyInput
 import androidx.compose.ui.test.pressKey
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
-import dev.anilbeesetti.nextplayer.feature.player.ui.MoreOptionsView
-import dev.anilbeesetti.nextplayer.feature.player.ui.preview.rememberPreviewPlayer
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.feature.player.ui.MoreOptionsView
+import com.bharath.fastplayer.feature.player.ui.preview.rememberPreviewPlayer
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test

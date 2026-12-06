@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui
+package com.bharath.fastplayer.feature.player.ui
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.BoxScope
@@ -28,12 +28,12 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderMode
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderTrackType
-import dev.anilbeesetti.nextplayer.feature.player.model.descriptionRes
-import dev.anilbeesetti.nextplayer.feature.player.model.labelRes
-import dev.anilbeesetti.nextplayer.feature.player.model.selectableDecoderModes
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.feature.player.model.DecoderMode
+import com.bharath.fastplayer.feature.player.model.DecoderTrackType
+import com.bharath.fastplayer.feature.player.model.descriptionRes
+import com.bharath.fastplayer.feature.player.model.labelRes
+import com.bharath.fastplayer.feature.player.model.selectableDecoderModes
 
 @Composable
 fun BoxScope.DecoderSelectorView(

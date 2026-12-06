@@ -1,6 +1,6 @@
-package dev.anilbeesetti.nextplayer.feature.videopicker.screens
+package com.bharath.fastplayer.feature.videopicker.screens
 
-import dev.anilbeesetti.nextplayer.core.model.Folder
+import com.bharath.fastplayer.core.model.Folder
 
 sealed interface MediaState {
     data object Loading : MediaState

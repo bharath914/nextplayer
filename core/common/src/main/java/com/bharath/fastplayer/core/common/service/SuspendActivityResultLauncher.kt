@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.common.service
+package com.bharath.fastplayer.core.common.service
 
 import androidx.activity.ComponentActivity
 import androidx.activity.result.ActivityResultLauncher

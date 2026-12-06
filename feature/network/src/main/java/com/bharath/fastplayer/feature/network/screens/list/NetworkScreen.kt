@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.network.screens.list
+package com.bharath.fastplayer.feature.network.screens.list
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -44,22 +44,22 @@ import androidx.compose.ui.tooling.preview.PreviewLightDark
 import androidx.compose.ui.unit.dp
 import androidx.core.net.toUri
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import dev.anilbeesetti.nextplayer.core.model.NetworkConnection
-import dev.anilbeesetti.nextplayer.core.model.NetworkProtocol
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.components.BindTopLevelFab
-import dev.anilbeesetti.nextplayer.core.ui.components.LocalNavigationBottomPadding
-import dev.anilbeesetti.nextplayer.core.ui.components.NextDialog
-import dev.anilbeesetti.nextplayer.core.ui.components.NextOutlinedTextField
-import dev.anilbeesetti.nextplayer.core.ui.components.NextSegmentedListItem
-import dev.anilbeesetti.nextplayer.core.ui.components.NextTopAppBar
-import dev.anilbeesetti.nextplayer.core.ui.components.TopLevelFabKey
-import dev.anilbeesetti.nextplayer.core.ui.components.thenIf
-import dev.anilbeesetti.nextplayer.core.ui.components.tvFocusRing
-import dev.anilbeesetti.nextplayer.core.ui.components.tvListFocus
-import dev.anilbeesetti.nextplayer.core.ui.designsystem.NextIcons
-import dev.anilbeesetti.nextplayer.core.ui.extensions.copy
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.core.model.NetworkConnection
+import com.bharath.fastplayer.core.model.NetworkProtocol
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.components.BindTopLevelFab
+import com.bharath.fastplayer.core.ui.components.LocalNavigationBottomPadding
+import com.bharath.fastplayer.core.ui.components.NextDialog
+import com.bharath.fastplayer.core.ui.components.NextOutlinedTextField
+import com.bharath.fastplayer.core.ui.components.NextSegmentedListItem
+import com.bharath.fastplayer.core.ui.components.NextTopAppBar
+import com.bharath.fastplayer.core.ui.components.TopLevelFabKey
+import com.bharath.fastplayer.core.ui.components.thenIf
+import com.bharath.fastplayer.core.ui.components.tvFocusRing
+import com.bharath.fastplayer.core.ui.components.tvListFocus
+import com.bharath.fastplayer.core.ui.designsystem.NextIcons
+import com.bharath.fastplayer.core.ui.extensions.copy
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
 
 @Composable
 fun NetworkScreen(viewModel: NetworkViewModel) {

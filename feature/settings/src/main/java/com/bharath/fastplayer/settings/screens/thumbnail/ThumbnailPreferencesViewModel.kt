@@ -1,13 +1,13 @@
-package dev.anilbeesetti.nextplayer.settings.screens.thumbnail
+package com.bharath.fastplayer.settings.screens.thumbnail
 
 import androidx.compose.runtime.Stable
 import androidx.lifecycle.viewModelScope
 import coil3.ImageLoader
-import dev.anilbeesetti.nextplayer.core.data.repository.PreferencesRepository
-import dev.anilbeesetti.nextplayer.core.media.extensions.clearAllCache
-import dev.anilbeesetti.nextplayer.core.model.ApplicationPreferences
-import dev.anilbeesetti.nextplayer.core.model.ThumbnailGenerationStrategy
-import dev.anilbeesetti.nextplayer.core.ui.base.MviViewModel
+import com.bharath.fastplayer.core.data.repository.PreferencesRepository
+import com.bharath.fastplayer.core.media.extensions.clearAllCache
+import com.bharath.fastplayer.core.model.ApplicationPreferences
+import com.bharath.fastplayer.core.model.ThumbnailGenerationStrategy
+import com.bharath.fastplayer.core.ui.base.MviViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow

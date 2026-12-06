@@ -1,12 +1,12 @@
-package dev.anilbeesetti.nextplayer.feature.player
+package com.bharath.fastplayer.feature.player
 
 import androidx.lifecycle.viewModelScope
-import dev.anilbeesetti.nextplayer.core.data.repository.fake.FakeMediaRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.fake.FakePreferencesRepository
-import dev.anilbeesetti.nextplayer.core.domain.GetSortedPlaylistUseCase
-import dev.anilbeesetti.nextplayer.core.domain.GetSortedVideosUseCase
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderMode
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderServiceState
+import com.bharath.fastplayer.core.data.repository.fake.FakeMediaRepository
+import com.bharath.fastplayer.core.data.repository.fake.FakePreferencesRepository
+import com.bharath.fastplayer.core.domain.GetSortedPlaylistUseCase
+import com.bharath.fastplayer.core.domain.GetSortedVideosUseCase
+import com.bharath.fastplayer.feature.player.model.DecoderMode
+import com.bharath.fastplayer.feature.player.model.DecoderServiceState
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.cancel

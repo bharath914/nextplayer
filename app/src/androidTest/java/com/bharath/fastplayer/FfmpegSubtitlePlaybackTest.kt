@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer
+package com.bharath.fastplayer
 
 import android.content.ComponentName
 import android.content.Intent
@@ -13,9 +13,9 @@ import androidx.media3.session.MediaController
 import androidx.media3.session.SessionToken
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import dev.anilbeesetti.nextplayer.feature.player.extensions.switchTrack
-import dev.anilbeesetti.nextplayer.feature.player.service.PlayerService
-import dev.anilbeesetti.nextplayer.feature.player.state.CuesState
+import com.bharath.fastplayer.feature.player.extensions.switchTrack
+import com.bharath.fastplayer.feature.player.service.PlayerService
+import com.bharath.fastplayer.feature.player.state.CuesState
 import java.io.File
 import java.util.concurrent.FutureTask
 import java.util.concurrent.TimeUnit
@@ -236,7 +236,7 @@ class FfmpegSubtitlePlaybackTest {
                         MediaItem.RequestMetadata.Builder().setExtras(
                             Bundle().apply {
                                 putBundle(
-                                    "dev.anilbeesetti.nextplayer.api.HEADERS",
+                                    "com.bharath.fastplayer.api.HEADERS",
                                     Bundle().apply {
                                         putString(
                                             "X-Subtitle-Test",

@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.state
+package com.bharath.fastplayer.feature.player.state
 
 import android.app.AppOpsManager
 import android.app.PendingIntent
@@ -36,8 +36,8 @@ import androidx.core.pip.PictureInPictureDelegate
 import androidx.core.pip.VideoPlaybackPictureInPicture
 import androidx.media3.common.Player
 import androidx.media3.common.listen
-import dev.anilbeesetti.nextplayer.core.common.extensions.isPipFeatureSupported
-import dev.anilbeesetti.nextplayer.core.ui.R as coreUiR
+import com.bharath.fastplayer.core.common.extensions.isPipFeatureSupported
+import com.bharath.fastplayer.core.ui.R as coreUiR
 
 @Composable
 fun rememberPictureInPictureState(

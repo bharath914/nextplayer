@@ -1,13 +1,13 @@
-package dev.anilbeesetti.nextplayer.feature.more.screens.history
+package com.bharath.fastplayer.feature.more.screens.history
 
 import androidx.lifecycle.viewModelScope
-import dev.anilbeesetti.nextplayer.core.data.repository.MediaRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.fake.FakeMediaRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.fake.FakePreferencesRepository
-import dev.anilbeesetti.nextplayer.core.model.Video
-import dev.anilbeesetti.nextplayer.core.ui.base.DataState
-import dev.anilbeesetti.nextplayer.settings.screens.medialibrary.MediaLibraryPreferencesUiEvent
-import dev.anilbeesetti.nextplayer.settings.screens.medialibrary.MediaLibraryPreferencesViewModel
+import com.bharath.fastplayer.core.data.repository.MediaRepository
+import com.bharath.fastplayer.core.data.repository.fake.FakeMediaRepository
+import com.bharath.fastplayer.core.data.repository.fake.FakePreferencesRepository
+import com.bharath.fastplayer.core.model.Video
+import com.bharath.fastplayer.core.ui.base.DataState
+import com.bharath.fastplayer.settings.screens.medialibrary.MediaLibraryPreferencesUiEvent
+import com.bharath.fastplayer.settings.screens.medialibrary.MediaLibraryPreferencesViewModel
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.cancel

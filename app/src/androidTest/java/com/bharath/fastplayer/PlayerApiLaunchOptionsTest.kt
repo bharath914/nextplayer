@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer
+package com.bharath.fastplayer
 
 import android.app.Activity
 import android.content.ComponentName
@@ -18,13 +18,13 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.runner.lifecycle.ActivityLifecycleMonitorRegistry
 import androidx.test.runner.lifecycle.Stage
+import com.bharath.fastplayer.core.data.repository.PreferencesRepository
+import com.bharath.fastplayer.core.model.LoopMode
+import com.bharath.fastplayer.feature.player.PlayerActivity
+import com.bharath.fastplayer.feature.player.service.PlayerService
+import com.bharath.fastplayer.feature.player.utils.PlayerApi
+import com.bharath.fastplayer.navigation.startPlayback
 import com.google.common.util.concurrent.ListenableFuture
-import dev.anilbeesetti.nextplayer.core.data.repository.PreferencesRepository
-import dev.anilbeesetti.nextplayer.core.model.LoopMode
-import dev.anilbeesetti.nextplayer.feature.player.PlayerActivity
-import dev.anilbeesetti.nextplayer.feature.player.service.PlayerService
-import dev.anilbeesetti.nextplayer.feature.player.utils.PlayerApi
-import dev.anilbeesetti.nextplayer.navigation.startPlayback
 import java.io.File
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
@@ -390,7 +390,7 @@ class PlayerApiLaunchOptionsTest {
 
     private fun hasPlayPauseControl(node: AccessibilityNodeInfo): Boolean {
         val label = instrumentation.targetContext.getString(
-            dev.anilbeesetti.nextplayer.core.ui.R.string.play_pause,
+            com.bharath.fastplayer.core.ui.R.string.play_pause,
         )
         if (node.isVisibleToUser && node.contentDescription?.toString() == label) return true
         return (0 until node.childCount).any {

@@ -1,7 +1,7 @@
-package dev.anilbeesetti.nextplayer.core.media
+package com.bharath.fastplayer.core.media
 
-import dev.anilbeesetti.nextplayer.core.common.di.DispatchersModule
-import dev.anilbeesetti.nextplayer.core.database.DatabaseModule
+import com.bharath.fastplayer.core.common.di.DispatchersModule
+import com.bharath.fastplayer.core.database.DatabaseModule
 import org.koin.core.annotation.ComponentScan
 import org.koin.core.annotation.Module
 

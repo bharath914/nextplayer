@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui
+package com.bharath.fastplayer.feature.player.ui
 
 import androidx.annotation.OptIn
 import androidx.compose.foundation.gestures.awaitEachGesture
@@ -38,12 +38,12 @@ import androidx.compose.ui.unit.dp
 import androidx.media3.common.C
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.components.NextOutlinedTextField
-import dev.anilbeesetti.nextplayer.feature.player.extensions.getName
-import dev.anilbeesetti.nextplayer.feature.player.state.SubtitleOptionsEvent
-import dev.anilbeesetti.nextplayer.feature.player.state.rememberSubtitleOptionsState
-import dev.anilbeesetti.nextplayer.feature.player.state.rememberTracksState
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.components.NextOutlinedTextField
+import com.bharath.fastplayer.feature.player.extensions.getName
+import com.bharath.fastplayer.feature.player.state.SubtitleOptionsEvent
+import com.bharath.fastplayer.feature.player.state.rememberSubtitleOptionsState
+import com.bharath.fastplayer.feature.player.state.rememberTracksState
 import kotlin.math.roundToLong
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.delay

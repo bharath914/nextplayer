@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.ktlint
+package com.bharath.fastplayer.ktlint
 
 import com.pinterest.ktlint.cli.ruleset.core.api.RuleSetProviderV3
 import com.pinterest.ktlint.rule.engine.core.api.RuleProvider

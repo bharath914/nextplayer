@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.state
+package com.bharath.fastplayer.feature.player.state
 
 import androidx.annotation.OptIn
 import androidx.compose.runtime.Composable

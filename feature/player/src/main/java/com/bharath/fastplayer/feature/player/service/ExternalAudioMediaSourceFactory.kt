@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.service
+package com.bharath.fastplayer.feature.player.service
 
 import androidx.media3.common.C
 import androidx.media3.common.MediaItem
@@ -6,7 +6,7 @@ import androidx.media3.common.util.UnstableApi
 import androidx.media3.exoplayer.source.FilteringMediaSource
 import androidx.media3.exoplayer.source.MediaSource
 import androidx.media3.exoplayer.source.MergingMediaSource
-import dev.anilbeesetti.nextplayer.feature.player.extensions.externalAudio
+import com.bharath.fastplayer.feature.player.extensions.externalAudio
 
 @UnstableApi
 internal class ExternalAudioMediaSourceFactory(private val delegate: MediaSource.Factory) :

@@ -1,11 +1,11 @@
-package dev.anilbeesetti.nextplayer.core.media.network.datasource
+package com.bharath.fastplayer.core.media.network.datasource
 
 import android.net.Uri
 import androidx.media3.common.C
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.datasource.BaseDataSource
 import androidx.media3.datasource.DataSpec
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkClient
+import com.bharath.fastplayer.core.media.network.NetworkClient
 import java.io.IOException
 import java.io.InputStream
 import kotlinx.coroutines.runBlocking

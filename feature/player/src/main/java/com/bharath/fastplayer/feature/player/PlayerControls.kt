@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player
+package com.bharath.fastplayer.feature.player
 
 import androidx.annotation.OptIn
 import androidx.compose.animation.AnimatedVisibility
@@ -15,21 +15,21 @@ import androidx.compose.ui.res.stringResource
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.ui.compose.state.ProgressStateWithTickInterval
-import dev.anilbeesetti.nextplayer.core.model.ControlButtonsPosition
-import dev.anilbeesetti.nextplayer.core.model.PlayerPreferences
-import dev.anilbeesetti.nextplayer.feature.player.extensions.nameRes
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderMode
-import dev.anilbeesetti.nextplayer.feature.player.state.ChaptersState
-import dev.anilbeesetti.nextplayer.feature.player.state.ControlsVisibilityState
-import dev.anilbeesetti.nextplayer.feature.player.state.SeekGestureState
-import dev.anilbeesetti.nextplayer.feature.player.state.VideoZoomAndContentScaleState
-import dev.anilbeesetti.nextplayer.feature.player.state.seekAmountFormatted
-import dev.anilbeesetti.nextplayer.feature.player.state.seekToPositionFormated
-import dev.anilbeesetti.nextplayer.feature.player.ui.InfoView
-import dev.anilbeesetti.nextplayer.feature.player.ui.OverlayView
-import dev.anilbeesetti.nextplayer.feature.player.ui.controls.ControlsBottomView
-import dev.anilbeesetti.nextplayer.feature.player.ui.controls.ControlsMiddleView
-import dev.anilbeesetti.nextplayer.feature.player.ui.controls.ControlsTopView
+import com.bharath.fastplayer.core.model.ControlButtonsPosition
+import com.bharath.fastplayer.core.model.PlayerPreferences
+import com.bharath.fastplayer.feature.player.extensions.nameRes
+import com.bharath.fastplayer.feature.player.model.DecoderMode
+import com.bharath.fastplayer.feature.player.state.ChaptersState
+import com.bharath.fastplayer.feature.player.state.ControlsVisibilityState
+import com.bharath.fastplayer.feature.player.state.SeekGestureState
+import com.bharath.fastplayer.feature.player.state.VideoZoomAndContentScaleState
+import com.bharath.fastplayer.feature.player.state.seekAmountFormatted
+import com.bharath.fastplayer.feature.player.state.seekToPositionFormated
+import com.bharath.fastplayer.feature.player.ui.InfoView
+import com.bharath.fastplayer.feature.player.ui.OverlayView
+import com.bharath.fastplayer.feature.player.ui.controls.ControlsBottomView
+import com.bharath.fastplayer.feature.player.ui.controls.ControlsMiddleView
+import com.bharath.fastplayer.feature.player.ui.controls.ControlsTopView
 
 @OptIn(UnstableApi::class)
 @Composable

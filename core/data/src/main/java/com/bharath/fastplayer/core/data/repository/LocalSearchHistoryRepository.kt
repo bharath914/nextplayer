@@ -1,6 +1,6 @@
-package dev.anilbeesetti.nextplayer.core.data.repository
+package com.bharath.fastplayer.core.data.repository
 
-import dev.anilbeesetti.nextplayer.core.datastore.datasource.SearchHistoryDataSource
+import com.bharath.fastplayer.core.datastore.datasource.SearchHistoryDataSource
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 import org.koin.core.annotation.Single

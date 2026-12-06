@@ -1,11 +1,11 @@
-package dev.anilbeesetti.nextplayer.feature.player.model
+package com.bharath.fastplayer.feature.player.model
 
 import android.view.Display.HdrCapabilities
 import androidx.media3.common.C
 import androidx.media3.common.ColorInfo
 import androidx.media3.common.Format
 import androidx.media3.common.MimeTypes
-import dev.anilbeesetti.nextplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.R
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

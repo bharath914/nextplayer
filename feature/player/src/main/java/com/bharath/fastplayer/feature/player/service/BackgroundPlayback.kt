@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.service
+package com.bharath.fastplayer.feature.player.service
 
 import android.content.ClipData
 import android.content.ContentResolver
@@ -13,7 +13,7 @@ import androidx.media3.session.SessionResult
 import kotlinx.coroutines.guava.await
 
 internal const val ACTION_RETAIN_PLAYBACK_GRANTS =
-    "dev.anilbeesetti.nextplayer.RETAIN_PLAYBACK_GRANTS"
+    "com.bharath.fastplayer.RETAIN_PLAYBACK_GRANTS"
 
 /** Give the service its own read grants before the launch activity releases its grants. */
 internal fun Context.retainPlaybackUriPermissions(launchIntent: Intent, items: List<MediaItem>) {

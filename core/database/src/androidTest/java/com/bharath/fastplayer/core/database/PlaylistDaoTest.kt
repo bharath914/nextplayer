@@ -1,11 +1,11 @@
-package dev.anilbeesetti.nextplayer.core.database
+package com.bharath.fastplayer.core.database
 
 import androidx.room.Room
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import dev.anilbeesetti.nextplayer.core.database.dao.PlaylistDao
-import dev.anilbeesetti.nextplayer.core.database.entities.PlaylistEntity
-import dev.anilbeesetti.nextplayer.core.database.entities.PlaylistItemEntity
+import com.bharath.fastplayer.core.database.dao.PlaylistDao
+import com.bharath.fastplayer.core.database.entities.PlaylistEntity
+import com.bharath.fastplayer.core.database.entities.PlaylistItemEntity
 import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.test.runTest
 import org.junit.After

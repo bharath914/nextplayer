@@ -8,7 +8,7 @@ plugins {
 }
 
 android {
-    namespace = "dev.anilbeesetti.nextplayer.feature.network"
+    namespace = "com.bharath.fastplayer.feature.network"
     compileSdk = libs.versions.android.compileSdk.get().toInt()
 
     defaultConfig {

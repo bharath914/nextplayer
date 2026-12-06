@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.network
+package com.bharath.fastplayer.feature.network
 
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi

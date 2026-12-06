@@ -1,9 +1,9 @@
-package dev.anilbeesetti.nextplayer.core.media.network.clients
+package com.bharath.fastplayer.core.media.network.clients
 
+import com.bharath.fastplayer.core.model.NetworkConnection
+import com.bharath.fastplayer.core.model.NetworkProtocol
 import com.sun.net.httpserver.HttpServer
 import com.thegrizzlylabs.sardineandroid.impl.SardineException
-import dev.anilbeesetti.nextplayer.core.model.NetworkConnection
-import dev.anilbeesetti.nextplayer.core.model.NetworkProtocol
 import java.net.InetSocketAddress
 import java.util.concurrent.CopyOnWriteArrayList
 import kotlinx.coroutines.runBlocking

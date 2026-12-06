@@ -1,5 +1,8 @@
-package dev.anilbeesetti.nextplayer.core.media.network.clients
+package com.bharath.fastplayer.core.media.network.clients
 
+import com.bharath.fastplayer.core.media.network.NetworkClient
+import com.bharath.fastplayer.core.model.NetworkConnection
+import com.bharath.fastplayer.core.model.NetworkFile
 import com.hierynomus.msdtyp.AccessMask
 import com.hierynomus.mssmb2.SMB2CreateDisposition
 import com.hierynomus.mssmb2.SMB2Dialect
@@ -15,9 +18,6 @@ import com.rapid7.client.dcerpc.Interface
 import com.rapid7.client.dcerpc.mssrvs.ServerService
 import com.rapid7.client.dcerpc.transport.SMBTransport
 import com.rapid7.helper.smbj.share.NamedPipe
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkClient
-import dev.anilbeesetti.nextplayer.core.model.NetworkConnection
-import dev.anilbeesetti.nextplayer.core.model.NetworkFile
 import java.io.InputStream
 import java.util.EnumSet
 import java.util.concurrent.TimeUnit

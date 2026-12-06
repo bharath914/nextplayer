@@ -1,12 +1,12 @@
-package dev.anilbeesetti.nextplayer.core.data.playlist
+package com.bharath.fastplayer.core.data.playlist
 
 import android.content.ContentResolver
 import android.content.Context
 import android.net.Uri
 import android.provider.OpenableColumns
-import dev.anilbeesetti.nextplayer.core.common.di.DiQualifiers
-import dev.anilbeesetti.nextplayer.core.model.M3UPlaylist
-import dev.anilbeesetti.nextplayer.core.model.M3UPlaylistItem
+import com.bharath.fastplayer.core.common.di.DiQualifiers
+import com.bharath.fastplayer.core.model.M3UPlaylist
+import com.bharath.fastplayer.core.model.M3UPlaylistItem
 import java.io.IOException
 import java.net.HttpURLConnection
 import java.net.URI

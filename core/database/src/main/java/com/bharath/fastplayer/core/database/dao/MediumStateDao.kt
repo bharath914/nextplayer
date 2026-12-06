@@ -1,10 +1,10 @@
-package dev.anilbeesetti.nextplayer.core.database.dao
+package com.bharath.fastplayer.core.database.dao
 
 import androidx.room.Dao
 import androidx.room.Query
 import androidx.room.Transaction
 import androidx.room.Upsert
-import dev.anilbeesetti.nextplayer.core.database.entities.MediumStateEntity
+import com.bharath.fastplayer.core.database.entities.MediumStateEntity
 import kotlinx.coroutines.flow.Flow
 
 @Dao

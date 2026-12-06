@@ -1,14 +1,14 @@
-package dev.anilbeesetti.nextplayer.feature.playlist.screens.list
+package com.bharath.fastplayer.feature.playlist.screens.list
 
 import android.content.Context
+import com.bharath.fastplayer.core.data.playlist.M3UDocumentPermissionManager
+import com.bharath.fastplayer.core.data.playlist.M3UParser
+import com.bharath.fastplayer.core.media.sync.MediaSynchronizer
+import com.bharath.fastplayer.core.model.PlaylistType
+import com.bharath.fastplayer.core.ui.base.ActionState
+import com.bharath.fastplayer.feature.playlist.FakePlaylistRepository
+import com.bharath.fastplayer.feature.playlist.FakeSystemService
 import com.sun.net.httpserver.HttpServer
-import dev.anilbeesetti.nextplayer.core.data.playlist.M3UDocumentPermissionManager
-import dev.anilbeesetti.nextplayer.core.data.playlist.M3UParser
-import dev.anilbeesetti.nextplayer.core.media.sync.MediaSynchronizer
-import dev.anilbeesetti.nextplayer.core.model.PlaylistType
-import dev.anilbeesetti.nextplayer.core.ui.base.ActionState
-import dev.anilbeesetti.nextplayer.feature.playlist.FakePlaylistRepository
-import dev.anilbeesetti.nextplayer.feature.playlist.FakeSystemService
 import java.net.InetSocketAddress
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi

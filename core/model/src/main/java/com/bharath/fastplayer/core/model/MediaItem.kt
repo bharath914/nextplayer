@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.model
+package com.bharath.fastplayer.core.model
 
 sealed interface MediaItem {
     data class VideoItem(val video: Video) : MediaItem

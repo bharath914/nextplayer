@@ -1,10 +1,10 @@
-package dev.anilbeesetti.nextplayer.core.data.repository
+package com.bharath.fastplayer.core.data.repository
 
-import dev.anilbeesetti.nextplayer.core.database.dao.NetworkConnectionDao
-import dev.anilbeesetti.nextplayer.core.database.entities.NetworkConnectionEntity
-import dev.anilbeesetti.nextplayer.core.model.NetworkAuthentication
-import dev.anilbeesetti.nextplayer.core.model.NetworkConnection
-import dev.anilbeesetti.nextplayer.core.model.NetworkProtocol
+import com.bharath.fastplayer.core.database.dao.NetworkConnectionDao
+import com.bharath.fastplayer.core.database.entities.NetworkConnectionEntity
+import com.bharath.fastplayer.core.model.NetworkAuthentication
+import com.bharath.fastplayer.core.model.NetworkConnection
+import com.bharath.fastplayer.core.model.NetworkProtocol
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.test.runTest

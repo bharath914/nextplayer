@@ -1,9 +1,9 @@
-package dev.anilbeesetti.nextplayer.feature.videopicker.extensions
+package com.bharath.fastplayer.feature.videopicker.extensions
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.stringResource
-import dev.anilbeesetti.nextplayer.core.model.MediaViewMode
-import dev.anilbeesetti.nextplayer.core.ui.R
+import com.bharath.fastplayer.core.model.MediaViewMode
+import com.bharath.fastplayer.core.ui.R
 
 @Composable
 fun MediaViewMode.name(): String = when (this) {

@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.model
+package com.bharath.fastplayer.core.model
 
 data class M3UPlaylist(val playlistName: String, val items: List<M3UPlaylistItem>)
 

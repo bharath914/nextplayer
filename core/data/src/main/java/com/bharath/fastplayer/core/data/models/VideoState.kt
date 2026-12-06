@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.data.models
+package com.bharath.fastplayer.core.data.models
 
 import android.net.Uri
 

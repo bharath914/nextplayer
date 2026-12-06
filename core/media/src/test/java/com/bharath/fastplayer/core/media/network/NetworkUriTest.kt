@@ -1,8 +1,8 @@
-package dev.anilbeesetti.nextplayer.core.media.network
+package com.bharath.fastplayer.core.media.network
 
 import androidx.core.net.toUri
-import dev.anilbeesetti.nextplayer.core.model.NetworkConnection
-import dev.anilbeesetti.nextplayer.core.model.NetworkProtocol
+import com.bharath.fastplayer.core.model.NetworkConnection
+import com.bharath.fastplayer.core.model.NetworkProtocol
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

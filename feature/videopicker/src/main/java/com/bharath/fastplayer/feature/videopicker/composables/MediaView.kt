@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.videopicker.composables
+package com.bharath.fastplayer.feature.videopicker.composables
 
 import android.net.Uri
 import androidx.compose.foundation.ExperimentalFoundationApi
@@ -26,23 +26,23 @@ import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.core.net.toUri
+import com.bharath.fastplayer.core.common.extensions.isTelevision
+import com.bharath.fastplayer.core.domain.MediaHolder
+import com.bharath.fastplayer.core.model.ApplicationPreferences
+import com.bharath.fastplayer.core.model.Folder
+import com.bharath.fastplayer.core.model.MediaLayoutMode
+import com.bharath.fastplayer.core.model.MediaViewMode
+import com.bharath.fastplayer.core.model.Video
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.components.ListSectionTitle
+import com.bharath.fastplayer.core.ui.components.RestorableFocusState
+import com.bharath.fastplayer.core.ui.components.rememberRestorableFocusState
+import com.bharath.fastplayer.core.ui.components.restorableFocusGroup
+import com.bharath.fastplayer.core.ui.components.restorableFocusItem
+import com.bharath.fastplayer.core.ui.extensions.plus
+import com.bharath.fastplayer.feature.videopicker.state.SelectionManager
+import com.bharath.fastplayer.feature.videopicker.state.rememberSelectionManager
 import com.google.accompanist.permissions.ExperimentalPermissionsApi
-import dev.anilbeesetti.nextplayer.core.common.extensions.isTelevision
-import dev.anilbeesetti.nextplayer.core.domain.MediaHolder
-import dev.anilbeesetti.nextplayer.core.model.ApplicationPreferences
-import dev.anilbeesetti.nextplayer.core.model.Folder
-import dev.anilbeesetti.nextplayer.core.model.MediaLayoutMode
-import dev.anilbeesetti.nextplayer.core.model.MediaViewMode
-import dev.anilbeesetti.nextplayer.core.model.Video
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.components.ListSectionTitle
-import dev.anilbeesetti.nextplayer.core.ui.components.RestorableFocusState
-import dev.anilbeesetti.nextplayer.core.ui.components.rememberRestorableFocusState
-import dev.anilbeesetti.nextplayer.core.ui.components.restorableFocusGroup
-import dev.anilbeesetti.nextplayer.core.ui.components.restorableFocusItem
-import dev.anilbeesetti.nextplayer.core.ui.extensions.plus
-import dev.anilbeesetti.nextplayer.feature.videopicker.state.SelectionManager
-import dev.anilbeesetti.nextplayer.feature.videopicker.state.rememberSelectionManager
 import kotlin.math.abs
 
 @OptIn(

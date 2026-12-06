@@ -1,6 +1,6 @@
-package dev.anilbeesetti.nextplayer.core.data.repository
+package com.bharath.fastplayer.core.data.repository
 
-import dev.anilbeesetti.nextplayer.core.model.NetworkConnection
+import com.bharath.fastplayer.core.model.NetworkConnection
 import kotlinx.coroutines.flow.Flow
 
 interface NetworkConnectionRepository {

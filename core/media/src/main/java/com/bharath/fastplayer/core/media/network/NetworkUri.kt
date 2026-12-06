@@ -1,8 +1,8 @@
-package dev.anilbeesetti.nextplayer.core.media.network
+package com.bharath.fastplayer.core.media.network
 
 import android.net.Uri
-import dev.anilbeesetti.nextplayer.core.model.NetworkConnection
-import dev.anilbeesetti.nextplayer.core.model.NetworkProtocol
+import com.bharath.fastplayer.core.model.NetworkConnection
+import com.bharath.fastplayer.core.model.NetworkProtocol
 
 /**
  * Playback URIs for files reached over SMB/FTP/SFTP/WebDAV.
@@ -19,7 +19,7 @@ import dev.anilbeesetti.nextplayer.core.model.NetworkProtocol
  * nothing along the playback path can stop and ask the user to vouch for an unknown server.
  *
  * Path handling differs per protocol because
- * [dev.anilbeesetti.nextplayer.core.model.NetworkFile.path] is opaque to everyone but the client
+ * [com.bharath.fastplayer.core.model.NetworkFile.path] is opaque to everyone but the client
  * that produced it: SMB and WebDAV paths are relative to the share/base, FTP and SFTP paths are
  * absolute. Saved URIs hold that value verbatim; ad-hoc URIs additionally carry the SMB share as
  * their first path segment, since there is no saved connection to hold it.

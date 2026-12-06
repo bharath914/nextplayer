@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.media.services
+package com.bharath.fastplayer.core.media.services
 
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals

@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer
+package com.bharath.fastplayer
 
 import android.Manifest
 import android.content.ContentValues
@@ -12,10 +12,10 @@ import android.provider.MediaStore
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import dev.anilbeesetti.nextplayer.core.common.extensions.scanPaths
-import dev.anilbeesetti.nextplayer.core.media.services.LocalMediaOperationsService
-import dev.anilbeesetti.nextplayer.core.media.services.TransferEvent
-import dev.anilbeesetti.nextplayer.core.media.services.TransferMode
+import com.bharath.fastplayer.core.common.extensions.scanPaths
+import com.bharath.fastplayer.core.media.services.LocalMediaOperationsService
+import com.bharath.fastplayer.core.media.services.TransferEvent
+import com.bharath.fastplayer.core.media.services.TransferMode
 import java.io.File
 import java.util.UUID
 import kotlinx.coroutines.delay

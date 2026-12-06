@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.ui.theme
+package com.bharath.fastplayer.core.ui.theme
 
 import android.os.Build
 import androidx.annotation.ChecksSdkIntAtLeast

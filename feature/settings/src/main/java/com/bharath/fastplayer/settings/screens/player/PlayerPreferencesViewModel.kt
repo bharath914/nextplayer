@@ -1,14 +1,14 @@
-package dev.anilbeesetti.nextplayer.settings.screens.player
+package com.bharath.fastplayer.settings.screens.player
 
 import androidx.compose.runtime.Stable
 import androidx.lifecycle.viewModelScope
-import dev.anilbeesetti.nextplayer.core.common.extensions.round
-import dev.anilbeesetti.nextplayer.core.data.repository.PreferencesRepository
-import dev.anilbeesetti.nextplayer.core.model.ControlButtonsPosition
-import dev.anilbeesetti.nextplayer.core.model.PlayerPreferences
-import dev.anilbeesetti.nextplayer.core.model.Resume
-import dev.anilbeesetti.nextplayer.core.model.ScreenOrientation
-import dev.anilbeesetti.nextplayer.core.ui.base.MviViewModel
+import com.bharath.fastplayer.core.common.extensions.round
+import com.bharath.fastplayer.core.data.repository.PreferencesRepository
+import com.bharath.fastplayer.core.model.ControlButtonsPosition
+import com.bharath.fastplayer.core.model.PlayerPreferences
+import com.bharath.fastplayer.core.model.Resume
+import com.bharath.fastplayer.core.model.ScreenOrientation
+import com.bharath.fastplayer.core.ui.base.MviViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow

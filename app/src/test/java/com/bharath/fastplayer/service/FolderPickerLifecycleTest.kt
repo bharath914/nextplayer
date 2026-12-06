@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.service
+package com.bharath.fastplayer.service
 
 import android.app.Activity
 import android.app.Application
@@ -7,8 +7,8 @@ import android.content.Intent
 import androidx.activity.ComponentActivity
 import androidx.activity.result.contract.ActivityResultContract
 import androidx.activity.result.contract.ActivityResultContracts
-import dev.anilbeesetti.nextplayer.core.common.service.registerForSuspendActivityResult
-import dev.anilbeesetti.nextplayer.core.common.service.system.LocalSystemService
+import com.bharath.fastplayer.core.common.service.registerForSuspendActivityResult
+import com.bharath.fastplayer.core.common.service.system.LocalSystemService
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineStart
 import kotlinx.coroutines.async

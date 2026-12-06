@@ -1,17 +1,17 @@
-package dev.anilbeesetti.nextplayer.feature.videopicker.screens.vault
+package com.bharath.fastplayer.feature.videopicker.screens.vault
 
 import android.net.Uri
 import androidx.core.net.toUri
-import dev.anilbeesetti.nextplayer.core.data.repository.PreferencesRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.UnhideResult
-import dev.anilbeesetti.nextplayer.core.data.repository.VaultPinRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.VaultRepository
-import dev.anilbeesetti.nextplayer.core.domain.GetHiddenVideosUseCase
-import dev.anilbeesetti.nextplayer.core.model.ApplicationPreferences
-import dev.anilbeesetti.nextplayer.core.model.MediaInfo
-import dev.anilbeesetti.nextplayer.core.model.PlayerPreferences
-import dev.anilbeesetti.nextplayer.core.model.Video
-import dev.anilbeesetti.nextplayer.feature.videopicker.state.SelectionItem
+import com.bharath.fastplayer.core.data.repository.PreferencesRepository
+import com.bharath.fastplayer.core.data.repository.UnhideResult
+import com.bharath.fastplayer.core.data.repository.VaultPinRepository
+import com.bharath.fastplayer.core.data.repository.VaultRepository
+import com.bharath.fastplayer.core.domain.GetHiddenVideosUseCase
+import com.bharath.fastplayer.core.model.ApplicationPreferences
+import com.bharath.fastplayer.core.model.MediaInfo
+import com.bharath.fastplayer.core.model.PlayerPreferences
+import com.bharath.fastplayer.core.model.Video
+import com.bharath.fastplayer.feature.videopicker.state.SelectionItem
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.Flow
@@ -49,7 +49,7 @@ class VaultPlaybackOutputTest {
     @Test
     fun `direct video action invokes the current output without an event collector`() =
         runTest(testDispatcher.scheduler) {
-            val uri = "content://dev.anilbeesetti.nextplayer.fileprovider/vault/1821".toUri()
+            val uri = "content://com.bharath.fastplayer.fileprovider/vault/1821".toUri()
             val viewModel = VaultViewModel(
                 output = VaultViewModel.Output(
                     navigateUp = {},

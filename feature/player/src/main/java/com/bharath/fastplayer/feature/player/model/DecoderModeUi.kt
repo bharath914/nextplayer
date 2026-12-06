@@ -1,8 +1,8 @@
-package dev.anilbeesetti.nextplayer.feature.player.model
+package com.bharath.fastplayer.feature.player.model
 
 import androidx.annotation.StringRes
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.feature.player.model.DecoderMode
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.feature.player.model.DecoderMode
 
 val selectableDecoderModes = listOf(
     DecoderMode.HARDWARE,

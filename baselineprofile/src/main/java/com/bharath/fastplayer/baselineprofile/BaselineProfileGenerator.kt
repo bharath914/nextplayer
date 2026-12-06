@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.baselineprofile
+package com.bharath.fastplayer.baselineprofile
 
 import androidx.benchmark.macro.junit4.BaselineProfileRule
 import androidx.test.ext.junit.runners.AndroidJUnit4

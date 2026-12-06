@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.buttons
+package com.bharath.fastplayer.feature.player.buttons
 
 import android.content.pm.ActivityInfo
 import android.os.Looper
@@ -10,10 +10,10 @@ import androidx.compose.ui.test.performClick
 import androidx.media3.common.Player
 import androidx.media3.common.SimpleBasePlayer
 import androidx.media3.common.VideoSize
-import dev.anilbeesetti.nextplayer.core.model.ScreenOrientation
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
-import dev.anilbeesetti.nextplayer.feature.player.state.PlayerOrientationEffect
+import com.bharath.fastplayer.core.model.ScreenOrientation
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.feature.player.state.PlayerOrientationEffect
 import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test

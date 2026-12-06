@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui
+package com.bharath.fastplayer.feature.player.ui
 
 import androidx.compose.foundation.gestures.detectTapGestures
 import androidx.compose.foundation.layout.Box
@@ -22,17 +22,17 @@ import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
-import dev.anilbeesetti.nextplayer.feature.player.extensions.detectCustomHorizontalDragGestures
-import dev.anilbeesetti.nextplayer.feature.player.extensions.detectCustomTransformGestures
-import dev.anilbeesetti.nextplayer.feature.player.extensions.detectCustomVerticalDragGestures
-import dev.anilbeesetti.nextplayer.feature.player.extensions.detectSubtitleDragGestures
-import dev.anilbeesetti.nextplayer.feature.player.state.ControlsVisibilityState
-import dev.anilbeesetti.nextplayer.feature.player.state.PictureInPictureState
-import dev.anilbeesetti.nextplayer.feature.player.state.SeekGestureState
-import dev.anilbeesetti.nextplayer.feature.player.state.SubtitlePositionState
-import dev.anilbeesetti.nextplayer.feature.player.state.TapGestureState
-import dev.anilbeesetti.nextplayer.feature.player.state.VideoZoomAndContentScaleState
-import dev.anilbeesetti.nextplayer.feature.player.state.VolumeAndBrightnessGestureState
+import com.bharath.fastplayer.feature.player.extensions.detectCustomHorizontalDragGestures
+import com.bharath.fastplayer.feature.player.extensions.detectCustomTransformGestures
+import com.bharath.fastplayer.feature.player.extensions.detectCustomVerticalDragGestures
+import com.bharath.fastplayer.feature.player.extensions.detectSubtitleDragGestures
+import com.bharath.fastplayer.feature.player.state.ControlsVisibilityState
+import com.bharath.fastplayer.feature.player.state.PictureInPictureState
+import com.bharath.fastplayer.feature.player.state.SeekGestureState
+import com.bharath.fastplayer.feature.player.state.SubtitlePositionState
+import com.bharath.fastplayer.feature.player.state.TapGestureState
+import com.bharath.fastplayer.feature.player.state.VideoZoomAndContentScaleState
+import com.bharath.fastplayer.feature.player.state.VolumeAndBrightnessGestureState
 
 // Extra reach around the drawn subtitle text so a fingertip does not have to be pixel-exact.
 private val SUBTITLE_TOUCH_PADDING = 16.dp

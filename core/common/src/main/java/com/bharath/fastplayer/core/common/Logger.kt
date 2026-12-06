@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.common
+package com.bharath.fastplayer.core.common
 
 import android.util.Log
 

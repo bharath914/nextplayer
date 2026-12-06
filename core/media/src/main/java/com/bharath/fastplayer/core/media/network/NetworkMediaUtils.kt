@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.media.network
+package com.bharath.fastplayer.core.media.network
 
 /** Video file extensions surfaced while browsing network locations. */
 val networkVideoExtensions = setOf(

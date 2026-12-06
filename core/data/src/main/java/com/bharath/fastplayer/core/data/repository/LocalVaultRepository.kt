@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.data.repository
+package com.bharath.fastplayer.core.data.repository
 
 import android.content.ContentValues
 import android.content.Context
@@ -9,17 +9,17 @@ import android.provider.MediaStore
 import android.webkit.MimeTypeMap
 import androidx.core.content.FileProvider
 import androidx.core.net.toUri
-import dev.anilbeesetti.nextplayer.core.common.Logger
-import dev.anilbeesetti.nextplayer.core.common.Utils
-import dev.anilbeesetti.nextplayer.core.data.mappers.toAudioStreamInfo
-import dev.anilbeesetti.nextplayer.core.data.mappers.toSubtitleStreamInfo
-import dev.anilbeesetti.nextplayer.core.data.mappers.toVideoStreamInfo
-import dev.anilbeesetti.nextplayer.core.database.dao.HiddenVideoDao
-import dev.anilbeesetti.nextplayer.core.database.dao.MediumStateDao
-import dev.anilbeesetti.nextplayer.core.database.entities.HiddenVideoEntity
-import dev.anilbeesetti.nextplayer.core.media.services.MediaOperationsService
-import dev.anilbeesetti.nextplayer.core.model.MediaInfo
-import dev.anilbeesetti.nextplayer.core.model.Video
+import com.bharath.fastplayer.core.common.Logger
+import com.bharath.fastplayer.core.common.Utils
+import com.bharath.fastplayer.core.data.mappers.toAudioStreamInfo
+import com.bharath.fastplayer.core.data.mappers.toSubtitleStreamInfo
+import com.bharath.fastplayer.core.data.mappers.toVideoStreamInfo
+import com.bharath.fastplayer.core.database.dao.HiddenVideoDao
+import com.bharath.fastplayer.core.database.dao.MediumStateDao
+import com.bharath.fastplayer.core.database.entities.HiddenVideoEntity
+import com.bharath.fastplayer.core.media.services.MediaOperationsService
+import com.bharath.fastplayer.core.model.MediaInfo
+import com.bharath.fastplayer.core.model.Video
 import io.github.anilbeesetti.nextlib.mediainfo.MediaInfoBuilder
 import java.io.File
 import java.util.UUID

@@ -1,7 +1,7 @@
-package dev.anilbeesetti.nextplayer.core.data.repository
+package com.bharath.fastplayer.core.data.repository
 
-import dev.anilbeesetti.nextplayer.core.model.MediaInfo
-import dev.anilbeesetti.nextplayer.core.model.Video
+import com.bharath.fastplayer.core.model.MediaInfo
+import com.bharath.fastplayer.core.model.Video
 import kotlinx.coroutines.flow.Flow
 
 interface VaultRepository {

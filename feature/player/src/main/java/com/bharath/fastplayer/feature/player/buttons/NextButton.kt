@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.buttons
+package com.bharath.fastplayer.feature.player.buttons
 
 import androidx.annotation.OptIn
 import androidx.compose.foundation.layout.size
@@ -11,8 +11,8 @@ import androidx.compose.ui.unit.dp
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.ui.compose.state.rememberNextButtonState
-import dev.anilbeesetti.nextplayer.core.ui.R as coreUiR
-import dev.anilbeesetti.nextplayer.feature.player.LocalControlsVisibilityState
+import com.bharath.fastplayer.core.ui.R as coreUiR
+import com.bharath.fastplayer.feature.player.LocalControlsVisibilityState
 
 @OptIn(UnstableApi::class)
 @Composable

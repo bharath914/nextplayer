@@ -1,8 +1,8 @@
-package dev.anilbeesetti.nextplayer.settings.screens.about
+package com.bharath.fastplayer.settings.screens.about
 
 import android.content.Context
 import android.os.Build
-import dev.anilbeesetti.nextplayer.core.ui.base.MviViewModel
+import com.bharath.fastplayer.core.ui.base.MviViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow

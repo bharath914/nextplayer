@@ -1,13 +1,13 @@
-package dev.anilbeesetti.nextplayer.core.media.network.clients
+package com.bharath.fastplayer.core.media.network.clients
 
+import com.bharath.fastplayer.core.model.NetworkConnection
+import com.bharath.fastplayer.core.model.NetworkFile
+import com.bharath.fastplayer.core.model.NetworkProtocol
 import com.hierynomus.msfscc.fileinformation.FileIdBothDirectoryInformation
 import com.hierynomus.smbj.SMBClient
 import com.hierynomus.smbj.connection.Connection
 import com.hierynomus.smbj.session.Session
 import com.hierynomus.smbj.share.DiskShare
-import dev.anilbeesetti.nextplayer.core.model.NetworkConnection
-import dev.anilbeesetti.nextplayer.core.model.NetworkFile
-import dev.anilbeesetti.nextplayer.core.model.NetworkProtocol
 import java.io.IOException
 import java.net.ServerSocket
 import kotlinx.coroutines.runBlocking

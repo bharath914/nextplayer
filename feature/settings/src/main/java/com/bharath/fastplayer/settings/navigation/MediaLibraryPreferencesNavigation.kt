@@ -1,13 +1,13 @@
-package dev.anilbeesetti.nextplayer.settings.navigation
+package com.bharath.fastplayer.settings.navigation
 
 import androidx.compose.runtime.SideEffect
 import androidx.navigation3.runtime.EntryProviderScope
 import androidx.navigation3.runtime.NavBackStack
 import androidx.navigation3.runtime.NavKey
-import dev.anilbeesetti.nextplayer.settings.screens.medialibrary.FolderPreferencesScreen
-import dev.anilbeesetti.nextplayer.settings.screens.medialibrary.FolderPreferencesViewModel
-import dev.anilbeesetti.nextplayer.settings.screens.medialibrary.MediaLibraryPreferencesScreen
-import dev.anilbeesetti.nextplayer.settings.screens.medialibrary.MediaLibraryPreferencesViewModel
+import com.bharath.fastplayer.settings.screens.medialibrary.FolderPreferencesScreen
+import com.bharath.fastplayer.settings.screens.medialibrary.FolderPreferencesViewModel
+import com.bharath.fastplayer.settings.screens.medialibrary.MediaLibraryPreferencesScreen
+import com.bharath.fastplayer.settings.screens.medialibrary.MediaLibraryPreferencesViewModel
 import kotlinx.serialization.Serializable
 import org.koin.compose.viewmodel.koinViewModel
 import org.koin.core.parameter.parametersOf

@@ -1,15 +1,15 @@
-package dev.anilbeesetti.nextplayer.core.media.network.clients
+package com.bharath.fastplayer.core.media.network.clients
 
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkClient
-import dev.anilbeesetti.nextplayer.core.media.network.keys.SshKeyStore
-import dev.anilbeesetti.nextplayer.core.media.network.sftp.HostKeyConfirmationRequired
-import dev.anilbeesetti.nextplayer.core.media.network.sftp.HostKeyMismatch
-import dev.anilbeesetti.nextplayer.core.media.network.sftp.SftpHostKeyVerifier
-import dev.anilbeesetti.nextplayer.core.media.network.sftp.SftpOwnedInputStream
-import dev.anilbeesetti.nextplayer.core.media.network.sftp.SftpSecurityProvider
-import dev.anilbeesetti.nextplayer.core.model.NetworkAuthentication
-import dev.anilbeesetti.nextplayer.core.model.NetworkConnection
-import dev.anilbeesetti.nextplayer.core.model.NetworkFile
+import com.bharath.fastplayer.core.media.network.NetworkClient
+import com.bharath.fastplayer.core.media.network.keys.SshKeyStore
+import com.bharath.fastplayer.core.media.network.sftp.HostKeyConfirmationRequired
+import com.bharath.fastplayer.core.media.network.sftp.HostKeyMismatch
+import com.bharath.fastplayer.core.media.network.sftp.SftpHostKeyVerifier
+import com.bharath.fastplayer.core.media.network.sftp.SftpOwnedInputStream
+import com.bharath.fastplayer.core.media.network.sftp.SftpSecurityProvider
+import com.bharath.fastplayer.core.model.NetworkAuthentication
+import com.bharath.fastplayer.core.model.NetworkConnection
+import com.bharath.fastplayer.core.model.NetworkFile
 import java.io.InputStream
 import java.util.EnumSet
 import kotlinx.coroutines.Dispatchers

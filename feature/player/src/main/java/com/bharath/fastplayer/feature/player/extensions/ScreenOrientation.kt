@@ -1,7 +1,7 @@
-package dev.anilbeesetti.nextplayer.feature.player.extensions
+package com.bharath.fastplayer.feature.player.extensions
 
 import android.content.pm.ActivityInfo
-import dev.anilbeesetti.nextplayer.core.model.ScreenOrientation
+import com.bharath.fastplayer.core.model.ScreenOrientation
 
 fun ScreenOrientation.toActivityOrientation(videoOrientation: Int? = null): Int = when (this) {
     ScreenOrientation.AUTOMATIC -> ActivityInfo.SCREEN_ORIENTATION_SENSOR

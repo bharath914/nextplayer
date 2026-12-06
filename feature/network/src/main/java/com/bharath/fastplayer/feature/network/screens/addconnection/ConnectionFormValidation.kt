@@ -1,7 +1,7 @@
-package dev.anilbeesetti.nextplayer.feature.network.screens.addconnection
+package com.bharath.fastplayer.feature.network.screens.addconnection
 
-import dev.anilbeesetti.nextplayer.core.model.NetworkAuthentication
-import dev.anilbeesetti.nextplayer.core.model.NetworkProtocol
+import com.bharath.fastplayer.core.model.NetworkAuthentication
+import com.bharath.fastplayer.core.model.NetworkProtocol
 
 internal fun canSaveConnection(
     name: String,

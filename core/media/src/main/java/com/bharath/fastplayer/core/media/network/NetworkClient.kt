@@ -1,6 +1,6 @@
-package dev.anilbeesetti.nextplayer.core.media.network
+package com.bharath.fastplayer.core.media.network
 
-import dev.anilbeesetti.nextplayer.core.model.NetworkFile
+import com.bharath.fastplayer.core.model.NetworkFile
 import java.io.InputStream
 
 /**

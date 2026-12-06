@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.media.network.datasource
+package com.bharath.fastplayer.core.media.network.datasource
 
 import android.content.Context
 import android.net.Uri
@@ -7,7 +7,7 @@ import androidx.media3.datasource.DataSource
 import androidx.media3.datasource.DataSpec
 import androidx.media3.datasource.DefaultDataSource
 import androidx.media3.datasource.TransferListener
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkUri
+import com.bharath.fastplayer.core.media.network.NetworkUri
 import org.koin.core.annotation.Single
 
 /**

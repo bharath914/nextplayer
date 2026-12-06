@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui
+package com.bharath.fastplayer.feature.player.ui
 
 import androidx.activity.ComponentActivity
 import androidx.compose.foundation.layout.Box
@@ -12,13 +12,13 @@ import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.unit.dp
-import dev.anilbeesetti.nextplayer.feature.player.state.ControlsVisibilityState
-import dev.anilbeesetti.nextplayer.feature.player.state.PictureInPictureState
-import dev.anilbeesetti.nextplayer.feature.player.state.SeekGestureState
-import dev.anilbeesetti.nextplayer.feature.player.state.SubtitlePositionState
-import dev.anilbeesetti.nextplayer.feature.player.state.TapGestureState
-import dev.anilbeesetti.nextplayer.feature.player.state.VideoZoomAndContentScaleState
-import dev.anilbeesetti.nextplayer.feature.player.state.VolumeAndBrightnessGestureState
+import com.bharath.fastplayer.feature.player.state.ControlsVisibilityState
+import com.bharath.fastplayer.feature.player.state.PictureInPictureState
+import com.bharath.fastplayer.feature.player.state.SeekGestureState
+import com.bharath.fastplayer.feature.player.state.SubtitlePositionState
+import com.bharath.fastplayer.feature.player.state.TapGestureState
+import com.bharath.fastplayer.feature.player.state.VideoZoomAndContentScaleState
+import com.bharath.fastplayer.feature.player.state.VolumeAndBrightnessGestureState
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

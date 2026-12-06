@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.ui.base
+package com.bharath.fastplayer.core.ui.base
 
 import androidx.lifecycle.ViewModel
 import kotlinx.coroutines.flow.StateFlow

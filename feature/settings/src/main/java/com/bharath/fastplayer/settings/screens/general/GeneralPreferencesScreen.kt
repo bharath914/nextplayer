@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.settings.screens.general
+package com.bharath.fastplayer.settings.screens.general
 
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -28,16 +28,16 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.components.CancelButton
-import dev.anilbeesetti.nextplayer.core.ui.components.ClickablePreferenceItem
-import dev.anilbeesetti.nextplayer.core.ui.components.ListSectionTitle
-import dev.anilbeesetti.nextplayer.core.ui.components.NextDialog
-import dev.anilbeesetti.nextplayer.core.ui.components.NextTopAppBar
-import dev.anilbeesetti.nextplayer.core.ui.components.rememberTvListFocusRequester
-import dev.anilbeesetti.nextplayer.core.ui.components.tvFocusDown
-import dev.anilbeesetti.nextplayer.core.ui.components.tvListFocus
-import dev.anilbeesetti.nextplayer.core.ui.designsystem.NextIcons
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.components.CancelButton
+import com.bharath.fastplayer.core.ui.components.ClickablePreferenceItem
+import com.bharath.fastplayer.core.ui.components.ListSectionTitle
+import com.bharath.fastplayer.core.ui.components.NextDialog
+import com.bharath.fastplayer.core.ui.components.NextTopAppBar
+import com.bharath.fastplayer.core.ui.components.rememberTvListFocusRequester
+import com.bharath.fastplayer.core.ui.components.tvFocusDown
+import com.bharath.fastplayer.core.ui.components.tvListFocus
+import com.bharath.fastplayer.core.ui.designsystem.NextIcons
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale

@@ -1,11 +1,11 @@
-package dev.anilbeesetti.nextplayer.feature.player.state
+package com.bharath.fastplayer.feature.player.state
 
 import android.content.res.Configuration
 import android.provider.Settings
 import android.view.WindowManager
 import androidx.compose.runtime.DisposableEffectResult
 import androidx.compose.runtime.DisposableEffectScope
-import dev.anilbeesetti.nextplayer.feature.player.PlayerActivity
+import com.bharath.fastplayer.feature.player.PlayerActivity
 import org.junit.After
 import org.junit.Assert.assertEquals
 import org.junit.Before

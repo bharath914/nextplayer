@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.database
+package com.bharath.fastplayer.core.database
 
 import androidx.room.testing.MigrationTestHelper
 import androidx.test.ext.junit.runners.AndroidJUnit4

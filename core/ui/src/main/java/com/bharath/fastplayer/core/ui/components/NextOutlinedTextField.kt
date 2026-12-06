@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.ui.components
+package com.bharath.fastplayer.core.ui.components
 
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.WindowInsets
@@ -28,7 +28,7 @@ import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.input.VisualTransformation
-import dev.anilbeesetti.nextplayer.core.common.extensions.isTelevision
+import com.bharath.fastplayer.core.common.extensions.isTelevision
 
 /** On TV, focus selects the field; a remote click starts editing. */
 @OptIn(ExperimentalLayoutApi::class)

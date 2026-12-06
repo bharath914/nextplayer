@@ -1,18 +1,18 @@
-package dev.anilbeesetti.nextplayer.navigation
+package com.bharath.fastplayer.navigation
 
 import android.content.Context
 import androidx.core.net.toUri
 import androidx.navigation3.runtime.EntryProviderScope
 import androidx.navigation3.runtime.NavBackStack
 import androidx.navigation3.runtime.NavKey
-import dev.anilbeesetti.nextplayer.feature.more.navigation.historyEntry
-import dev.anilbeesetti.nextplayer.feature.more.navigation.moreEntry
-import dev.anilbeesetti.nextplayer.feature.more.navigation.navigateToHistory
-import dev.anilbeesetti.nextplayer.feature.more.navigation.navigateToTrash
-import dev.anilbeesetti.nextplayer.feature.more.navigation.trashEntry
-import dev.anilbeesetti.nextplayer.feature.videopicker.navigation.navigateToVault
-import dev.anilbeesetti.nextplayer.feature.videopicker.navigation.vaultEntry
-import dev.anilbeesetti.nextplayer.settings.navigation.navigateToSettings
+import com.bharath.fastplayer.feature.more.navigation.historyEntry
+import com.bharath.fastplayer.feature.more.navigation.moreEntry
+import com.bharath.fastplayer.feature.more.navigation.navigateToHistory
+import com.bharath.fastplayer.feature.more.navigation.navigateToTrash
+import com.bharath.fastplayer.feature.more.navigation.trashEntry
+import com.bharath.fastplayer.feature.videopicker.navigation.navigateToVault
+import com.bharath.fastplayer.feature.videopicker.navigation.vaultEntry
+import com.bharath.fastplayer.settings.navigation.navigateToSettings
 
 fun EntryProviderScope<NavKey>.moreNavGraph(context: Context, backStack: NavBackStack<NavKey>) {
     moreEntry(

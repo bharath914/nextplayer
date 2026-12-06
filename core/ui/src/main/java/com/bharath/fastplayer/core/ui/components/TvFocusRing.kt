@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.ui.components
+package com.bharath.fastplayer.core.ui.components
 
 import androidx.compose.foundation.border
 import androidx.compose.foundation.shape.CircleShape
@@ -15,7 +15,7 @@ import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import dev.anilbeesetti.nextplayer.core.common.extensions.isTelevision
+import com.bharath.fastplayer.core.common.extensions.isTelevision
 
 /**
  * Draws a ring around a component while it (or a child) holds D-pad focus, so the focus state is

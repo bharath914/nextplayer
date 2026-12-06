@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.media.network.keys
+package com.bharath.fastplayer.core.media.network.keys
 
 import android.net.Uri
 import java.io.File

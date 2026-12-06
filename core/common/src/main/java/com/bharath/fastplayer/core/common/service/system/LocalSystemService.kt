@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.common.service.system
+package com.bharath.fastplayer.core.common.service.system
 
 import android.content.Context
 import android.content.Intent
@@ -8,8 +8,8 @@ import androidx.activity.ComponentActivity
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
-import dev.anilbeesetti.nextplayer.core.common.service.SuspendActivityResultLauncher
-import dev.anilbeesetti.nextplayer.core.common.service.registerForSuspendActivityResult
+import com.bharath.fastplayer.core.common.service.SuspendActivityResultLauncher
+import com.bharath.fastplayer.core.common.service.registerForSuspendActivityResult
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import org.koin.core.annotation.Single

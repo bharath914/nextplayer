@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.domain
+package com.bharath.fastplayer.core.domain
 
 import kotlin.time.Duration.Companion.seconds
 import kotlinx.coroutines.delay

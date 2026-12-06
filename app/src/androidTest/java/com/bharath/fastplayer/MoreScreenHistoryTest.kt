@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer
+package com.bharath.fastplayer
 
 import androidx.activity.ComponentActivity
 import androidx.compose.runtime.mutableStateOf
@@ -7,12 +7,12 @@ import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.ext.junit.runners.AndroidJUnit4
-import dev.anilbeesetti.nextplayer.core.model.Video
-import dev.anilbeesetti.nextplayer.core.ui.base.DataState
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
-import dev.anilbeesetti.nextplayer.feature.more.screens.more.MoreAction
-import dev.anilbeesetti.nextplayer.feature.more.screens.more.MoreScreenContent
-import dev.anilbeesetti.nextplayer.feature.more.screens.more.MoreUiState
+import com.bharath.fastplayer.core.model.Video
+import com.bharath.fastplayer.core.ui.base.DataState
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.feature.more.screens.more.MoreAction
+import com.bharath.fastplayer.feature.more.screens.more.MoreScreenContent
+import com.bharath.fastplayer.feature.more.screens.more.MoreUiState
 import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test

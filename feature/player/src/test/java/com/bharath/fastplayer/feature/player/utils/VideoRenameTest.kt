@@ -1,7 +1,7 @@
-package dev.anilbeesetti.nextplayer.feature.player.utils
+package com.bharath.fastplayer.feature.player.utils
 
 import android.net.Uri
-import dev.anilbeesetti.nextplayer.core.common.extensions.isValidFileName
+import com.bharath.fastplayer.core.common.extensions.isValidFileName
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

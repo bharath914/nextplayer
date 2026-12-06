@@ -1,8 +1,8 @@
-package dev.anilbeesetti.nextplayer.core.media.network.clients
+package com.bharath.fastplayer.core.media.network.clients
 
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkClient
-import dev.anilbeesetti.nextplayer.core.model.NetworkConnection
-import dev.anilbeesetti.nextplayer.core.model.NetworkFile
+import com.bharath.fastplayer.core.media.network.NetworkClient
+import com.bharath.fastplayer.core.model.NetworkConnection
+import com.bharath.fastplayer.core.model.NetworkFile
 import java.io.InputStream
 import kotlin.time.Duration.Companion.seconds
 import kotlin.time.toJavaDuration

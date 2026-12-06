@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.common.di
+package com.bharath.fastplayer.core.common.di
 
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.CoroutineScope

@@ -1,7 +1,7 @@
-package dev.anilbeesetti.nextplayer.core.data.mappers
+package com.bharath.fastplayer.core.data.mappers
 
 import android.net.Uri
-import dev.anilbeesetti.nextplayer.core.media.services.MediaVideo
+import com.bharath.fastplayer.core.media.services.MediaVideo
 import org.junit.Assert.assertEquals
 import org.junit.Test
 import org.junit.runner.RunWith

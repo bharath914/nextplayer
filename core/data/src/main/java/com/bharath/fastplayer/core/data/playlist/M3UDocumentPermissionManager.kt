@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.data.playlist
+package com.bharath.fastplayer.core.data.playlist
 
 import android.content.Context
 import android.content.Intent

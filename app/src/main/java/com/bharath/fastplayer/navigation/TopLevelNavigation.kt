@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.navigation
+package com.bharath.fastplayer.navigation
 
 import android.os.Build
 import android.view.RoundedCorner
@@ -96,17 +96,17 @@ import androidx.navigation3.runtime.rememberNavBackStack
 import androidx.navigation3.runtime.rememberSaveableStateHolderNavEntryDecorator
 import androidx.navigation3.scene.Scene
 import androidx.navigation3.ui.LocalNavAnimatedContentScope
-import dev.anilbeesetti.nextplayer.core.common.extensions.isTelevision
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.components.TopLevelFabKey
-import dev.anilbeesetti.nextplayer.core.ui.components.TopLevelFabState
-import dev.anilbeesetti.nextplayer.core.ui.components.thenIf
-import dev.anilbeesetti.nextplayer.core.ui.components.tvFocusRing
-import dev.anilbeesetti.nextplayer.core.ui.designsystem.NextIcons
-import dev.anilbeesetti.nextplayer.feature.more.navigation.MoreRoute
-import dev.anilbeesetti.nextplayer.feature.network.navigation.NetworkRoute
-import dev.anilbeesetti.nextplayer.feature.playlist.navigation.PlaylistListRoute
-import dev.anilbeesetti.nextplayer.feature.videopicker.navigation.MediaPickerRoute
+import com.bharath.fastplayer.core.common.extensions.isTelevision
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.components.TopLevelFabKey
+import com.bharath.fastplayer.core.ui.components.TopLevelFabState
+import com.bharath.fastplayer.core.ui.components.thenIf
+import com.bharath.fastplayer.core.ui.components.tvFocusRing
+import com.bharath.fastplayer.core.ui.designsystem.NextIcons
+import com.bharath.fastplayer.feature.more.navigation.MoreRoute
+import com.bharath.fastplayer.feature.network.navigation.NetworkRoute
+import com.bharath.fastplayer.feature.playlist.navigation.PlaylistListRoute
+import com.bharath.fastplayer.feature.videopicker.navigation.MediaPickerRoute
 
 /**
  * Top-level destinations shown in the bottom bar / nav rail. The first entry is the start (exit)

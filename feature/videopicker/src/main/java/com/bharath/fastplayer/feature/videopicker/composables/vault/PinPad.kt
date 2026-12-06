@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.videopicker.composables.vault
+package com.bharath.fastplayer.feature.videopicker.composables.vault
 
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.tween
@@ -33,11 +33,11 @@ import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import dev.anilbeesetti.nextplayer.core.common.extensions.isTelevision
-import dev.anilbeesetti.nextplayer.core.ui.components.requestFocusUntilLanded
-import dev.anilbeesetti.nextplayer.core.ui.components.thenIf
-import dev.anilbeesetti.nextplayer.core.ui.components.tvFocusRing
-import dev.anilbeesetti.nextplayer.feature.videopicker.screens.vault.VAULT_PIN_LENGTH
+import com.bharath.fastplayer.core.common.extensions.isTelevision
+import com.bharath.fastplayer.core.ui.components.requestFocusUntilLanded
+import com.bharath.fastplayer.core.ui.components.thenIf
+import com.bharath.fastplayer.core.ui.components.tvFocusRing
+import com.bharath.fastplayer.feature.videopicker.screens.vault.VAULT_PIN_LENGTH
 
 /**
  * Row of dots indicating how many PIN digits have been entered so far, out of [VAULT_PIN_LENGTH].

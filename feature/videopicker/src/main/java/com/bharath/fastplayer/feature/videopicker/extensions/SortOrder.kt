@@ -1,9 +1,9 @@
-package dev.anilbeesetti.nextplayer.feature.videopicker.extensions
+package com.bharath.fastplayer.feature.videopicker.extensions
 
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.stringResource
-import dev.anilbeesetti.nextplayer.core.model.Sort
-import dev.anilbeesetti.nextplayer.core.ui.R
+import com.bharath.fastplayer.core.model.Sort
+import com.bharath.fastplayer.core.ui.R
 
 @Composable
 fun Sort.Order.name(sortBy: Sort.By): String {

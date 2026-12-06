@@ -1,10 +1,10 @@
-package dev.anilbeesetti.nextplayer
+package com.bharath.fastplayer
 
 import android.app.Activity
 import android.content.Intent
 import android.content.pm.ShortcutManager
-import dev.anilbeesetti.nextplayer.core.model.PlaylistSummary
-import dev.anilbeesetti.nextplayer.core.model.PlaylistType
+import com.bharath.fastplayer.core.model.PlaylistSummary
+import com.bharath.fastplayer.core.model.PlaylistType
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

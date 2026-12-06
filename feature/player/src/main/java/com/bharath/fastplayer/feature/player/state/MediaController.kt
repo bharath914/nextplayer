@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.state
+package com.bharath.fastplayer.feature.player.state
 
 import android.content.ComponentName
 import android.os.Bundle
@@ -14,8 +14,8 @@ import androidx.lifecycle.compose.LifecycleStartEffect
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.session.MediaController
 import androidx.media3.session.SessionToken
-import dev.anilbeesetti.nextplayer.feature.player.extensions.setIsScrubbingModeEnabled
-import dev.anilbeesetti.nextplayer.feature.player.service.PlayerService
+import com.bharath.fastplayer.feature.player.extensions.setIsScrubbingModeEnabled
+import com.bharath.fastplayer.feature.player.service.PlayerService
 import kotlinx.coroutines.guava.await
 import kotlinx.coroutines.launch
 

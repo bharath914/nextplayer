@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.buttons
+package com.bharath.fastplayer.feature.player.buttons
 
 import androidx.annotation.OptIn
 import androidx.compose.foundation.layout.Box
@@ -21,9 +21,9 @@ import androidx.compose.ui.unit.sp
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.ui.compose.state.rememberPlaybackSpeedState
-import dev.anilbeesetti.nextplayer.core.common.extensions.round
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.theme.meta
+import com.bharath.fastplayer.core.common.extensions.round
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.theme.meta
 
 @OptIn(UnstableApi::class)
 @Composable

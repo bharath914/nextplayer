@@ -1,9 +1,9 @@
-package dev.anilbeesetti.nextplayer.core.datastore.datasource
+package com.bharath.fastplayer.core.datastore.datasource
 
 import androidx.datastore.core.DataStore
-import dev.anilbeesetti.nextplayer.core.common.Logger
-import dev.anilbeesetti.nextplayer.core.common.di.DiQualifiers
-import dev.anilbeesetti.nextplayer.core.model.ApplicationPreferences
+import com.bharath.fastplayer.core.common.Logger
+import com.bharath.fastplayer.core.common.di.DiQualifiers
+import com.bharath.fastplayer.core.model.ApplicationPreferences
 import org.koin.core.annotation.Factory
 import org.koin.core.annotation.Named
 

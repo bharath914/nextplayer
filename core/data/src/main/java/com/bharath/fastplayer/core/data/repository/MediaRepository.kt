@@ -1,10 +1,10 @@
-package dev.anilbeesetti.nextplayer.core.data.repository
+package com.bharath.fastplayer.core.data.repository
 
 import android.net.Uri
-import dev.anilbeesetti.nextplayer.core.data.models.VideoState
-import dev.anilbeesetti.nextplayer.core.model.Folder
-import dev.anilbeesetti.nextplayer.core.model.MediaInfo
-import dev.anilbeesetti.nextplayer.core.model.Video
+import com.bharath.fastplayer.core.data.models.VideoState
+import com.bharath.fastplayer.core.model.Folder
+import com.bharath.fastplayer.core.model.MediaInfo
+import com.bharath.fastplayer.core.model.Video
 import kotlinx.coroutines.flow.Flow
 
 /**

@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer
+package com.bharath.fastplayer
 
 import android.content.ComponentName
 import android.content.Intent
@@ -27,10 +27,10 @@ import androidx.test.espresso.action.Tap
 import androidx.test.espresso.matcher.ViewMatchers.isRoot
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
-import dev.anilbeesetti.nextplayer.core.data.repository.PreferencesRepository
-import dev.anilbeesetti.nextplayer.core.ui.R as coreUiR
-import dev.anilbeesetti.nextplayer.feature.player.PlayerActivity
-import dev.anilbeesetti.nextplayer.feature.player.service.PlayerService
+import com.bharath.fastplayer.core.data.repository.PreferencesRepository
+import com.bharath.fastplayer.core.ui.R as coreUiR
+import com.bharath.fastplayer.feature.player.PlayerActivity
+import com.bharath.fastplayer.feature.player.service.PlayerService
 import java.io.File
 import java.util.concurrent.CountDownLatch
 import java.util.concurrent.FutureTask

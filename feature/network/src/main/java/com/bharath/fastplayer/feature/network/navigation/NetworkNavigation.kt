@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.network.navigation
+package com.bharath.fastplayer.feature.network.navigation
 
 import android.net.Uri
 import androidx.compose.animation.scaleIn
@@ -12,13 +12,13 @@ import androidx.navigation3.runtime.NavBackStack
 import androidx.navigation3.runtime.NavKey
 import androidx.navigation3.runtime.metadata
 import androidx.navigation3.ui.NavDisplay
-import dev.anilbeesetti.nextplayer.feature.network.LocalNetworkPermission
-import dev.anilbeesetti.nextplayer.feature.network.screens.addconnection.AddConnectionScreen
-import dev.anilbeesetti.nextplayer.feature.network.screens.addconnection.AddConnectionViewModel
-import dev.anilbeesetti.nextplayer.feature.network.screens.browse.NetworkBrowseScreen
-import dev.anilbeesetti.nextplayer.feature.network.screens.browse.NetworkBrowseViewModel
-import dev.anilbeesetti.nextplayer.feature.network.screens.list.NetworkScreen
-import dev.anilbeesetti.nextplayer.feature.network.screens.list.NetworkViewModel
+import com.bharath.fastplayer.feature.network.LocalNetworkPermission
+import com.bharath.fastplayer.feature.network.screens.addconnection.AddConnectionScreen
+import com.bharath.fastplayer.feature.network.screens.addconnection.AddConnectionViewModel
+import com.bharath.fastplayer.feature.network.screens.browse.NetworkBrowseScreen
+import com.bharath.fastplayer.feature.network.screens.browse.NetworkBrowseViewModel
+import com.bharath.fastplayer.feature.network.screens.list.NetworkScreen
+import com.bharath.fastplayer.feature.network.screens.list.NetworkViewModel
 import kotlinx.serialization.Serializable
 import org.koin.compose.viewmodel.koinViewModel
 import org.koin.core.parameter.parametersOf

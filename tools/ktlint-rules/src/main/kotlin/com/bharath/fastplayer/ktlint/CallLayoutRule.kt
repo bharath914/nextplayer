@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.ktlint
+package com.bharath.fastplayer.ktlint
 
 import com.pinterest.ktlint.rule.engine.core.api.AutocorrectDecision
 import com.pinterest.ktlint.rule.engine.core.api.IndentConfig

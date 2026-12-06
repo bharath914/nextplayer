@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.common.di
+package com.bharath.fastplayer.core.common.di
 
 object DiQualifiers {
     const val IO_DISPATCHER = "io"

@@ -1,12 +1,12 @@
-package dev.anilbeesetti.nextplayer.core.media.network.clients
+package com.bharath.fastplayer.core.media.network.clients
 
 import android.net.Uri
 import androidx.media3.datasource.DataSpec
+import com.bharath.fastplayer.core.media.network.NetworkClientFactory
+import com.bharath.fastplayer.core.media.network.NetworkConnectionResolver
+import com.bharath.fastplayer.core.media.network.datasource.NetworkDataSource
+import com.bharath.fastplayer.core.media.network.datasource.NetworkSessions
 import com.sun.net.httpserver.HttpServer
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkClientFactory
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkConnectionResolver
-import dev.anilbeesetti.nextplayer.core.media.network.datasource.NetworkDataSource
-import dev.anilbeesetti.nextplayer.core.media.network.datasource.NetworkSessions
 import java.io.IOException
 import java.net.InetSocketAddress
 import java.util.concurrent.CopyOnWriteArrayList

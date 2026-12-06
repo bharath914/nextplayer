@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui.controls
+package com.bharath.fastplayer.feature.player.ui.controls
 
 import androidx.annotation.OptIn
 import androidx.compose.foundation.focusGroup
@@ -17,11 +17,11 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
-import dev.anilbeesetti.nextplayer.feature.player.buttons.NextButton
-import dev.anilbeesetti.nextplayer.feature.player.buttons.PlayPauseButton
-import dev.anilbeesetti.nextplayer.feature.player.buttons.PreviousButton
-import dev.anilbeesetti.nextplayer.feature.player.ui.preview.rememberPreviewPlayer
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.feature.player.buttons.NextButton
+import com.bharath.fastplayer.feature.player.buttons.PlayPauseButton
+import com.bharath.fastplayer.feature.player.buttons.PreviousButton
+import com.bharath.fastplayer.feature.player.ui.preview.rememberPreviewPlayer
 
 @OptIn(UnstableApi::class)
 @Composable

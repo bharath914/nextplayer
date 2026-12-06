@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.state
+package com.bharath.fastplayer.feature.player.state
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -15,11 +15,11 @@ import androidx.media3.common.listen
 import androidx.media3.common.util.UnstableApi
 import androidx.media3.exoplayer.ExoPlayer
 import androidx.media3.session.MediaController
-import dev.anilbeesetti.nextplayer.feature.player.extensions.copy
-import dev.anilbeesetti.nextplayer.feature.player.service.getSubtitleDelayMilliseconds
-import dev.anilbeesetti.nextplayer.feature.player.service.getSubtitleSpeed
-import dev.anilbeesetti.nextplayer.feature.player.service.setSubtitleDelayMilliseconds
-import dev.anilbeesetti.nextplayer.feature.player.service.setSubtitleSpeed
+import com.bharath.fastplayer.feature.player.extensions.copy
+import com.bharath.fastplayer.feature.player.service.getSubtitleDelayMilliseconds
+import com.bharath.fastplayer.feature.player.service.getSubtitleSpeed
+import com.bharath.fastplayer.feature.player.service.setSubtitleDelayMilliseconds
+import com.bharath.fastplayer.feature.player.service.setSubtitleSpeed
 import io.github.anilbeesetti.nextlib.media3ext.renderer.subtitleDelayMilliseconds
 import io.github.anilbeesetti.nextlib.media3ext.renderer.subtitleSpeed
 import kotlinx.coroutines.CoroutineScope

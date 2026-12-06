@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.ui.components
+package com.bharath.fastplayer.core.ui.components
 
 import androidx.compose.foundation.focusGroup
 import androidx.compose.runtime.Composable
@@ -17,7 +17,7 @@ import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.LifecycleResumeEffect
-import dev.anilbeesetti.nextplayer.core.common.extensions.isTelevision
+import com.bharath.fastplayer.core.common.extensions.isTelevision
 import kotlinx.coroutines.launch
 
 /** Keeps item identity across destination recreation and when entering from another focus region. */

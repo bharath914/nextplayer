@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui
+package com.bharath.fastplayer.feature.player.ui
 
 import androidx.activity.ComponentActivity
 import androidx.compose.foundation.layout.Box
@@ -21,9 +21,9 @@ import androidx.compose.ui.unit.Density
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
-import dev.anilbeesetti.nextplayer.feature.player.extensions.detectCustomHorizontalDragGestures
-import dev.anilbeesetti.nextplayer.feature.player.extensions.detectCustomVerticalDragGestures
-import dev.anilbeesetti.nextplayer.feature.player.extensions.detectSubtitleDragGestures
+import com.bharath.fastplayer.feature.player.extensions.detectCustomHorizontalDragGestures
+import com.bharath.fastplayer.feature.player.extensions.detectCustomVerticalDragGestures
+import com.bharath.fastplayer.feature.player.extensions.detectSubtitleDragGestures
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

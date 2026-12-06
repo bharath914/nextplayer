@@ -1,13 +1,13 @@
-package dev.anilbeesetti.nextplayer.feature.network
+package com.bharath.fastplayer.feature.network
 
 import android.Manifest
 import android.os.Build
 import androidx.compose.runtime.Composable
+import com.bharath.fastplayer.core.ui.composables.PermissionMissingView
 import com.google.accompanist.permissions.ExperimentalPermissionsApi
 import com.google.accompanist.permissions.isGranted
 import com.google.accompanist.permissions.rememberPermissionState
 import com.google.accompanist.permissions.shouldShowRationale
-import dev.anilbeesetti.nextplayer.core.ui.composables.PermissionMissingView
 
 /** Gate connection screens before their ViewModels can start local network requests. */
 @OptIn(ExperimentalPermissionsApi::class)

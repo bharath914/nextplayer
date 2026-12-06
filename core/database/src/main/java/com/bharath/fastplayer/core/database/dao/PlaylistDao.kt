@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.database.dao
+package com.bharath.fastplayer.core.database.dao
 
 import androidx.room.Dao
 import androidx.room.Delete
@@ -7,10 +7,10 @@ import androidx.room.OnConflictStrategy
 import androidx.room.Query
 import androidx.room.Transaction
 import androidx.room.Update
-import dev.anilbeesetti.nextplayer.core.database.entities.PlaylistEntity
-import dev.anilbeesetti.nextplayer.core.database.entities.PlaylistItemEntity
-import dev.anilbeesetti.nextplayer.core.database.entities.PlaylistSummaryEntity
-import dev.anilbeesetti.nextplayer.core.database.entities.PlaylistWithItems
+import com.bharath.fastplayer.core.database.entities.PlaylistEntity
+import com.bharath.fastplayer.core.database.entities.PlaylistItemEntity
+import com.bharath.fastplayer.core.database.entities.PlaylistSummaryEntity
+import com.bharath.fastplayer.core.database.entities.PlaylistWithItems
 import kotlinx.coroutines.flow.Flow
 
 @Dao

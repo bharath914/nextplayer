@@ -1,11 +1,11 @@
-package dev.anilbeesetti.nextplayer.core.media.network.datasource
+package com.bharath.fastplayer.core.media.network.datasource
 
 import android.net.Uri
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkClient
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkClientFactory
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkConnectionResolver
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkUri
-import dev.anilbeesetti.nextplayer.core.model.NetworkConnection
+import com.bharath.fastplayer.core.media.network.NetworkClient
+import com.bharath.fastplayer.core.media.network.NetworkClientFactory
+import com.bharath.fastplayer.core.media.network.NetworkConnectionResolver
+import com.bharath.fastplayer.core.media.network.NetworkUri
+import com.bharath.fastplayer.core.model.NetworkConnection
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch

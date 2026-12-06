@@ -1,6 +1,6 @@
-package dev.anilbeesetti.nextplayer.core.domain
+package com.bharath.fastplayer.core.domain
 
-import dev.anilbeesetti.nextplayer.core.data.DataModule
+import com.bharath.fastplayer.core.data.DataModule
 import org.koin.core.annotation.ComponentScan
 import org.koin.core.annotation.Module
 

@@ -1,17 +1,17 @@
-package dev.anilbeesetti.nextplayer.feature.player.service
+package com.bharath.fastplayer.feature.player.service
 
 import android.graphics.Bitmap
 import android.media.MediaMetadata
 import androidx.core.net.toUri
 import androidx.media3.common.util.BitmapLoader
 import androidx.media3.session.MediaSession
-import dev.anilbeesetti.nextplayer.core.common.di.DiQualifiers
-import dev.anilbeesetti.nextplayer.core.data.repository.PreferencesRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.fake.FakePreferencesRepository
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkClientFactory
-import dev.anilbeesetti.nextplayer.core.media.network.NetworkConnectionResolver
-import dev.anilbeesetti.nextplayer.core.media.network.datasource.NetworkSessions
-import dev.anilbeesetti.nextplayer.core.media.network.datasource.NextDataSourceFactory
+import com.bharath.fastplayer.core.common.di.DiQualifiers
+import com.bharath.fastplayer.core.data.repository.PreferencesRepository
+import com.bharath.fastplayer.core.data.repository.fake.FakePreferencesRepository
+import com.bharath.fastplayer.core.media.network.NetworkClientFactory
+import com.bharath.fastplayer.core.media.network.NetworkConnectionResolver
+import com.bharath.fastplayer.core.media.network.datasource.NetworkSessions
+import com.bharath.fastplayer.core.media.network.datasource.NextDataSourceFactory
 import java.io.ByteArrayOutputStream
 import java.io.File
 import java.util.concurrent.TimeUnit

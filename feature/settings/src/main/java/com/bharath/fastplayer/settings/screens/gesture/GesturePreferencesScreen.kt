@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.settings.screens.gesture
+package com.bharath.fastplayer.settings.screens.gesture
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
@@ -28,26 +28,26 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import dev.anilbeesetti.nextplayer.core.common.extensions.round
-import dev.anilbeesetti.nextplayer.core.common.extensions.toString
-import dev.anilbeesetti.nextplayer.core.model.DoubleTapGesture
-import dev.anilbeesetti.nextplayer.core.model.PlayerPreferences
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.components.ListSectionTitle
-import dev.anilbeesetti.nextplayer.core.ui.components.NextDialogWithDoneAndCancelButtons
-import dev.anilbeesetti.nextplayer.core.ui.components.NextTopAppBar
-import dev.anilbeesetti.nextplayer.core.ui.components.PreferenceSlider
-import dev.anilbeesetti.nextplayer.core.ui.components.PreferenceSwitch
-import dev.anilbeesetti.nextplayer.core.ui.components.PreferenceSwitchWithDivider
-import dev.anilbeesetti.nextplayer.core.ui.components.RadioTextButton
-import dev.anilbeesetti.nextplayer.core.ui.components.rememberTvListFocusRequester
-import dev.anilbeesetti.nextplayer.core.ui.components.tvFocusDown
-import dev.anilbeesetti.nextplayer.core.ui.components.tvListFocus
-import dev.anilbeesetti.nextplayer.core.ui.designsystem.NextIcons
-import dev.anilbeesetti.nextplayer.core.ui.preview.DayNightPreview
-import dev.anilbeesetti.nextplayer.core.ui.theme.NextPlayerTheme
-import dev.anilbeesetti.nextplayer.settings.composables.OptionsDialog
-import dev.anilbeesetti.nextplayer.settings.extensions.name
+import com.bharath.fastplayer.core.common.extensions.round
+import com.bharath.fastplayer.core.common.extensions.toString
+import com.bharath.fastplayer.core.model.DoubleTapGesture
+import com.bharath.fastplayer.core.model.PlayerPreferences
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.components.ListSectionTitle
+import com.bharath.fastplayer.core.ui.components.NextDialogWithDoneAndCancelButtons
+import com.bharath.fastplayer.core.ui.components.NextTopAppBar
+import com.bharath.fastplayer.core.ui.components.PreferenceSlider
+import com.bharath.fastplayer.core.ui.components.PreferenceSwitch
+import com.bharath.fastplayer.core.ui.components.PreferenceSwitchWithDivider
+import com.bharath.fastplayer.core.ui.components.RadioTextButton
+import com.bharath.fastplayer.core.ui.components.rememberTvListFocusRequester
+import com.bharath.fastplayer.core.ui.components.tvFocusDown
+import com.bharath.fastplayer.core.ui.components.tvListFocus
+import com.bharath.fastplayer.core.ui.designsystem.NextIcons
+import com.bharath.fastplayer.core.ui.preview.DayNightPreview
+import com.bharath.fastplayer.core.ui.theme.NextPlayerTheme
+import com.bharath.fastplayer.settings.composables.OptionsDialog
+import com.bharath.fastplayer.settings.extensions.name
 
 @Composable
 fun GesturePreferencesScreen(viewModel: GesturePreferencesViewModel) {

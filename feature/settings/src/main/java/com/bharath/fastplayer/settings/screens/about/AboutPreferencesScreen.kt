@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.settings.screens.about
+package com.bharath.fastplayer.settings.screens.about
 
 import android.content.ClipData
 import android.content.Context
@@ -48,16 +48,16 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.res.vectorResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import dev.anilbeesetti.nextplayer.core.common.extensions.appIcon
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.core.ui.components.ClickablePreferenceItem
-import dev.anilbeesetti.nextplayer.core.ui.components.ListSectionTitle
-import dev.anilbeesetti.nextplayer.core.ui.components.NextTopAppBar
-import dev.anilbeesetti.nextplayer.core.ui.components.rememberTvListFocusRequester
-import dev.anilbeesetti.nextplayer.core.ui.components.tvFocusDown
-import dev.anilbeesetti.nextplayer.core.ui.components.tvListFocus
-import dev.anilbeesetti.nextplayer.core.ui.designsystem.NextIcons
-import dev.anilbeesetti.nextplayer.core.ui.theme.meta
+import com.bharath.fastplayer.core.common.extensions.appIcon
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.core.ui.components.ClickablePreferenceItem
+import com.bharath.fastplayer.core.ui.components.ListSectionTitle
+import com.bharath.fastplayer.core.ui.components.NextTopAppBar
+import com.bharath.fastplayer.core.ui.components.rememberTvListFocusRequester
+import com.bharath.fastplayer.core.ui.components.tvFocusDown
+import com.bharath.fastplayer.core.ui.components.tvListFocus
+import com.bharath.fastplayer.core.ui.designsystem.NextIcons
+import com.bharath.fastplayer.core.ui.theme.meta
 import kotlinx.coroutines.launch
 
 private const val GITHUB_URL = "https://github.com/anilbeesetti/nextplayer"

@@ -1,6 +1,6 @@
-package dev.anilbeesetti.nextplayer.core.media.network.keys
+package com.bharath.fastplayer.core.media.network.keys
 
-import dev.anilbeesetti.nextplayer.core.media.network.sftp.SftpSecurityProvider
+import com.bharath.fastplayer.core.media.network.sftp.SftpSecurityProvider
 import java.io.File
 import net.schmizz.sshj.SSHClient
 

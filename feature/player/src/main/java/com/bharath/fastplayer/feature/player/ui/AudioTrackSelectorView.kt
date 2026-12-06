@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.feature.player.ui
+package com.bharath.fastplayer.feature.player.ui
 
 import androidx.annotation.OptIn
 import androidx.compose.foundation.layout.BoxScope
@@ -25,12 +25,12 @@ import androidx.compose.ui.unit.dp
 import androidx.media3.common.C
 import androidx.media3.common.Player
 import androidx.media3.common.util.UnstableApi
-import dev.anilbeesetti.nextplayer.core.common.extensions.getFilenameFromUri
-import dev.anilbeesetti.nextplayer.core.ui.R
-import dev.anilbeesetti.nextplayer.feature.player.extensions.externalAudio
-import dev.anilbeesetti.nextplayer.feature.player.extensions.externalAudioIndex
-import dev.anilbeesetti.nextplayer.feature.player.extensions.getName
-import dev.anilbeesetti.nextplayer.feature.player.state.rememberTracksState
+import com.bharath.fastplayer.core.common.extensions.getFilenameFromUri
+import com.bharath.fastplayer.core.ui.R
+import com.bharath.fastplayer.feature.player.extensions.externalAudio
+import com.bharath.fastplayer.feature.player.extensions.externalAudioIndex
+import com.bharath.fastplayer.feature.player.extensions.getName
+import com.bharath.fastplayer.feature.player.state.rememberTracksState
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 

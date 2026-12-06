@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.ui.designsystem
+package com.bharath.fastplayer.core.ui.designsystem
 
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack

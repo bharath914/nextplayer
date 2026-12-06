@@ -1,9 +1,9 @@
-package dev.anilbeesetti.nextplayer.core.data.playlist
+package com.bharath.fastplayer.core.data.playlist
 
 import android.content.Context
 import android.net.Uri
+import com.bharath.fastplayer.core.model.M3UPlaylistItem
 import com.sun.net.httpserver.HttpServer
-import dev.anilbeesetti.nextplayer.core.model.M3UPlaylistItem
 import java.net.InetSocketAddress
 import java.net.URI
 import kotlinx.coroutines.CancellationException

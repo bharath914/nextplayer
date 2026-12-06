@@ -1,8 +1,8 @@
-package dev.anilbeesetti.nextplayer.core.data.mappers
+package com.bharath.fastplayer.core.data.mappers
 
-import dev.anilbeesetti.nextplayer.core.data.models.VideoState
-import dev.anilbeesetti.nextplayer.core.database.converter.UriListConverter
-import dev.anilbeesetti.nextplayer.core.database.entities.MediumStateEntity
+import com.bharath.fastplayer.core.data.models.VideoState
+import com.bharath.fastplayer.core.database.converter.UriListConverter
+import com.bharath.fastplayer.core.database.entities.MediumStateEntity
 
 fun MediumStateEntity.toVideoState(): VideoState = VideoState(
     path = uriString,

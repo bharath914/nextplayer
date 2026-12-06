@@ -1,16 +1,16 @@
-package dev.anilbeesetti.nextplayer.feature.videopicker.screens.search
+package com.bharath.fastplayer.feature.videopicker.screens.search
 
 import android.net.Uri
 import androidx.compose.runtime.Stable
 import androidx.lifecycle.viewModelScope
-import dev.anilbeesetti.nextplayer.core.data.repository.PreferencesRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.SearchHistoryRepository
-import dev.anilbeesetti.nextplayer.core.domain.GetPopularFoldersUseCase
-import dev.anilbeesetti.nextplayer.core.domain.SearchMediaUseCase
-import dev.anilbeesetti.nextplayer.core.domain.SearchResults
-import dev.anilbeesetti.nextplayer.core.model.ApplicationPreferences
-import dev.anilbeesetti.nextplayer.core.model.Folder
-import dev.anilbeesetti.nextplayer.core.ui.base.MviViewModel
+import com.bharath.fastplayer.core.data.repository.PreferencesRepository
+import com.bharath.fastplayer.core.data.repository.SearchHistoryRepository
+import com.bharath.fastplayer.core.domain.GetPopularFoldersUseCase
+import com.bharath.fastplayer.core.domain.SearchMediaUseCase
+import com.bharath.fastplayer.core.domain.SearchResults
+import com.bharath.fastplayer.core.model.ApplicationPreferences
+import com.bharath.fastplayer.core.model.Folder
+import com.bharath.fastplayer.core.ui.base.MviViewModel
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.FlowPreview
 import kotlinx.coroutines.flow.MutableStateFlow

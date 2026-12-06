@@ -1,15 +1,15 @@
-package dev.anilbeesetti.nextplayer.core.data.repository
+package com.bharath.fastplayer.core.data.repository
 
 import android.net.Uri
 import androidx.datastore.core.DataStoreFactory
 import androidx.room.Room
-import dev.anilbeesetti.nextplayer.core.database.MediaDatabase
-import dev.anilbeesetti.nextplayer.core.database.entities.MediumStateEntity
-import dev.anilbeesetti.nextplayer.core.datastore.datasource.AppPreferencesDataSource
-import dev.anilbeesetti.nextplayer.core.datastore.serializer.ApplicationPreferencesSerializer
-import dev.anilbeesetti.nextplayer.core.media.services.MediaFolder
-import dev.anilbeesetti.nextplayer.core.media.services.MediaService
-import dev.anilbeesetti.nextplayer.core.media.services.MediaVideo
+import com.bharath.fastplayer.core.database.MediaDatabase
+import com.bharath.fastplayer.core.database.entities.MediumStateEntity
+import com.bharath.fastplayer.core.datastore.datasource.AppPreferencesDataSource
+import com.bharath.fastplayer.core.datastore.serializer.ApplicationPreferencesSerializer
+import com.bharath.fastplayer.core.media.services.MediaFolder
+import com.bharath.fastplayer.core.media.services.MediaService
+import com.bharath.fastplayer.core.media.services.MediaVideo
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.flow.first

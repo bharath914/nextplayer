@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.common.di
+package com.bharath.fastplayer.core.common.di
 
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
@@ -8,7 +8,7 @@ import org.koin.core.annotation.Module
 import org.koin.core.annotation.Named
 
 @Module(includes = [CoroutineScopesModule::class])
-@ComponentScan("dev.anilbeesetti.nextplayer.core.common")
+@ComponentScan("com.bharath.fastplayer.core.common")
 class DispatchersModule {
     @Factory
     @Named(DiQualifiers.IO_DISPATCHER)

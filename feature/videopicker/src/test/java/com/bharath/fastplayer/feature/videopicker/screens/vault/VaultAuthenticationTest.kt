@@ -1,14 +1,14 @@
-package dev.anilbeesetti.nextplayer.feature.videopicker.screens.vault
+package com.bharath.fastplayer.feature.videopicker.screens.vault
 
-import dev.anilbeesetti.nextplayer.core.data.repository.PreferencesRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.UnhideResult
-import dev.anilbeesetti.nextplayer.core.data.repository.VaultPinRepository
-import dev.anilbeesetti.nextplayer.core.data.repository.VaultRepository
-import dev.anilbeesetti.nextplayer.core.domain.GetHiddenVideosUseCase
-import dev.anilbeesetti.nextplayer.core.model.ApplicationPreferences
-import dev.anilbeesetti.nextplayer.core.model.MediaInfo
-import dev.anilbeesetti.nextplayer.core.model.PlayerPreferences
-import dev.anilbeesetti.nextplayer.core.model.Video
+import com.bharath.fastplayer.core.data.repository.PreferencesRepository
+import com.bharath.fastplayer.core.data.repository.UnhideResult
+import com.bharath.fastplayer.core.data.repository.VaultPinRepository
+import com.bharath.fastplayer.core.data.repository.VaultRepository
+import com.bharath.fastplayer.core.domain.GetHiddenVideosUseCase
+import com.bharath.fastplayer.core.model.ApplicationPreferences
+import com.bharath.fastplayer.core.model.MediaInfo
+import com.bharath.fastplayer.core.model.PlayerPreferences
+import com.bharath.fastplayer.core.model.Video
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi

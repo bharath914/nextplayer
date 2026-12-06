@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.media.services
+package com.bharath.fastplayer.core.media.services
 
 import android.Manifest
 import android.app.Activity
@@ -21,14 +21,14 @@ import androidx.activity.result.ActivityResult
 import androidx.activity.result.IntentSenderRequest
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.annotation.RequiresApi
-import dev.anilbeesetti.nextplayer.core.common.extensions.deleteMedia
-import dev.anilbeesetti.nextplayer.core.common.extensions.getFilenameFromUri
-import dev.anilbeesetti.nextplayer.core.common.extensions.getPath
-import dev.anilbeesetti.nextplayer.core.common.extensions.isValidFileName
-import dev.anilbeesetti.nextplayer.core.common.extensions.scanPaths
-import dev.anilbeesetti.nextplayer.core.common.extensions.updateMedia
-import dev.anilbeesetti.nextplayer.core.common.service.SuspendActivityResultLauncher
-import dev.anilbeesetti.nextplayer.core.common.service.registerForSuspendActivityResult
+import com.bharath.fastplayer.core.common.extensions.deleteMedia
+import com.bharath.fastplayer.core.common.extensions.getFilenameFromUri
+import com.bharath.fastplayer.core.common.extensions.getPath
+import com.bharath.fastplayer.core.common.extensions.isValidFileName
+import com.bharath.fastplayer.core.common.extensions.scanPaths
+import com.bharath.fastplayer.core.common.extensions.updateMedia
+import com.bharath.fastplayer.core.common.service.SuspendActivityResultLauncher
+import com.bharath.fastplayer.core.common.service.registerForSuspendActivityResult
 import java.io.File
 import java.io.FileOutputStream
 import java.io.InputStream

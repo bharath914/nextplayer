@@ -1,9 +1,9 @@
-package dev.anilbeesetti.nextplayer.core.database.dao
+package com.bharath.fastplayer.core.database.dao
 
 import androidx.room.Dao
 import androidx.room.Query
 import androidx.room.Upsert
-import dev.anilbeesetti.nextplayer.core.database.entities.NetworkConnectionEntity
+import com.bharath.fastplayer.core.database.entities.NetworkConnectionEntity
 import kotlinx.coroutines.flow.Flow
 
 @Dao

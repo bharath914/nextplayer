@@ -1,9 +1,9 @@
-package dev.anilbeesetti.nextplayer.feature.videopicker.screens.mediapicker
+package com.bharath.fastplayer.feature.videopicker.screens.mediapicker
 
-import dev.anilbeesetti.nextplayer.core.domain.MediaHolder
-import dev.anilbeesetti.nextplayer.core.model.Folder
-import dev.anilbeesetti.nextplayer.core.model.Video
-import dev.anilbeesetti.nextplayer.core.ui.base.DataState
+import com.bharath.fastplayer.core.domain.MediaHolder
+import com.bharath.fastplayer.core.model.Folder
+import com.bharath.fastplayer.core.model.Video
+import com.bharath.fastplayer.core.ui.base.DataState
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Test

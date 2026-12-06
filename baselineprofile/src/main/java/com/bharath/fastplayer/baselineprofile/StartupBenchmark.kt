@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.baselineprofile
+package com.bharath.fastplayer.baselineprofile
 
 import androidx.benchmark.macro.BaselineProfileMode
 import androidx.benchmark.macro.CompilationMode

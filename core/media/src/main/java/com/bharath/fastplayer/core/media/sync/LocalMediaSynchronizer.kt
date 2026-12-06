@@ -1,4 +1,4 @@
-package dev.anilbeesetti.nextplayer.core.media.sync
+package com.bharath.fastplayer.core.media.sync
 
 import android.content.ContentResolver
 import android.content.Context
@@ -7,16 +7,16 @@ import android.content.pm.PackageManager
 import androidx.core.content.ContextCompat
 import androidx.core.net.toUri
 import coil3.ImageLoader
-import dev.anilbeesetti.nextplayer.core.common.di.DiQualifiers
-import dev.anilbeesetti.nextplayer.core.common.extensions.getStorageVolumes
-import dev.anilbeesetti.nextplayer.core.common.extensions.scanPaths
-import dev.anilbeesetti.nextplayer.core.common.extensions.scanStorage
-import dev.anilbeesetti.nextplayer.core.common.storagePermission
-import dev.anilbeesetti.nextplayer.core.database.converter.UriListConverter
-import dev.anilbeesetti.nextplayer.core.database.dao.MediumStateDao
-import dev.anilbeesetti.nextplayer.core.database.dao.PlaylistDao
-import dev.anilbeesetti.nextplayer.core.media.services.MediaService
-import dev.anilbeesetti.nextplayer.core.media.services.MediaVideo
+import com.bharath.fastplayer.core.common.di.DiQualifiers
+import com.bharath.fastplayer.core.common.extensions.getStorageVolumes
+import com.bharath.fastplayer.core.common.extensions.scanPaths
+import com.bharath.fastplayer.core.common.extensions.scanStorage
+import com.bharath.fastplayer.core.common.storagePermission
+import com.bharath.fastplayer.core.database.converter.UriListConverter
+import com.bharath.fastplayer.core.database.dao.MediumStateDao
+import com.bharath.fastplayer.core.database.dao.PlaylistDao
+import com.bharath.fastplayer.core.media.services.MediaService
+import com.bharath.fastplayer.core.media.services.MediaVideo
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job

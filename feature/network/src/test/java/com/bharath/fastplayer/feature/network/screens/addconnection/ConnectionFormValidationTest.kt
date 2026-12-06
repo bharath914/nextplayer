@@ -1,7 +1,7 @@
-package dev.anilbeesetti.nextplayer.feature.network.screens.addconnection
+package com.bharath.fastplayer.feature.network.screens.addconnection
 
-import dev.anilbeesetti.nextplayer.core.model.NetworkAuthentication
-import dev.anilbeesetti.nextplayer.core.model.NetworkProtocol
+import com.bharath.fastplayer.core.model.NetworkAuthentication
+import com.bharath.fastplayer.core.model.NetworkProtocol
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue
 import org.junit.Test
